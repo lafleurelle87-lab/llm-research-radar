@@ -12,7 +12,7 @@ import re
 import tempfile
 
 from radar_core import (
-    BERLIN, TERMS, UTC, Fetch, SourceError, arxiv_query, digest, interval, normal_title, stable_json,
+    BERLIN, TERMS, UTC, Fetch, SourceError, arxiv_query, date_hint_overlaps, digest, interval, normal_title, stable_json,
 )
 from radar_sources import FEEDS, anthology, crossref, dblp, feed_items, openalex, openreview, scholar
 
@@ -63,7 +63,7 @@ def range_rows(history, start, end):
             entries.append(item)
         dated = sorted(set(signals), reverse=True)
         undated = any(not item["events"] and
-                      (not item["date_hint"] or any(str(year) in item["date_hint"] for year in range(start.year, end.year + 1)))
+                      date_hint_overlaps(item["date_hint"], start, end)
                       for item in entries)
         if not dated and not undated:
             continue
@@ -107,7 +107,7 @@ def collect(source, partitions, start, end, delay):
                         continue
                     if not item["events"]:
                         hint = item["date_hint"]
-                        if hint and not any(str(year) in hint for year in range(start.year, end.year + 1)):
+                        if not date_hint_overlaps(hint, start, end):
                             counts["outside_window"] += 1
                             continue
                         counts["missing_day"] += 1

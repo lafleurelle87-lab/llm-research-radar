@@ -3,7 +3,7 @@ from xml.etree import ElementTree as ET
 import unittest
 
 from radar import catalogue_groups, collect, range_rows
-from radar_core import SourceError, as_day, cursor_pages, offset_pages, row
+from radar_core import SourceError, as_day, cursor_pages, date_hint_overlaps, offset_pages, row
 from radar_sources import feed_items
 
 
@@ -49,6 +49,13 @@ class RadarTests(unittest.TestCase):
                 identifiers={"doi": "https://doi.org/10.48550/arXiv.2612.12345"})
         history = {"a": {"observations": [a]}, "b": {"observations": [b]}}
         self.assertEqual(len(catalogue_groups(history)), 1)
+
+    def test_volume_month_refines_eligibility_without_inventing_a_day(self):
+        self.assertFalse(date_hint_overlaps("2026 April", START, END))
+        self.assertTrue(date_hint_overlaps("2026 November–December", START, END))
+        self.assertTrue(date_hint_overlaps("2026-12", START, END))
+        self.assertTrue(date_hint_overlaps("2026", START, END))
+        self.assertFalse(date_hint_overlaps("2025", START, END))
 
     def test_title_review_and_no_date(self):
         a = row("dblp", "conf/test/1", "Benchmarking LLM agents in business",

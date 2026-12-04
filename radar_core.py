@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Collect bibliographic records for LLM agent research with Python 3.11+."""
+from calendar import month_abbr, month_name, monthrange
 from datetime import date, datetime, time, timedelta, timezone
 from hashlib import sha256
 from html import unescape
@@ -102,6 +103,39 @@ def date_parts(obj):
 
 def interval(start, end):
     return start.isoformat(), end.isoformat()
+
+
+def date_hint_overlaps(hint, start, end):
+    """Use a known year or volume month without inventing a publication day."""
+    match = re.fullmatch(r"(\d{4})(?:[ -]+(.*))?", hint or "")
+    if not match:
+        return True
+    year = int(match[1])
+    if not start.year <= year <= end.year:
+        return False
+
+    label = (match[2] or "").strip().casefold()
+    months = set()
+    if re.fullmatch(r"0?[1-9]|1[0-2]", label):
+        months.add(int(label))
+    else:
+        words = set(re.findall(r"[a-z]+", label))
+        for index in range(1, 13):
+            names = {month_name[index].casefold(), month_abbr[index].casefold()}
+            if words & names:
+                months.add(index)
+        if "sept" in words:
+            months.add(9)
+        if len(months) >= 2 and max(months) - min(months) >= 6:
+            # A broad or year-crossing interval stays eligible.
+            return True
+
+    if not months:
+        return True
+    first_month, last_month = min(months), max(months)
+    earliest = date(year, first_month, 1)
+    latest = date(year, last_month, monthrange(year, last_month)[1])
+    return earliest <= end and latest >= start
 
 
 def normal_title(title):
