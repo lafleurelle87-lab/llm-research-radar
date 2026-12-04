@@ -1,0 +1,71 @@
+name: LLM Research Radar
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'radar*.py'
+      - tests/test_radar.py
+      - .github/workflows/radar.yml
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: 'Run the initial 28 Nov–4 Dec 2026 scan again'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: llm-research-radar-main
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref_name == github.event.repository.default_branch && toJSON(github.event.repository.private) == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+      REPEAT_BOOTSTRAP: ${{ inputs.bootstrap }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify collector
+        run: python3 -m unittest discover -s tests -v
+      - name: Collect initial window and rolling research
+        id: collect
+        shell: bash
+        run: |
+          probe=0
+          python3 radar.py --verify || probe=$?
+          bootstrap=0
+          rolling=0
+          if [[ ! -f data/audits/2026-11-28_2026-12-04.json || "$REPEAT_BOOTSTRAP" == "true" ]]; then
+            python3 radar.py --bootstrap || bootstrap=$?
+          fi
+          python3 radar.py || rolling=$?
+          echo "probe=$probe" >> "$GITHUB_OUTPUT"
+          echo "bootstrap=$bootstrap" >> "$GITHUB_OUTPUT"
+          echo "rolling=$rolling" >> "$GITHUB_OUTPUT"
+          if (( (probe != 0 && probe != 2) || (bootstrap != 0 && bootstrap != 2) || (rolling != 0 && rolling != 2) )); then
+            exit 1
+          fi
+      - name: Commit catalogue and source audit
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/source-probes.json data/catalogue.json data/windows data/audits data/briefing.json data/briefing
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update LLM research radar'
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - name: Signal incomplete source access
+        if: steps.collect.outputs.probe == '2' || steps.collect.outputs.bootstrap == '2' || steps.collect.outputs.rolling == '2'
+        run: |
+          echo 'Source access degraded. Inspect committed data/audits.'
+          exit 2

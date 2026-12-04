@@ -1,0 +1,75 @@
+from datetime import date
+import unittest
+
+from radar import catalogue_groups, collect, range_rows
+from radar_core import SourceError, as_day, cursor_pages, offset_pages, row
+
+
+START = date(2026, 11, 28)
+END = date(2026, 12, 4)
+
+
+class RadarTests(unittest.TestCase):
+    def test_cursor_consumes_all_pages(self):
+        pages = {"*": ([1, 2], "next"), "next": ([3], None)}
+        self.assertEqual(list(cursor_pages("*", pages.__getitem__, lambda x: x)), [1, 2, 3])
+
+    def test_repeated_cursor_fails(self):
+        with self.assertRaises(SourceError):
+            list(cursor_pages("*", lambda _: ([1], "*"), lambda x: x))
+
+    def test_offset_uses_returned_count(self):
+        pages = {0: ([1, 2], 4), 2: ([3], 4), 3: ([4], 4)}
+        self.assertEqual(list(offset_pages(pages.__getitem__, lambda x: x, 2)), [1, 2, 3, 4])
+
+    def test_early_empty_page_fails(self):
+        with self.assertRaises(SourceError):
+            list(offset_pages(lambda _: ([], 2), lambda x: x, 2))
+
+    def test_local_calendar_at_midnight(self):
+        self.assertEqual(as_day("2026-11-27T23:30:00Z"), "2026-11-28")
+        self.assertEqual(as_day("2026-11-27"), "2026-11-27")
+        self.assertEqual(as_day("2026-11"), "")
+
+    def test_doi_preprint_alias_joins_different_titles(self):
+        a = row("arxiv", "2612.12345", "LLM agents in customer support",
+                identifiers={"arxiv": "2612.12345"})
+        b = row("openalex", "W1", "Case study of modern digital assistants",
+                identifiers={"doi": "https://doi.org/10.48550/arXiv.2612.12345"})
+        history = {"a": {"observations": [a]}, "b": {"observations": [b]}}
+        self.assertEqual(len(catalogue_groups(history)), 1)
+
+    def test_title_review_and_no_date(self):
+        a = row("dblp", "conf/test/1", "Benchmarking LLM agents in business",
+                date_hint="2026")
+        history = {"a": {"observations": [a]}}
+        included, review = range_rows(history, START, END)
+        self.assertEqual(len(included), 0)
+        self.assertEqual(len(review), 1)
+
+    def test_revision_is_read_from_history_and_redaction_works(self):
+        a = row("arxiv", "2612.12345", "LLM agent calibration",
+                events={"first_submission": "2026-12-01"}, version="v1")
+        b = row("arxiv", "2612.12345", "Improved LLM agent calibration contact@example.test",
+                events={"first_submission": "2026-12-01", "source_revision": "2026-12-03"},
+                version="v2", url="https://example.test/paper?key=private")
+        history = {"a": {"observations": [a, b], "latest": 1}}
+        included, _ = range_rows(history, START, END)
+        self.assertEqual(len(included), 1)
+        self.assertNotIn("contact@", included[0]["title"])
+        self.assertEqual(included[0]["records"][0]["url"], "https://example.test/paper")
+        self.assertEqual(len(included[0]["signals"]), 2)
+
+    def test_partial_source_keeps_observed_records(self):
+        def stream(fetch):
+            fetch.ok += 1
+            yield row("example", "arxiv1", "Benchmarking LLM agents in business",
+                      events={"publication": "2026-12-01"})
+            raise SourceError("repeated pagination cursor")
+        audit, found = collect("example", [("test", stream)], START, END, 0)
+        self.assertEqual(audit["status"], "partial")
+        self.assertEqual(len(found), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
