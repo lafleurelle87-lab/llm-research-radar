@@ -18,6 +18,15 @@ class RadarTests(unittest.TestCase):
         with self.assertRaises(SourceError):
             list(cursor_pages("*", lambda _: ([1], "*"), lambda x: x))
 
+    def test_stateful_cursor_can_repeat_with_new_pages(self):
+        pages = iter([([1], "scroll"), ([2], "scroll"), ([3], None)])
+        records = cursor_pages("*", lambda _: next(pages), lambda x: x, stateful=True)
+        self.assertEqual(list(records), [1, 2, 3])
+
+    def test_stateful_cursor_stops_repeated_page(self):
+        with self.assertRaisesRegex(SourceError, "repeated cursor page"):
+            list(cursor_pages("*", lambda _: ([1], "scroll"), lambda x: x, stateful=True))
+
     def test_offset_uses_returned_count(self):
         pages = {0: ([1, 2], 4), 2: ([3], 4), 3: ([4], 4)}
         self.assertEqual(list(offset_pages(pages.__getitem__, lambda x: x, 2)), [1, 2, 3, 4])

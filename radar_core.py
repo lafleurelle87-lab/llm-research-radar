@@ -160,15 +160,21 @@ def row(source, sid, title, abstract="", *, events=None, identifiers=None,
     }
 
 
-def cursor_pages(first_cursor, request, unpack):
+def cursor_pages(first_cursor, request, unpack, *, stateful=False):
     seen = set()
+    page_signatures = set()
     cursor = first_cursor
     while cursor is not None:
         key = str(cursor)
-        if key in seen:
+        if not stateful and key in seen:
             raise SourceError("repeated pagination cursor")
         seen.add(key)
         records, cursor = unpack(request(cursor))
+        if records:
+            signature = digest(records)
+            if signature in page_signatures:
+                raise SourceError("repeated cursor page")
+            page_signatures.add(signature)
         yield from records
 
 
@@ -211,7 +217,10 @@ class Fetch:
             wait = 2 ** attempt
             try:
                 with urlopen(request, timeout=25) as response:
+                    content_type = response.headers.get("Content-Type", "")
                     body = response.read()
+                if "text/html" in content_type and b"making sure you" in body[:2000].lower():
+                    raise SourceError("provider verification challenge")
                 if format == "xml":
                     value = ET.fromstring(body)
                 elif format == "json":
@@ -222,6 +231,8 @@ class Fetch:
                 return value
             except HTTPError as error:
                 failure = f"HTTP {error.code}"
+                if error.code == 403 and b"ChallengeRequiredError" in error.read(2048):
+                    raise SourceError("provider verification challenge") from None
                 if error.code not in {408, 425, 429, 500, 502, 503, 504}:
                     raise SourceError(failure) from None
                 retry_after = error.headers.get("Retry-After", "")

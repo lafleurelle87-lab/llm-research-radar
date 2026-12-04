@@ -11,9 +11,10 @@ from radar_core import (
 )
 
 def crossref(fetch, start, end, term, date_field):
-    size = 250
+    size = 1000
     params = {
-        "query.bibliographic": term, "rows": size,
+        "query.title": term, "rows": size,
+        "select": "DOI,title,abstract,type,published,published-online,posted,container-title,relation",
         "filter": f"from-{date_field}:{start},until-{date_field}:{end}",
     }
 
@@ -27,7 +28,7 @@ def crossref(fetch, start, end, term, date_field):
             raise SourceError("full Crossref page without next cursor")
         return records, next_cursor
 
-    for obj in cursor_pages("*", request, unpack):
+    for obj in cursor_pages("*", request, unpack, stateful=True):
         ident = as_doi(obj.get("DOI"))
         if not ident:
             raise SourceError("Crossref work without DOI")

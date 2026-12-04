@@ -122,7 +122,8 @@ def collect(source, partitions, start, end, delay):
                     accepted[key, fingerprint] = item
             except SourceError as exc:
                 status, error = "error", str(exc)
-                stop = (error.startswith(("HTTP 401", "HTTP 403", "HTTP 429", "transport error"))
+                stop = (error.startswith(("HTTP 401", "HTTP 403", "HTTP 429", "transport error",
+                                              "provider verification challenge"))
                         and fetch.ok == before_ok)
             except (KeyError, AttributeError, ValueError, TypeError, IndexError) as exc:
                 status, error = "error", f"unexpected source schema ({type(exc).__name__})"
@@ -151,9 +152,11 @@ def jobs(start, end, history):
         chunk = tracked[offset:offset + 80]
         arxiv_tasks.append((f"known-versions-{offset // 80 + 1}",
                             lambda fetch, ids=chunk: arxiv_query(fetch, start, end, ids=ids)))
+    crossref_terms = ("LLM agent", "language model agent", "agentic", "tool calling",
+                      "tool-using agent", "coding agent", "deep research agent", "model context protocol")
     crossref_tasks = [
         (f"{field}: {term}", lambda fetch, text=term, kind=field: crossref(fetch, start, end, text, kind))
-        for term in TERMS for field in ("pub-date", "online-pub-date", "posted-date")
+        for term in crossref_terms for field in ("pub-date", "online-pub-date", "posted-date")
     ]
     alex_tasks = [(term, lambda fetch, text=term: openalex(fetch, start, end, text)) for term in TERMS]
     scholar_tasks = [
@@ -216,6 +219,7 @@ def run(args, today):
         for future in futures:
             audit, found = future.result()
             audits.append(audit)
+            print(f'{audit["source"]}: {audit["status"]}, {audit["responses"]} responses', flush=True)
             for (key, fingerprint), item in found.items():
                 archive = history.setdefault(key, {"first_seen": run_started, "hashes": [], "observations": []})
                 if fingerprint not in archive["hashes"]:
@@ -282,6 +286,7 @@ def verify(output):
     arxiv_test = "2612.03206"
     doi_test = "10.1038/nature14539"
     note_test = "KS8mIvetg2"
+    scholar_test = "1706.03762"
 
     def check_arxiv(fetch):
         return any(item["source_id"] == arxiv_test
@@ -298,9 +303,9 @@ def verify(output):
 
     def check_scholar(fetch):
         auth = os.getenv("SEMANTIC_SCHOLAR_API_KEY", "").strip()
-        obj = fetch("https://api.semanticscholar.org/graph/v1/paper/DOI:" + doi_test,
+        obj = fetch("https://api.semanticscholar.org/graph/v1/paper/ARXIV:" + scholar_test,
                     {"fields": "paperId,externalIds"}, headers={"x-api-key": auth} if auth else None)
-        return (obj["externalIds"].get("DOI") or "").lower() == doi_test
+        return obj["externalIds"].get("ArXiv") == scholar_test
 
     def check_review(fetch):
         obj = fetch("https://api2.openreview.net/notes", {"id": note_test})
