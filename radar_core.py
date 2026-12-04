@@ -2,6 +2,7 @@
 """Collect bibliographic records for LLM agent research with Python 3.11+."""
 from calendar import month_abbr, month_name, monthrange
 from datetime import date, datetime, time, timedelta, timezone
+import gzip
 from hashlib import sha256
 from html import unescape
 import json
@@ -253,6 +254,11 @@ class Fetch:
                 with urlopen(request, timeout=25) as response:
                     content_type = response.headers.get("Content-Type", "")
                     body = response.read()
+                if body.startswith(b"\x1f\x8b"):
+                    try:
+                        body = gzip.decompress(body)
+                    except (OSError, EOFError) as error:
+                        raise SourceError("invalid gzip response") from error
                 if "text/html" in content_type and b"making sure you" in body[:2000].lower():
                     raise SourceError("provider verification challenge")
                 if format == "xml":

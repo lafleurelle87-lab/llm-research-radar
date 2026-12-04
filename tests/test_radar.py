@@ -1,9 +1,12 @@
 from datetime import date
+from gzip import compress
+from io import BytesIO
+from unittest.mock import patch
 from xml.etree import ElementTree as ET
 import unittest
 
 from radar import catalogue_groups, collect, range_rows
-from radar_core import SourceError, as_day, cursor_pages, date_hint_overlaps, offset_pages, row
+from radar_core import Fetch, SourceError, as_day, cursor_pages, date_hint_overlaps, offset_pages, row
 from radar_sources import feed_items
 
 
@@ -77,6 +80,12 @@ class RadarTests(unittest.TestCase):
         self.assertNotIn("contact@", included[0]["title"])
         self.assertEqual(included[0]["records"][0]["url"], "https://example.test/paper")
         self.assertEqual(len(included[0]["signals"]), 2)
+
+    def test_feed_can_return_gzip_without_declaring_encoding(self):
+        response = BytesIO(compress(b"<rss><channel/></rss>"))
+        response.headers = {"Content-Type": "application/xml"}
+        with patch("radar_core.urlopen", return_value=response):
+            self.assertEqual(Fetch()("https://example.test/feed", format="xml").tag, "rss")
 
     def test_rss_publication_is_converted_to_berlin_day(self):
         rss = ET.fromstring(
