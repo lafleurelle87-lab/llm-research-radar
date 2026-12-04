@@ -1,0 +1,44 @@
+{
+  "calendar": "Europe/Berlin",
+  "catalogue_records": 953,
+  "completed_utc": "2026-12-04T22:00:29+00:00",
+  "end": "2026-12-04",
+  "included_clusters": 626,
+  "new_observations": 953,
+  "review_clusters": 327,
+  "schema_version": 1,
+  "source_subset": true,
+  "sources": [
+    {
+      "attempts": 5,
+      "counts": {
+        "out_of_scope": 12,
+        "relevant": 626,
+        "retrieved": 965,
+        "review": 327
+      },
+      "partitions": [
+        {
+          "attempts": 5,
+          "counts": {
+            "out_of_scope": 12,
+            "relevant": 626,
+            "retrieved": 965,
+            "review": 327
+          },
+          "error": "",
+          "partition": "submissions",
+          "responses": 5,
+          "status": "ok"
+        }
+      ],
+      "responses": 5,
+      "source": "arxiv",
+      "status": "ok",
+      "unique_observations": 953
+    }
+  ],
+  "start": "2026-11-28",
+  "started_utc": "2026-12-04T22:00:09+00:00",
+  "status": "ok"
+}

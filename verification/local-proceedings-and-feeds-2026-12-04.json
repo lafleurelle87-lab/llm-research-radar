@@ -1,0 +1,160 @@
+{
+  "calendar": "Europe/Berlin",
+  "catalogue_records": 598,
+  "completed_utc": "2026-12-04T22:22:37+00:00",
+  "end": "2026-12-04",
+  "included_clusters": 4,
+  "new_observations": 598,
+  "review_clusters": 594,
+  "schema_version": 1,
+  "source_subset": true,
+  "sources": [
+    {
+      "attempts": 1,
+      "counts": {
+        "out_of_scope": 2,
+        "outside_window": 5,
+        "relevant": 2,
+        "retrieved": 10,
+        "review": 1
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 2,
+            "outside_window": 5,
+            "relevant": 2,
+            "retrieved": 10,
+            "review": 1
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "bair",
+      "status": "ok",
+      "unique_observations": 3
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "out_of_scope": 53,
+        "outside_window": 47,
+        "retrieved": 100
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 53,
+            "outside_window": 47,
+            "retrieved": 100
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "deepmind",
+      "status": "ok",
+      "unique_observations": 0
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "missing_metadata": 1,
+        "out_of_scope": 1046,
+        "outside_window": 396,
+        "relevant": 2,
+        "retrieved": 1445
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "missing_metadata": 1,
+            "out_of_scope": 1046,
+            "outside_window": 396,
+            "relevant": 2,
+            "retrieved": 1445
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "openai",
+      "status": "ok",
+      "unique_observations": 2
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "out_of_scope": 5,
+        "outside_window": 5,
+        "retrieved": 10
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 5,
+            "outside_window": 5,
+            "retrieved": 10
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "microsoft_research",
+      "status": "ok",
+      "unique_observations": 0
+    },
+    {
+      "attempts": 9,
+      "counts": {
+        "missing_day": 593,
+        "out_of_scope": 1846,
+        "outside_window": 9653,
+        "relevant": 109,
+        "retrieved": 12092,
+        "review": 484
+      },
+      "partitions": [
+        {
+          "attempts": 9,
+          "counts": {
+            "missing_day": 593,
+            "out_of_scope": 1846,
+            "outside_window": 9653,
+            "relevant": 109,
+            "retrieved": 12092,
+            "review": 484
+          },
+          "error": "",
+          "partition": "official proceedings",
+          "responses": 9,
+          "status": "ok"
+        }
+      ],
+      "responses": 9,
+      "source": "acl_anthology",
+      "status": "ok",
+      "unique_observations": 593
+    }
+  ],
+  "start": "2026-11-28",
+  "started_utc": "2026-12-04T22:22:12+00:00",
+  "status": "ok"
+}

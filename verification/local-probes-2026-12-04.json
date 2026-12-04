@@ -1,0 +1,44 @@
+{
+  "checked_utc": "2026-12-04T21:58:07+00:00",
+  "results": [
+    {
+      "attempts": 1,
+      "responses": 1,
+      "source": "arxiv",
+      "status": "ok"
+    },
+    {
+      "attempts": 1,
+      "responses": 1,
+      "source": "crossref",
+      "status": "ok"
+    },
+    {
+      "attempts": 1,
+      "responses": 1,
+      "source": "openalex",
+      "status": "ok"
+    },
+    {
+      "attempts": 3,
+      "error": "HTTP 429",
+      "responses": 0,
+      "source": "semantic_scholar",
+      "status": "failed"
+    },
+    {
+      "attempts": 1,
+      "error": "provider verification challenge",
+      "responses": 0,
+      "source": "openreview",
+      "status": "failed"
+    },
+    {
+      "attempts": 1,
+      "error": "provider verification challenge",
+      "responses": 0,
+      "source": "dblp",
+      "status": "failed"
+    }
+  ]
+}
