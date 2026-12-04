@@ -1,8 +1,10 @@
 from datetime import date
+from xml.etree import ElementTree as ET
 import unittest
 
 from radar import catalogue_groups, collect, range_rows
 from radar_core import SourceError, as_day, cursor_pages, offset_pages, row
+from radar_sources import feed_items
 
 
 START = date(2026, 11, 28)
@@ -68,6 +70,24 @@ class RadarTests(unittest.TestCase):
         self.assertNotIn("contact@", included[0]["title"])
         self.assertEqual(included[0]["records"][0]["url"], "https://example.test/paper")
         self.assertEqual(len(included[0]["signals"]), 2)
+
+    def test_rss_publication_is_converted_to_berlin_day(self):
+        rss = ET.fromstring(
+            "<rss><channel><item><title>LLM agents</title>"
+            "<link>https://openai.com/index/example/</link>"
+            "<pubDate>Fri, 04 Dec 2026 23:30:00 GMT</pubDate></item></channel></rss>"
+        )
+        records = list(feed_items(lambda *args, **kwargs: rss, "openai", "https://openai.com/news/rss.xml"))
+        self.assertEqual(records[0]["events"]["institutional_post"], "2026-12-05")
+
+    def test_unexpected_adapter_exception_stays_local(self):
+        def broken(fetch):
+            raise NameError("detail must stay private")
+        info, results = collect("example", [("broken", broken), ("skipped", broken)], START, END, 0)
+        self.assertEqual(info["status"], "failed")
+        self.assertEqual(info["partitions"][0]["error"], "internal adapter error (NameError)")
+        self.assertEqual(info["partitions"][1]["status"], "skipped")
+        self.assertEqual(results, {})
 
     def test_partial_source_keeps_observed_records(self):
         def stream(fetch):

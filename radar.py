@@ -2,7 +2,7 @@
 """Collect bibliographic records for LLM agent research with Python 3.11+."""
 import argparse
 from collections import Counter, defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta
 import fcntl
 import json
@@ -127,6 +127,9 @@ def collect(source, partitions, start, end, delay):
                         and fetch.ok == before_ok)
             except (KeyError, AttributeError, ValueError, TypeError, IndexError) as exc:
                 status, error = "error", f"unexpected source schema ({type(exc).__name__})"
+            except Exception as exc:
+                status, error = "error", f"internal adapter error ({type(exc).__name__})"
+                stop = True
         audits.append({"partition": label, "status": status, "error": error, "counts": dict(counts),
                        "responses": fetch.ok - before_ok, "attempts": fetch.attempts - before_attempts})
     issues = [p for p in audits if p["status"] != "ok"]
@@ -216,7 +219,7 @@ def run(args, today):
     new_versions = 0
     with ThreadPoolExecutor(max_workers=6) as pool:
         futures = [pool.submit(collect, name, specs, start, end, delay) for name, specs, delay in sources]
-        for future in futures:
+        for future in as_completed(futures):
             audit, found = future.result()
             audits.append(audit)
             print(f'{audit["source"]}: {audit["status"]}, {audit["responses"]} responses', flush=True)

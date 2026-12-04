@@ -6,7 +6,7 @@ import re
 from urllib.parse import quote, urlsplit
 
 from radar_core import (
-    ATOM, SourceError, arxiv_id, as_day, as_doi, cursor_pages, date_parts, first,
+    ATOM, BERLIN, SourceError, arxiv_id, as_day, as_doi, cursor_pages, date_parts, first,
     offset_pages, public_url, row,
 )
 
