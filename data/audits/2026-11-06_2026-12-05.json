@@ -1,0 +1,1541 @@
+{
+  "calendar": "Europe/Berlin",
+  "catalogue_records": 21564,
+  "completed_utc": "2026-12-05T18:55:44+00:00",
+  "end": "2026-12-05",
+  "included_clusters": 4477,
+  "new_observations": 5841,
+  "review_clusters": 11997,
+  "schema_version": 1,
+  "source_subset": false,
+  "sources": [
+    {
+      "attempts": 1,
+      "counts": {},
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {},
+          "error": "HTTP 429 (provider asks for longer pause)",
+          "partition": "LLM agent",
+          "responses": 0,
+          "status": "error"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "language model agent",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agentic",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "multi agent",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "tool use",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "tool calling",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "function calling",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "computer use",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "web agent",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "coding agent",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "deep research agent",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent benchmark",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent planning",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent memory",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent evaluation",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent reliability",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent safety",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agent orchestration",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "model context protocol",
+          "responses": 0,
+          "status": "skipped"
+        }
+      ],
+      "responses": 0,
+      "source": "openalex",
+      "status": "failed",
+      "unique_observations": 0
+    },
+    {
+      "attempts": 1,
+      "counts": {},
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {},
+          "error": "HTTP 403",
+          "partition": "official proceedings",
+          "responses": 0,
+          "status": "error"
+        }
+      ],
+      "responses": 0,
+      "source": "acl_anthology",
+      "status": "failed",
+      "unique_observations": 0
+    },
+    {
+      "attempts": 1,
+      "counts": {},
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {},
+          "error": "provider verification challenge",
+          "partition": "ICLR.cc/2025/Conference",
+          "responses": 0,
+          "status": "error"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "ICML.cc/2025/Conference",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "NeurIPS.cc/2025/Conference",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "ICLR.cc/2026/Conference",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "ICML.cc/2026/Conference",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "NeurIPS.cc/2026/Conference",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "TMLR",
+          "responses": 0,
+          "status": "skipped"
+        }
+      ],
+      "responses": 0,
+      "source": "openreview",
+      "status": "failed",
+      "unique_observations": 0
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "missing_metadata": 1,
+        "out_of_scope": 1048,
+        "outside_window": 379,
+        "relevant": 10,
+        "retrieved": 1447,
+        "review": 9
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "missing_metadata": 1,
+            "out_of_scope": 1048,
+            "outside_window": 379,
+            "relevant": 10,
+            "retrieved": 1447,
+            "review": 9
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "openai",
+      "status": "ok",
+      "unique_observations": 19
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "out_of_scope": 53,
+        "outside_window": 40,
+        "retrieved": 100,
+        "review": 7
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 53,
+            "outside_window": 40,
+            "retrieved": 100,
+            "review": 7
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "deepmind",
+      "status": "ok",
+      "unique_observations": 7
+    },
+    {
+      "attempts": 1,
+      "counts": {},
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {},
+          "error": "provider verification challenge",
+          "partition": "llm agent$",
+          "responses": 0,
+          "status": "error"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "language model agent$",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "agentic",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "tool calling",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "computer using agent$",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "tool using agent$",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "coding agent$",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "multiagent language model",
+          "responses": 0,
+          "status": "skipped"
+        },
+        {
+          "attempts": 0,
+          "counts": {},
+          "error": "provider unavailable earlier in this run",
+          "partition": "deep research agent$",
+          "responses": 0,
+          "status": "skipped"
+        }
+      ],
+      "responses": 0,
+      "source": "dblp",
+      "status": "failed",
+      "unique_observations": 0
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "out_of_scope": 2,
+        "outside_window": 4,
+        "relevant": 3,
+        "retrieved": 10,
+        "review": 1
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 2,
+            "outside_window": 4,
+            "relevant": 3,
+            "retrieved": 10,
+            "review": 1
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "bair",
+      "status": "ok",
+      "unique_observations": 4
+    },
+    {
+      "attempts": 1,
+      "counts": {
+        "out_of_scope": 5,
+        "outside_window": 3,
+        "relevant": 1,
+        "retrieved": 10,
+        "review": 1
+      },
+      "partitions": [
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 5,
+            "outside_window": 3,
+            "relevant": 1,
+            "retrieved": 10,
+            "review": 1
+          },
+          "error": "",
+          "partition": "public feed",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 1,
+      "source": "microsoft_research",
+      "status": "ok",
+      "unique_observations": 2
+    },
+    {
+      "attempts": 22,
+      "counts": {
+        "missing_day": 1,
+        "out_of_scope": 660,
+        "outside_window": 1,
+        "relevant": 2613,
+        "repeated_observation": 452,
+        "retrieved": 7750,
+        "review": 4476
+      },
+      "partitions": [
+        {
+          "attempts": 16,
+          "counts": {
+            "missing_day": 1,
+            "out_of_scope": 654,
+            "outside_window": 1,
+            "relevant": 1958,
+            "retrieved": 7000,
+            "review": 4387
+          },
+          "error": "HTTP 429",
+          "partition": "topic-batch-1",
+          "responses": 7,
+          "status": "error"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 6,
+            "relevant": 475,
+            "repeated_observation": 293,
+            "retrieved": 515,
+            "review": 34
+          },
+          "error": "",
+          "partition": "topic-batch-2",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "relevant": 180,
+            "repeated_observation": 159,
+            "retrieved": 235,
+            "review": 55
+          },
+          "error": "",
+          "partition": "topic-batch-3",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 3,
+          "counts": {},
+          "error": "HTTP 429",
+          "partition": "topic-batch-4",
+          "responses": 0,
+          "status": "error"
+        }
+      ],
+      "responses": 9,
+      "source": "semantic_scholar",
+      "status": "partial",
+      "unique_observations": 6637
+    },
+    {
+      "attempts": 69,
+      "counts": {
+        "out_of_scope": 60,
+        "relevant": 4863,
+        "repeated_observation": 3724,
+        "retrieved": 7530,
+        "review": 2607
+      },
+      "partitions": [
+        {
+          "attempts": 22,
+          "counts": {
+            "out_of_scope": 60,
+            "relevant": 2425,
+            "retrieved": 3784,
+            "review": 1299
+          },
+          "error": "",
+          "partition": "submissions",
+          "responses": 22,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 50,
+            "repeated_observation": 59,
+            "retrieved": 80,
+            "review": 30
+          },
+          "error": "",
+          "partition": "known-versions-1",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 51,
+            "repeated_observation": 79,
+            "retrieved": 80,
+            "review": 29
+          },
+          "error": "",
+          "partition": "known-versions-2",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 54,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 26
+          },
+          "error": "",
+          "partition": "known-versions-3",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 52,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 28
+          },
+          "error": "",
+          "partition": "known-versions-4",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 47,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 33
+          },
+          "error": "",
+          "partition": "known-versions-5",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 51,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 29
+          },
+          "error": "",
+          "partition": "known-versions-6",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 48,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 32
+          },
+          "error": "",
+          "partition": "known-versions-7",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-8",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 48,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 32
+          },
+          "error": "",
+          "partition": "known-versions-9",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 56,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 24
+          },
+          "error": "",
+          "partition": "known-versions-10",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-11",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 47,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 33
+          },
+          "error": "",
+          "partition": "known-versions-12",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 48,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 32
+          },
+          "error": "",
+          "partition": "known-versions-13",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 55,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 25
+          },
+          "error": "",
+          "partition": "known-versions-14",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 49,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 31
+          },
+          "error": "",
+          "partition": "known-versions-15",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-16",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 52,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 28
+          },
+          "error": "",
+          "partition": "known-versions-17",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 44,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 36
+          },
+          "error": "",
+          "partition": "known-versions-18",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-19",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 52,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 28
+          },
+          "error": "",
+          "partition": "known-versions-20",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 56,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 24
+          },
+          "error": "",
+          "partition": "known-versions-21",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 52,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 28
+          },
+          "error": "",
+          "partition": "known-versions-22",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 54,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 26
+          },
+          "error": "",
+          "partition": "known-versions-23",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 54,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 26
+          },
+          "error": "",
+          "partition": "known-versions-24",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 56,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 24
+          },
+          "error": "",
+          "partition": "known-versions-25",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 49,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 31
+          },
+          "error": "",
+          "partition": "known-versions-26",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 57,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 23
+          },
+          "error": "",
+          "partition": "known-versions-27",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-28",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 48,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 32
+          },
+          "error": "",
+          "partition": "known-versions-29",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 58,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 22
+          },
+          "error": "",
+          "partition": "known-versions-30",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-31",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 55,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 25
+          },
+          "error": "",
+          "partition": "known-versions-32",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 60,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 20
+          },
+          "error": "",
+          "partition": "known-versions-33",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 48,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 32
+          },
+          "error": "",
+          "partition": "known-versions-34",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 49,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 31
+          },
+          "error": "",
+          "partition": "known-versions-35",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 46,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 34
+          },
+          "error": "",
+          "partition": "known-versions-36",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 58,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 22
+          },
+          "error": "",
+          "partition": "known-versions-37",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 53,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 27
+          },
+          "error": "",
+          "partition": "known-versions-38",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 49,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 31
+          },
+          "error": "",
+          "partition": "known-versions-39",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 51,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 29
+          },
+          "error": "",
+          "partition": "known-versions-40",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 49,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 31
+          },
+          "error": "",
+          "partition": "known-versions-41",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 54,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 26
+          },
+          "error": "",
+          "partition": "known-versions-42",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 57,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 23
+          },
+          "error": "",
+          "partition": "known-versions-43",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 51,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 29
+          },
+          "error": "",
+          "partition": "known-versions-44",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 50,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 30
+          },
+          "error": "",
+          "partition": "known-versions-45",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 55,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 25
+          },
+          "error": "",
+          "partition": "known-versions-46",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 47,
+            "repeated_observation": 66,
+            "retrieved": 66,
+            "review": 19
+          },
+          "error": "",
+          "partition": "known-versions-47",
+          "responses": 1,
+          "status": "ok"
+        }
+      ],
+      "responses": 69,
+      "source": "arxiv",
+      "status": "ok",
+      "unique_observations": 3746
+    },
+    {
+      "attempts": 163,
+      "counts": {
+        "missing_day": 3059,
+        "out_of_scope": 120245,
+        "outside_window": 39,
+        "relevant": 5591,
+        "repeated_observation": 20054,
+        "retrieved": 147267,
+        "review": 21392
+      },
+      "partitions": [
+        {
+          "attempts": 3,
+          "counts": {
+            "missing_day": 605,
+            "out_of_scope": 15,
+            "relevant": 480,
+            "retrieved": 2739,
+            "review": 2244
+          },
+          "error": "",
+          "partition": "pub-date: LLM agent",
+          "responses": 3,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "missing_day": 6,
+            "out_of_scope": 15,
+            "outside_window": 9,
+            "relevant": 340,
+            "repeated_observation": 1693,
+            "retrieved": 1933,
+            "review": 1569
+          },
+          "error": "",
+          "partition": "online-pub-date: LLM agent",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 108,
+            "repeated_observation": 317,
+            "retrieved": 317,
+            "review": 209
+          },
+          "error": "",
+          "partition": "posted-date: LLM agent",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 20,
+          "counts": {
+            "missing_day": 850,
+            "out_of_scope": 15818,
+            "relevant": 523,
+            "repeated_observation": 1656,
+            "retrieved": 19948,
+            "review": 3607
+          },
+          "error": "",
+          "partition": "pub-date: language model agent",
+          "responses": 20,
+          "status": "ok"
+        },
+        {
+          "attempts": 14,
+          "counts": {
+            "missing_day": 5,
+            "out_of_scope": 11117,
+            "outside_window": 12,
+            "relevant": 345,
+            "repeated_observation": 2568,
+            "retrieved": 13851,
+            "review": 2377
+          },
+          "error": "",
+          "partition": "online-pub-date: language model agent",
+          "responses": 14,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "out_of_scope": 1221,
+            "relevant": 146,
+            "repeated_observation": 664,
+            "retrieved": 1885,
+            "review": 518
+          },
+          "error": "",
+          "partition": "posted-date: language model agent",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "missing_day": 75,
+            "out_of_scope": 1,
+            "relevant": 533,
+            "repeated_observation": 67,
+            "retrieved": 534
+          },
+          "error": "",
+          "partition": "pub-date: agentic",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "missing_day": 3,
+            "out_of_scope": 1,
+            "relevant": 381,
+            "repeated_observation": 340,
+            "retrieved": 382
+          },
+          "error": "",
+          "partition": "online-pub-date: agentic",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 90,
+            "repeated_observation": 90,
+            "retrieved": 90
+          },
+          "error": "",
+          "partition": "posted-date: agentic",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "missing_day": 9,
+            "out_of_scope": 1482,
+            "relevant": 55,
+            "repeated_observation": 71,
+            "retrieved": 1619,
+            "review": 82
+          },
+          "error": "",
+          "partition": "pub-date: tool calling",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "out_of_scope": 1065,
+            "relevant": 32,
+            "repeated_observation": 92,
+            "retrieved": 1159,
+            "review": 62
+          },
+          "error": "",
+          "partition": "online-pub-date: tool calling",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "out_of_scope": 114,
+            "relevant": 19,
+            "repeated_observation": 36,
+            "retrieved": 150,
+            "review": 17
+          },
+          "error": "",
+          "partition": "posted-date: tool calling",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 24,
+          "counts": {
+            "missing_day": 447,
+            "out_of_scope": 20978,
+            "relevant": 412,
+            "repeated_observation": 1928,
+            "retrieved": 23247,
+            "review": 1857
+          },
+          "error": "",
+          "partition": "pub-date: tool-using agent",
+          "responses": 24,
+          "status": "ok"
+        },
+        {
+          "attempts": 17,
+          "counts": {
+            "missing_day": 3,
+            "out_of_scope": 13932,
+            "outside_window": 6,
+            "relevant": 282,
+            "repeated_observation": 1554,
+            "retrieved": 15521,
+            "review": 1301
+          },
+          "error": "",
+          "partition": "online-pub-date: tool-using agent",
+          "responses": 16,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "out_of_scope": 1329,
+            "relevant": 109,
+            "repeated_observation": 306,
+            "retrieved": 1635,
+            "review": 197
+          },
+          "error": "",
+          "partition": "posted-date: tool-using agent",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 3,
+          "counts": {
+            "missing_day": 387,
+            "out_of_scope": 474,
+            "relevant": 342,
+            "repeated_observation": 1578,
+            "retrieved": 2076,
+            "review": 1260
+          },
+          "error": "",
+          "partition": "pub-date: coding agent",
+          "responses": 3,
+          "status": "ok"
+        },
+        {
+          "attempts": 3,
+          "counts": {
+            "missing_day": 3,
+            "out_of_scope": 334,
+            "outside_window": 6,
+            "relevant": 246,
+            "repeated_observation": 1095,
+            "retrieved": 1436,
+            "review": 850
+          },
+          "error": "",
+          "partition": "online-pub-date: coding agent",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "out_of_scope": 51,
+            "relevant": 87,
+            "repeated_observation": 189,
+            "retrieved": 240,
+            "review": 102
+          },
+          "error": "",
+          "partition": "posted-date: coding agent",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 15,
+          "counts": {
+            "missing_day": 417,
+            "out_of_scope": 12054,
+            "relevant": 368,
+            "repeated_observation": 1669,
+            "retrieved": 13978,
+            "review": 1556
+          },
+          "error": "",
+          "partition": "pub-date: deep research agent",
+          "responses": 14,
+          "status": "ok"
+        },
+        {
+          "attempts": 10,
+          "counts": {
+            "missing_day": 3,
+            "out_of_scope": 8391,
+            "outside_window": 5,
+            "relevant": 260,
+            "repeated_observation": 1321,
+            "retrieved": 9739,
+            "review": 1083
+          },
+          "error": "",
+          "partition": "online-pub-date: deep research agent",
+          "responses": 10,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "out_of_scope": 817,
+            "relevant": 94,
+            "repeated_observation": 234,
+            "retrieved": 1051,
+            "review": 140
+          },
+          "error": "",
+          "partition": "posted-date: deep research agent",
+          "responses": 2,
+          "status": "ok"
+        },
+        {
+          "attempts": 19,
+          "counts": {
+            "missing_day": 245,
+            "out_of_scope": 17450,
+            "relevant": 180,
+            "repeated_observation": 1346,
+            "retrieved": 18905,
+            "review": 1275
+          },
+          "error": "",
+          "partition": "pub-date: model context protocol",
+          "responses": 19,
+          "status": "ok"
+        },
+        {
+          "attempts": 14,
+          "counts": {
+            "missing_day": 1,
+            "out_of_scope": 12127,
+            "outside_window": 1,
+            "relevant": 98,
+            "repeated_observation": 913,
+            "retrieved": 13046,
+            "review": 820
+          },
+          "error": "",
+          "partition": "online-pub-date: model context protocol",
+          "responses": 14,
+          "status": "ok"
+        },
+        {
+          "attempts": 2,
+          "counts": {
+            "out_of_scope": 1459,
+            "relevant": 61,
+            "repeated_observation": 327,
+            "retrieved": 1786,
+            "review": 266
+          },
+          "error": "",
+          "partition": "posted-date: model context protocol",
+          "responses": 2,
+          "status": "ok"
+        }
+      ],
+      "responses": 159,
+      "source": "crossref",
+      "status": "ok",
+      "unique_observations": 6929
+    }
+  ],
+  "start": "2026-11-06",
+  "started_utc": "2026-12-05T18:51:10+00:00",
+  "status": "degraded"
+}

@@ -180,6 +180,29 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.32814/inforis.v2i2.31",
+          "venue": "Jurnal Informatika dan Sistem Informasi"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "publication",
+          "record": "crossref:10.32814/inforis.v2i2.31"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "online_publication",
+          "record": "crossref:10.32814/inforis.v2i2.31"
+        }
+      ],
+      "title": "Kesesuaian Tugas dan Teknologi Pada Pemanfaatan AI Agent oleh Dosen Informatika"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
           "url": "https://doi.org/10.17485/ijst/v19i42.1305",
           "venue": "Indian Journal Of Science And Technology"
         }
@@ -337,6 +360,12 @@
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.34133/space.0813",
+          "venue": "Space: Science & Technology"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/395f40d7e0ff8e89c3240ab590021e32426c43c4",
           "venue": "Space: Science & Technology"
         }
       ],
@@ -497,6 +526,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1093/jalm/jfag192",
           "venue": "The Journal of Applied Laboratory Medicine"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/8a5273830deb3d5e35416f70e071aa8122d271ab",
+          "venue": "The Journal of Applied Laboratory Medicine"
         }
       ],
       "signals": [
@@ -509,9 +544,14 @@
           "date": "2026-12-04",
           "event": "online_publication",
           "record": "crossref:10.1093/jalm/jfag192"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "semantic_scholar:8a5273830deb3d5e35416f70e071aa8122d271ab"
         }
       ],
-      "title": "A Feasibility Study Evaluating Agentic Artificial Intelligence for Clinical Laboratory Analytics Tasks"
+      "title": "A Feasibility Study Evaluating Agentic Artificial Intelligence for Clinical Laboratory Analytics Tasks."
     },
     {
       "evidence": [
