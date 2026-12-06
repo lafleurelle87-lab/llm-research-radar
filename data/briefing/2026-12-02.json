@@ -203,26 +203,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2611.39847"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:64d4bf55138426fe838774576fecf881d8bb9570"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:0094dba4af889a93743c2d6b132b332002abc4e9"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7242022374"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
-          "record": "arxiv:2611.39847"
         }
       ],
       "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop"
@@ -460,6 +440,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.23950v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.23950",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -1117,6 +1103,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.31117v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.31117",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -1147,16 +1139,6 @@
         {
           "date": "2026-12-02",
           "event": "source_revision",
-          "record": "arxiv:2611.39809"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7241961451"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
           "record": "arxiv:2611.39809"
         }
       ],
@@ -1336,16 +1318,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2611.39728"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7242021057"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
-          "record": "arxiv:2611.39728"
         }
       ],
       "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents"
@@ -1381,26 +1353,6 @@
         {
           "date": "2026-12-02",
           "event": "source_revision",
-          "record": "arxiv:2611.39546"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:3421b57df07ef729c9757a2fc715bf80d471d80b"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:0e87d90075db8225b35c6fb5a256e676e9e2e12d"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7242008899"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
           "record": "arxiv:2611.39546"
         }
       ],
@@ -1708,6 +1660,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.04685",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/9863c233e0b5224368f165efdec9ebb93d092b8a",
@@ -1825,6 +1783,29 @@
         }
       ],
       "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24736883",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-02",
+          "event": "index_publication",
+          "record": "openalex:W7242267433"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7242267433"
+        }
+      ],
+      "title": "Replication package for \"Do Agent-Security Benchmarks Test What Breaks? Mapping Disclosed Vulnerabilities in LLM-Agent Software to Six Benchmarks\""
     },
     {
       "evidence": [
@@ -2267,21 +2248,6 @@
         {
           "date": "2026-12-02",
           "event": "source_revision",
-          "record": "arxiv:2611.39561"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:585cc1cbebc33f582d51f60ff9cd6a23c9c31a20"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7241966203"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
           "record": "arxiv:2611.39561"
         }
       ],
@@ -3295,6 +3261,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3390/publications14040085",
           "venue": "Publications"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.3390/publications14040085",
+          "venue": "Publications"
         }
       ],
       "signals": [
@@ -3307,6 +3279,11 @@
           "date": "2026-12-02",
           "event": "online_publication",
           "record": "crossref:10.3390/publications14040085"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "index_publication",
+          "record": "openalex:W7242430382"
         }
       ],
       "title": "Integration of Agent Skill Invocation and Ontology Collaboration as a New Lens for Knowledge Construction from Classical Texts"
@@ -3491,16 +3468,6 @@
         {
           "date": "2026-12-02",
           "event": "source_revision",
-          "record": "arxiv:2611.39595"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7241938999"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
           "record": "arxiv:2611.39595"
         }
       ],
@@ -3787,6 +3754,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.03069v1",
           "venue": ""
+        },
+        {
+          "kind": "erratum",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.03069",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -4316,6 +4289,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.34612v3",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.34612",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -4681,6 +4660,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.31082v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.31082",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -4849,6 +4834,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.25041v3",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.25041",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -5048,6 +5039,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.34754v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.34754",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -5985,6 +5982,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.32342/anujph.2026.32.20",
           "venue": "Alfred Nobel University Journal of PhilologyANUJP"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/04cdddeea3949ed124d04806e3e8cce867ef7a1b",
+          "venue": "Alfred Nobel University Journal of PhilologyANUJP"
         }
       ],
       "signals": [
@@ -5997,6 +6000,11 @@
           "date": "2026-12-02",
           "event": "online_publication",
           "record": "crossref:10.32342/anujph.2026.32.20"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "index_publication",
+          "record": "semantic_scholar:04cdddeea3949ed124d04806e3e8cce867ef7a1b"
         }
       ],
       "title": "A three-dimensional model of role-based speaking scaffolding for professional English- language panel interaction on agentic AI"

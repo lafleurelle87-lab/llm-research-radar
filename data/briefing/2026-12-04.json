@@ -27,6 +27,42 @@
     {
       "evidence": [
         {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/jq42u",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242571724"
+        }
+      ],
+      "title": "What Agents Say Is Not What They Do: A Self-Report–Behaviour Dissociation in Population-Calibrated LLM Agent Societies"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24810876",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242566331"
+        }
+      ],
+      "title": "Volume 3 — Systems Architecture: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.1111/exsy.70518",
@@ -96,6 +132,132 @@
     {
       "evidence": [
         {
+          "kind": "dissertation",
+          "source": "openalex",
+          "url": "https://doi.org/10.7274/35113249",
+          "venue": "University of Notre Dame"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242624191"
+        }
+      ],
+      "title": "Teaming in the AI Era: AI-Augmented Frameworks and Systems for Forming, Studying, and Optimizing Human Teams"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24847713",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242584394"
+        }
+      ],
+      "title": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.20998/2413-4295.2026.04.04",
+          "venue": "Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242634645"
+        }
+      ],
+      "title": "SOFTWARE ARCHITECTURE OF AN INTELLIGENT SYSTEM FOR LOAD ANALYSIS AND SUPPORT OF ADAPTIVE DESIGN OF DISTRIBUTED DATABASES"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24837580",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242647124"
+        }
+      ],
+      "title": "Reviewing the reviewers (I): what four levels of LLM code review find per token in a single-user, multi-agent workshop"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24816900",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242640467"
+        }
+      ],
+      "title": "Replication Package for \"Beyond Pooled Averages and Compliance: Cooperation Mechanisms Among LLM Agents in an Iterated Prisoner's Dilemma\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24848745",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242594182"
+        }
+      ],
+      "title": "RegisterLoRA: Fixed-Size Associative and Scalar Working Memory for Frozen LLMs"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24836236",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242585483"
+        }
+      ],
+      "title": "Red Teaming and Evaluation Benchmarks for LLM Agent Safety: A Systematic Review and Open Challenges"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.21203/rs.3.rs-11693141/v1",
@@ -155,10 +317,52 @@
     {
       "evidence": [
         {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24844364",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242569697"
+        }
+      ],
+      "title": "Materiais suplementares do TCC \"Análise de Requisitos e Testes de Software com Inteligência Artificial Generativa: Uma Abordagem Multiagente\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.26434/chemrxiv.15013326/v1",
+          "venue": "ChemRxiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242637091"
+        }
+      ],
+      "title": "Marginal-Audit Candidacy for Closed-Loop Reaction Campaign Planner Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.21203/rs.3.rs-11933978/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.21203/rs.3.rs-11933978/v1",
+          "venue": "Research Square"
         }
       ],
       "signals": [
@@ -169,11 +373,34 @@
         },
         {
           "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242640093"
+        },
+        {
+          "date": "2026-12-04",
           "event": "first_posted",
           "record": "crossref:10.21203/rs.3.rs-11933978/v1"
         }
       ],
       "title": "Large Language Model Agents Outperform Particle-Swarm Optimization for Well Placement with Far Fewer Simulations: A Controlled Study of What the Agent Needs"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24832200",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242588242"
+        }
+      ],
+      "title": "Ladder of Consent — RT-6b: closed loophole boundary R-S1b, 15-run probe"
     },
     {
       "evidence": [
@@ -238,6 +465,24 @@
         }
       ],
       "title": "How agentic AI reshapes the engineering industry"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24808744",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242585839"
+        }
+      ],
+      "title": "GAEF reference implementation: Governance-Aware Execution Framework for enterprise AI agents in financial systems"
     },
     {
       "evidence": [
@@ -357,6 +602,130 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24829257",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242625482"
+        }
+      ],
+      "title": "Early failure prediction for large language model agents: code and derived data"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24847643",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242634184"
+        }
+      ],
+      "title": "Digital Phases of Prime Polynomials over F_q[T]: Zero-Sorry Lean 4 Formalization (30 Theorems), AI-Assisted Research Draft, and Verification Suite"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1080/0144929x.2026.2773666",
+          "venue": "Behaviour & Information Technology"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1080/0144929x.2026.2773666",
+          "venue": "Behaviour and Information Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "publication",
+          "record": "crossref:10.1080/0144929x.2026.2773666"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "online_publication",
+          "record": "crossref:10.1080/0144929x.2026.2773666"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242954591"
+        }
+      ],
+      "title": "Design and evaluation of theory-guided LLM dialogue for addressing ambivalence in health behaviour change"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24816976",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242564246"
+        }
+      ],
+      "title": "DependencyBench: A Diagnostic Protocol for Operational Reliability in Autonomous LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24835841",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242603369"
+        }
+      ],
+      "title": "Data and code for Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24836801",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242578217"
+        }
+      ],
+      "title": "Countermodel-grounded reasoning for language-model agents: data and code (behavioural truth tables, local checks and countermodel exchange for Qwen2.5-7B, Llama-3.1-8B, Mistral-7B and Gemma-2-9B)"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.34133/space.0813",
@@ -399,10 +768,34 @@
     {
       "evidence": [
         {
+          "kind": "report",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24829060",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242573525"
+        }
+      ],
+      "title": "Autonomous Multi-Agentic AI Pentester"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.21203/rs.3.rs-11707258/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.21203/rs.3.rs-11707258/v1",
+          "venue": "Research Square"
         }
       ],
       "signals": [
@@ -413,11 +806,70 @@
         },
         {
           "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242641826"
+        },
+        {
+          "date": "2026-12-04",
           "event": "first_posted",
           "record": "crossref:10.21203/rs.3.rs-11707258/v1"
         }
       ],
       "title": "Automated scanning electron microscopy using a multi-agent vision-language-model system"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/gm7fv",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242591385"
+        }
+      ],
+      "title": "Analog Hardware Trojans: A PRISMA-Based Systematic Review and Gap Analysis based on TrustHub, CWE, and NIST"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24847649",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242616914"
+        }
+      ],
+      "title": "All-Order Gowers Uniformity, Nonclassical Polynomial-Phase Disjointness, and k-Point Chowla for the Mobius Function over F_{2^a}[T]: Zero-Sorry Lean 4 Formalization (22 Theorems), AI-Assisted Research Draft, and Verification Suite"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24816723",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242604539"
+        }
+      ],
+      "title": "Agentra: A Modular, High-Performance Web Interaction Middleware for Autonomous LLM Agents"
     },
     {
       "evidence": [
@@ -518,6 +970,60 @@
         }
       ],
       "title": "AI agents and agentic AI in interactive learning environments: a systematic review of AI autonomy and human self-regulated learning"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.3390/math14234483",
+          "venue": "Mathematics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7131460832"
+        }
+      ],
+      "title": "AI Agents for Variational Quantum Circuit Design"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24824034",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242613879"
+        }
+      ],
+      "title": "ACOS: An Agentic Operations Platform for Small and Medium Enterprises"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.13140/rg.2.2.17710.34887",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-04",
+          "event": "index_publication",
+          "record": "openalex:W7242570506"
+        }
+      ],
+      "title": "A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform"
     },
     {
       "evidence": [

@@ -342,6 +342,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.32196",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/302a16481937487ed0c5bd2ce250cadbba86f1e5",
@@ -1696,6 +1702,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.34762",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/15bb49d49627c03f1d3f84ad1acd647d12b2117b",
@@ -2101,6 +2113,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.33700v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.33700",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -3078,16 +3096,6 @@
           "date": "2026-11-30",
           "event": "first_submission",
           "record": "arxiv:2611.40161"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:921b9efd55480e68d19257b78f35252105646011"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7241947349"
         }
       ],
       "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing"
@@ -3224,6 +3232,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.29802",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/087f63dd074ff385319747d4ec7b6759ba2eb9b2",
@@ -3286,6 +3300,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.16493v3",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.16493",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -3462,6 +3482,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.9708/jksci.2026.31.11.379",
           "venue": "Journal of the Korea Society of Computer and Information"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.9708/jksci.2026.31.11.379",
+          "venue": "Journal of the Korea Society of Computer and Information"
         }
       ],
       "signals": [
@@ -3469,6 +3495,11 @@
           "date": "2026-11-30",
           "event": "publication",
           "record": "crossref:10.9708/jksci.2026.31.11.379"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "index_publication",
+          "record": "openalex:W7242624776"
         }
       ],
       "title": "Quantifying Internal Data Exposure in an Open-Source Multi-Tool LLM Agent for IT Service Management"
@@ -4599,6 +4630,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.10592",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/8453a01dc0249f079e5138083816d927c103a3f7",
@@ -5209,6 +5246,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.29519v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.29519",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -5878,24 +5921,6 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.24698261",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7241975359"
-        }
-      ],
-      "title": "Indirect Prompt Injection Across English, Hausa and Nigerian Pidgin in Tool-Using Banking Agents: A Pre-Specified Pilot Evaluation"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24685899",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -5934,6 +5959,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.17534v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.17534",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -6156,6 +6187,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.40259v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.40259",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -7621,6 +7658,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.37204",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/32603065ae80c667eaa3112aa505fec211bf5a5d",
@@ -7683,6 +7726,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.33093/ijoras.2026.8.3.14",
           "venue": "International Journal on Robotics Automation and Sciences"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/05c64f7ac895d59f7a1c7cb7f2082f9e5c26ba87",
+          "venue": "International Journal on Robotics Automation and Sciences"
         }
       ],
       "signals": [
@@ -7695,6 +7744,11 @@
           "date": "2026-11-30",
           "event": "online_publication",
           "record": "crossref:10.33093/ijoras.2026.8.3.14"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "index_publication",
+          "record": "semantic_scholar:05c64f7ac895d59f7a1c7cb7f2082f9e5c26ba87"
         }
       ],
       "title": "Decentralized Agentic Edge Intelligence for Real-Time Urban Resource Management Using Digital Twins"
@@ -8894,6 +8948,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.cam.2026.118348",
+          "venue": "Journal of Computational and Applied Mathematics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-11-30",
+          "event": "index_publication",
+          "record": "openalex:W7241641674"
+        }
+      ],
+      "title": "BayesGuard-Agent: Adaptive Bayesian action-risk governance for tool-using LLM agents on the microsoft LLMail-Inject benchmark"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.40640v1",
@@ -9805,6 +9877,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.33093/ijoras.2026.8.3.15",
           "venue": "International Journal on Robotics Automation and Sciences"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0b5dfadb223765363a9e592e413dce890fc62bd2",
+          "venue": "International Journal on Robotics Automation and Sciences"
         }
       ],
       "signals": [
@@ -9817,6 +9895,11 @@
           "date": "2026-11-30",
           "event": "online_publication",
           "record": "crossref:10.33093/ijoras.2026.8.3.15"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "index_publication",
+          "record": "semantic_scholar:0b5dfadb223765363a9e592e413dce890fc62bd2"
         }
       ],
       "title": "Agentic AI for Autonomous Threat Hunting and Adaptive Cyber Defense in Edge Networks"
@@ -11058,6 +11141,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.30013v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.30013",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",

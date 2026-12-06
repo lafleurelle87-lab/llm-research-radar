@@ -4,6 +4,114 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24860431",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7243250938"
+        }
+      ],
+      "title": "prefdyn-lab: structural diagnostics for relational state in LLM agent memory"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24860220",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7243913769"
+        }
+      ],
+      "title": "Unconditional Landau-Iwaniec P_2 Theorem for C^2 + B over Every Characteristic-2 Finite Field F_{2^a}[T], Prime-Argument P^2 + B, and Higher Frobenius C^p + B: Zero-Sorry Lean 4 Formalization (27 Theorems), AI-Assisted Research Draft, and Verification Suite"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1007/s44163-026-02859-9",
+          "venue": "Discover Artificial Intelligence"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7243327118"
+        }
+      ],
+      "title": "Retrieval-augmented generation (RAG): a comprehensive survey of architectures, optimization strategies, and open challenges"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24840297",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7242627054"
+        }
+      ],
+      "title": "Replication package for \"Verify Before You Spend: Measuring the Commitment Gap in Runtime Policy Verification of LLM Agent Trajectories\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.83249/m9f7-vk90",
+          "venue": "alphaXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7242935981"
+        }
+      ],
+      "title": "Reading the Plan: Multi-Horizon Future-Action Prediction From Frozen Hidden States in LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24869427",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7244826520"
+        }
+      ],
+      "title": "Preprint: A Question-Conditioned Graph Neural Network versus LLM Agents for Automatic Building-Code Compliance"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.1007/s10916-026-02497-9",
@@ -31,6 +139,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1021/acs.jctc.6c02206",
           "venue": "Journal of Chemical Theory and Computation"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1021/acs.jctc.6c02206",
+          "venue": "Journal of Chemical Theory and Computation"
         }
       ],
       "signals": [
@@ -43,6 +157,11 @@
           "date": "2026-12-05",
           "event": "online_publication",
           "record": "crossref:10.1021/acs.jctc.6c02206"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7124427913"
         }
       ],
       "title": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics"
@@ -54,6 +173,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1111/tgis.70447",
           "venue": "Transactions in GIS"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1111/tgis.70447",
+          "venue": "Transactions in GIS"
         }
       ],
       "signals": [
@@ -61,6 +186,11 @@
           "date": "2026-12-05",
           "event": "online_publication",
           "record": "crossref:10.1111/tgis.70447"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7243080070"
         }
       ],
       "title": "GeoDis ‐Act: Spatio‐Temporal and Context‐Aware ReAct Logistics Dispatching via a Fine‐Tuned LLM and Graph Representation"
@@ -91,10 +221,52 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24861069",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7244670578"
+        }
+      ],
+      "title": "Deciding Before the Agent Acts: A Request-Bound Tool-Call Layer, a Per-Cell Reachability Prediction, and an Exact Model-Free Bound on AgentDojo"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24855869",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7242920823"
+        }
+      ],
+      "title": "Comparing Disclosure Protocols for Hidden-Profile LLM Agents: Code and Data"
+    },
+    {
+      "evidence": [
+        {
           "kind": "book-chapter",
           "source": "crossref",
           "url": "https://doi.org/10.1007/978-3-032-46380-7_38",
           "venue": "Communications in Computer and Information Science"
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.1007/978-3-032-46380-7_38",
+          "venue": "Communications in computer and information science"
         }
       ],
       "signals": [
@@ -107,6 +279,11 @@
           "date": "2026-12-05",
           "event": "online_publication",
           "record": "crossref:10.1007/978-3-032-46380-7_38"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7242610364"
         }
       ],
       "title": "Assessing and Mitigating the Cybersecurity Risks of Agentic AI in Smart Agriculture"
@@ -133,6 +310,29 @@
         }
       ],
       "title": "AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.26437/4ngd7e19",
+          "venue": "AFRICAN JOURNAL OF APPLIED RESEARCH"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "publication",
+          "record": "crossref:10.26437/4ngd7e19"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "online_publication",
+          "record": "crossref:10.26437/4ngd7e19"
+        }
+      ],
+      "title": "Agentic AI-Based Multi-Agent Decision Intelligence for Context-Aware Human Resource Management"
     }
   ]
 }

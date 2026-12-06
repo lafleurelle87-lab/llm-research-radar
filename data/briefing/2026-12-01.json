@@ -433,6 +433,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.35783v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.35783",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -1367,6 +1373,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1007/s11432-025-4978-2",
           "venue": "Science China Information Sciences"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1007/s11432-025-4978-2",
+          "venue": "Science China Information Sciences"
         }
       ],
       "signals": [
@@ -1374,6 +1386,11 @@
           "date": "2026-12-01",
           "event": "online_publication",
           "record": "crossref:10.1007/s11432-025-4978-2"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W4403884007"
         }
       ],
       "title": "Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration"
@@ -1568,24 +1585,6 @@
         }
       ],
       "title": "Silent defects in engineering libraries and wrong decisions by tool-using language-model agents: data"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "software",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.24708478",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7241965638"
-        }
-      ],
-      "title": "Silent defects in engineering libraries and wrong decisions by tool-using language-model agents: code and study materials"
     },
     {
       "evidence": [
@@ -1998,24 +1997,6 @@
         }
       ],
       "title": "ResQConnect: AI-assisted disaster response and task synthesis system with agentic RAG"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "dataset",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.24736883",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242267433"
-        }
-      ],
-      "title": "Replication package for \"Do Agent-Security Benchmarks Test What Breaks? Mapping Disclosed Vulnerabilities in LLM-Agent Software to Six Benchmarks\""
     },
     {
       "evidence": [
@@ -2802,6 +2783,30 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.nlp.2026.100245",
+          "venue": "Natural Language Processing Journal"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.nlp.2026.100245",
+          "venue": "Natural Language Processing Journal"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7242617986"
+        }
+      ],
+      "title": "Orchestration-Level Prompt-Injection Defense for Multi-Agent LLM Systems: Placement, Linguistic Limits of Detection, and Measurement Reliability"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.01499v1",
@@ -3005,6 +3010,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.30017v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.30017",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -3259,6 +3270,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.38050v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.38050",
+          "venue": "arXiv"
         },
         {
           "kind": "Review",
@@ -3822,6 +3839,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.23702",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/42424066cde2d5359f2e2f37b3caa65107ce227e",
@@ -3856,16 +3879,6 @@
         {
           "date": "2026-12-01",
           "event": "source_revision",
-          "record": "arxiv:2611.39507"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7242003320"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
           "record": "arxiv:2611.39507"
         }
       ],
@@ -3936,6 +3949,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.27596v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.27596",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -4062,6 +4081,29 @@
         }
       ],
       "title": "Integrating Agentic Artificial Intelligence into Architectural Design Studio Pedagogy"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24698261",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7241975359"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "index_publication",
+          "record": "openalex:W7241975359"
+        }
+      ],
+      "title": "Indirect Prompt Injection Across English, Hausa and Nigerian Pidgin in Tool-Using Banking Agents: A Pre-Specified Pilot Evaluation"
     },
     {
       "evidence": [
@@ -4692,6 +4734,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.21203/rs.3.rs-11787193/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.21203/rs.3.rs-11787193/v1",
+          "venue": "Research Square"
         }
       ],
       "signals": [
@@ -4987,6 +5035,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.29716v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.29716",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -5153,21 +5207,6 @@
         {
           "date": "2026-12-01",
           "event": "source_revision",
-          "record": "arxiv:2611.39308"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:76231a76d17b2be59b8d238388418ef9e39d281e"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7242001102"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
           "record": "arxiv:2611.39308"
         }
       ],
@@ -5688,6 +5727,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.21203/rs.3.rs-11810033/v1",
+          "venue": "Research Square"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/48c1692250c80933d890e4cd3fca73f67a5da651",
@@ -5868,11 +5913,6 @@
           "date": "2026-12-01",
           "event": "first_submission",
           "record": "arxiv:2612.01334"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:7e24eff1692ed796b6c2521ee1dfa4245020bd60"
         }
       ],
       "title": "Deadlock-Free Parallel Regions for Projected Workflows"
@@ -5960,6 +6000,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.13355v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.13355",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -6158,6 +6204,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.00629v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.00629",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -6287,6 +6339,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.36927v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.36927",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -6582,6 +6640,12 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1016/j.ssaho.2026.104082",
+          "venue": "Social Sciences & Humanities Open"
+        },
+        {
+          "kind": "review",
+          "source": "openalex",
           "url": "https://doi.org/10.1016/j.ssaho.2026.104082",
           "venue": "Social Sciences & Humanities Open"
         },
@@ -7052,6 +7116,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1088/2632-2153/aec5b9",
+          "venue": "Machine Learning Science and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7167667599"
+        }
+      ],
+      "title": "Articulating assumptions in AI-generated scientific analyses through task decomposition"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.00888v1",
@@ -7109,6 +7191,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.37849v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.37849",
+          "venue": "arXiv"
         },
         {
           "kind": "unknown",
@@ -7399,16 +7487,6 @@
           "date": "2026-12-01",
           "event": "source_revision",
           "record": "arxiv:2611.39572"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "index_publication",
-          "record": "openalex:W7241996230"
-        },
-        {
-          "date": "2026-11-29",
-          "event": "first_submission",
-          "record": "arxiv:2611.39572"
         }
       ],
       "title": "Agentic Robotics: A Functional Perspective"
@@ -7418,6 +7496,12 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.3390/computers15120885",
+          "venue": "Computers"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.3390/computers15120885",
           "venue": "Computers"
         }
@@ -7432,6 +7516,11 @@
           "date": "2026-12-01",
           "event": "online_publication",
           "record": "crossref:10.3390/computers15120885"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7242498031"
         }
       ],
       "title": "Agentic Regulated Learning: A Bounded, Deterministic Governance Architecture for Process-Level Explainability in Adaptive Learning Systems"
@@ -8025,6 +8114,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.02028",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/73d92649a1ace8a2c04fe261beced86fcd6d7a19",
@@ -8088,6 +8183,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.24517v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.24517",
+          "venue": "arXiv"
         },
         {
           "kind": "Review",
@@ -8413,6 +8514,30 @@
         }
       ],
       "title": "A Failure-Mode Taxonomy for LLM-Agent Services: An Empirical Mining Study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.55041/ijsrem69856",
+          "venue": "International Journal of Scientific Research in Engineering and Management"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.55041/ijsrem69856",
+          "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-01",
+          "event": "index_publication",
+          "record": "openalex:W7244501480"
+        }
+      ],
+      "title": "A Comparative Study of Architectures for LLM-Based Computer-Use Agents: Planning, Grounding, Safety and Evaluation"
     },
     {
       "evidence": [
