@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-06T18:46:56+00:00",
+  "checked_utc": "2026-12-07T23:54:33+00:00",
   "results": [
     {
       "attempts": 1,
@@ -20,10 +20,11 @@
       "status": "ok"
     },
     {
-      "attempts": 1,
-      "responses": 1,
+      "attempts": 3,
+      "error": "HTTP 429",
+      "responses": 0,
       "source": "semantic_scholar",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "attempts": 1,

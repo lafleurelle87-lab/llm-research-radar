@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/978-981-92-8786-4_31",
+          "venue": "Communications in Computer and Information Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.1007/978-981-92-8786-4_31"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "online_publication",
+          "record": "crossref:10.1007/978-981-92-8786-4_31"
+        }
+      ],
+      "title": "Separating Task Necessity from Cache Freshness in Tool Routing for Large Language Model Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1108/lhtn-11-2026-0248",
+          "venue": "Library Hi Tech News"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.1108/lhtn-11-2026-0248"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "online_publication",
+          "record": "crossref:10.1108/lhtn-11-2026-0248"
+        }
+      ],
+      "title": "BULibAssist: building an agentic AI library assistant with hybrid retrieval-augmented generation and open-source library systems"
+    }
+  ]
+}

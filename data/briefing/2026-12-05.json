@@ -22,6 +22,29 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.2196/preprints.118628",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "publication",
+          "record": "crossref:10.2196/preprints.118628"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "first_posted",
+          "record": "crossref:10.2196/preprints.118628"
+        }
+      ],
+      "title": "Verification-First Multi-Agent System for End-to-End Real-World Evidence Studies: Development and Evaluation Study (Preprint)"
+    },
+    {
+      "evidence": [
+        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24860220",
@@ -43,6 +66,12 @@
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.1007/s44163-026-02859-9",
+          "venue": "Discover Artificial Intelligence"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2f0df213f47843fc0d56075a4a55950b3146ca91",
           "venue": "Discover Artificial Intelligence"
         }
       ],
@@ -114,6 +143,24 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.51583/ijltemas.2026.151100156",
+          "venue": "International Journal of Latest Technology in Engineering, Management & Applied Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "online_publication",
+          "record": "crossref:10.51583/ijltemas.2026.151100156"
+        }
+      ],
+      "title": "Operationalising Trust and Governance for Agentic AI: An Enterprise Architecture Framework for Autonomous Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
           "url": "https://doi.org/10.1007/s10916-026-02497-9",
           "venue": "Journal of Medical Systems"
         }
@@ -145,6 +192,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.1021/acs.jctc.6c02206",
           "venue": "Journal of Chemical Theory and Computation"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5fc3c1256ef6a26baa84ce2f86e07b2e15bb1e3d",
+          "venue": "Journal of Chemical Theory and Computation"
         }
       ],
       "signals": [
@@ -161,10 +214,15 @@
         {
           "date": "2026-12-05",
           "event": "index_publication",
+          "record": "semantic_scholar:5fc3c1256ef6a26baa84ce2f86e07b2e15bb1e3d"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
           "record": "openalex:W7124427913"
         }
       ],
-      "title": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics"
+      "title": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics."
     },
     {
       "evidence": [
@@ -186,11 +244,6 @@
           "date": "2026-12-05",
           "event": "online_publication",
           "record": "crossref:10.1111/tgis.70447"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7243080070"
         }
       ],
       "title": "GeoDis ‐Act: Spatio‐Temporal and Context‐Aware ReAct Logistics Dispatching via a Fine‐Tuned LLM and Graph Representation"
@@ -295,6 +348,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1021/acs.jcim.6c02959",
           "venue": "Journal of Chemical Information and Modeling"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1cf41941495dd4dc6c26a551ae4ce3251ffbff20",
+          "venue": "Journal of Chemical Information and Modeling"
         }
       ],
       "signals": [
@@ -307,9 +366,37 @@
           "date": "2026-12-05",
           "event": "online_publication",
           "record": "crossref:10.1021/acs.jcim.6c02959"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "semantic_scholar:1cf41941495dd4dc6c26a551ae4ce3251ffbff20"
         }
       ],
       "title": "AlloyAgent: An Auditable Agent for Composition Design and Atomistic Simulations of Alloys"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.90491",
+          "venue": "International Journal For Multidisciplinary Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "publication",
+          "record": "crossref:10.36948/ijfmr.2026.v08i06.90491"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "online_publication",
+          "record": "crossref:10.36948/ijfmr.2026.v08i06.90491"
+        }
+      ],
+      "title": "Agentic-SOC A Multi-Agent Framework for Autonomous Credential & Token Defense"
     },
     {
       "evidence": [

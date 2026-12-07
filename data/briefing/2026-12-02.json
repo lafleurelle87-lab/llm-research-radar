@@ -1199,21 +1199,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2612.02064"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:1a66192edc7c1bf0b6928eb1d660d34add969a37"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242147758"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "first_submission",
-          "record": "arxiv:2612.02064"
         }
       ],
       "title": "Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval"
@@ -1250,21 +1235,6 @@
           "date": "2026-12-02",
           "event": "index_publication",
           "record": "openalex:W7242201046"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "semantic_scholar:7ce8b80a7807d22128f915b695948082db358538"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7241995327"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "first_submission",
-          "record": "arxiv:2611.41883"
         }
       ],
       "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?"
@@ -1425,16 +1395,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2611.40686"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7241954306"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "first_submission",
-          "record": "arxiv:2611.40686"
         }
       ],
       "title": "Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents"
@@ -1581,46 +1541,6 @@
         }
       ],
       "title": "Robust Tool Selection Beyond Description Matching"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.03452v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.03452",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/25b72f697f7013213b26dfda94fa9f32602d0734",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "semantic_scholar:25b72f697f7013213b26dfda94fa9f32602d0734"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "openalex:W7242384372"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "first_submission",
-          "record": "arxiv:2612.03452"
-        }
-      ],
-      "title": "Robot Control Does Not Make Agents More Robust to Visual Attacks"
     },
     {
       "evidence": [
@@ -1798,11 +1718,6 @@
           "date": "2026-12-02",
           "event": "index_publication",
           "record": "openalex:W7242267433"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242267433"
         }
       ],
       "title": "Replication package for \"Do Agent-Security Benchmarks Test What Breaks? Mapping Disclosed Vulnerabilities in LLM-Agent Software to Six Benchmarks\""
@@ -1971,16 +1886,6 @@
         {
           "date": "2026-12-02",
           "event": "source_revision",
-          "record": "arxiv:2611.40408"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7241972227"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "first_submission",
           "record": "arxiv:2611.40408"
         }
       ],
@@ -2353,16 +2258,6 @@
           "date": "2026-12-02",
           "event": "online_publication",
           "record": "crossref:10.1145/3857378"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "publication",
-          "record": "crossref:10.1145/3857378"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7242191760"
         }
       ],
       "title": "P4Bench: A Scalable and Adaptive Oracle-Backed Benchmark for P4 Programming with Large Language Models"
@@ -2691,21 +2586,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2611.41874"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "semantic_scholar:f1b8cdad4fbc2a151a4cc5395b2966b7a7720c30"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7241996212"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "first_submission",
-          "record": "arxiv:2611.41874"
         }
       ],
       "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context"
@@ -2846,16 +2726,6 @@
           "date": "2026-12-02",
           "event": "first_submission",
           "record": "arxiv:2612.02878"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:115b1bca6781614526498e9a4b399e526a193a84"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242346283"
         }
       ],
       "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation"
@@ -3353,6 +3223,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.60923/issn.2532-8816/25600",
           "venue": "Umanistica Digitale"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3b706eac29eae47ab3f46dc689bd2c345636ef45",
+          "venue": "Umanistica Digitale"
         }
       ],
       "signals": [
@@ -3365,6 +3241,11 @@
           "date": "2026-12-02",
           "event": "online_publication",
           "record": "crossref:10.60923/issn.2532-8816/25600"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "index_publication",
+          "record": "semantic_scholar:3b706eac29eae47ab3f46dc689bd2c345636ef45"
         }
       ],
       "title": "Human-LLM Synergy in Higher Education Publishing: Two GPT Use Cases within Editorial Pipelines"
@@ -3698,11 +3579,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2612.01798"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "first_submission",
-          "record": "arxiv:2612.01798"
         }
       ],
       "title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation"
@@ -3899,16 +3775,6 @@
           "date": "2026-12-02",
           "event": "first_submission",
           "record": "arxiv:2612.02894"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:59f7cc9e7204daa54e2efaf8c0b7bad4e08140ea"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242346130"
         }
       ],
       "title": "Forecast Information: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement"
@@ -4319,6 +4185,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.22598/pi-be/2026.2.43150",
           "venue": "Poslovna izvrsnost - Business excellence"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/518673e3e0bbd01bfc869c9ed5147161032ca40d",
+          "venue": "Poslovna izvrsnost - Business excellence"
         }
       ],
       "signals": [
@@ -4331,6 +4203,11 @@
           "date": "2026-12-02",
           "event": "online_publication",
           "record": "crossref:10.22598/pi-be/2026.2.43150"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "index_publication",
+          "record": "semantic_scholar:518673e3e0bbd01bfc869c9ed5147161032ca40d"
         },
         {
           "date": "2026-12-02",
@@ -4366,21 +4243,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2612.01313"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:2f9ee9b4fe0e446b565d9463f8e6ecc353f96ca0"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242159887"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "first_submission",
-          "record": "arxiv:2612.01313"
         }
       ],
       "title": "Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning"
@@ -4388,42 +4250,26 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.04162v1",
+          "kind": "peer-review",
+          "source": "crossref",
+          "url": "https://doi.org/10.1039/d6dd00753h/v2/decision1",
           "venue": ""
         },
         {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.04162",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/1e45bdc2f8e36a3bd69fd2df4f857b5109f96b73",
+          "kind": "peer-review",
+          "source": "crossref",
+          "url": "https://doi.org/10.1039/d6dd00753h/v3/decision1",
           "venue": ""
         }
       ],
       "signals": [
         {
           "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "semantic_scholar:1e45bdc2f8e36a3bd69fd2df4f857b5109f96b73"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "openalex:W7242373138"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "first_submission",
-          "record": "arxiv:2612.04162"
+          "event": "publication",
+          "record": "crossref:10.1039/d6dd00753h/v3/decision1"
         }
       ],
-      "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale"
+      "title": "Decision letter for \"A traceable agentic framework for chemistry research query and analysis with ThermoML database\""
     },
     {
       "evidence": [
@@ -4521,11 +4367,6 @@
         {
           "date": "2026-12-02",
           "event": "source_revision",
-          "record": "arxiv:2612.02042"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "first_submission",
           "record": "arxiv:2612.02042"
         }
       ],
@@ -4658,30 +4499,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2611.31082v2",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2611.31082",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-02",
-          "event": "source_revision",
-          "record": "arxiv:2611.31082"
-        }
-      ],
-      "title": "ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.02877v1",
           "venue": ""
         },
@@ -4697,11 +4514,6 @@
           "date": "2026-12-02",
           "event": "first_submission",
           "record": "arxiv:2612.02877"
-        },
-        {
-          "date": "2026-11-30",
-          "event": "index_publication",
-          "record": "openalex:W7241673761"
         }
       ],
       "title": "Certify the decision, not the outcome: Bayesian experimental design on search graphs"
@@ -4779,16 +4591,6 @@
           "date": "2026-12-02",
           "event": "first_submission",
           "record": "arxiv:2612.02884"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:840756e27325514da5b42a24684c5f8f95c34b74"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242346439"
         }
       ],
       "title": "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program"
@@ -5930,11 +5732,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2612.00952"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "first_submission",
-          "record": "arxiv:2612.00952"
         }
       ],
       "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education"
@@ -6186,21 +5983,6 @@
           "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2612.01413"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:1d66fbd47e14550720e2b2486bc1fc226c4943e5"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242153441"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "first_submission",
-          "record": "arxiv:2612.01413"
         }
       ],
       "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities"
@@ -6271,16 +6053,6 @@
           "date": "2026-12-02",
           "event": "first_submission",
           "record": "arxiv:2612.02898"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "semantic_scholar:4f2d5751c79a777afe294b50cf31430b6cedddae"
-        },
-        {
-          "date": "2026-12-01",
-          "event": "index_publication",
-          "record": "openalex:W7242345832"
         }
       ],
       "title": "$\\mu$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines"
