@@ -268,6 +268,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1145/3844605",
           "venue": "ACM Transactions on Intelligent Systems and Technology"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3844605",
+          "venue": "ACM Transactions on Intelligent Systems and Technology"
         }
       ],
       "signals": [
@@ -280,6 +286,11 @@
           "date": "2026-12-03",
           "event": "online_publication",
           "record": "crossref:10.1145/3844605"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7205709869"
         }
       ],
       "title": "When AI Meets Finance (StockAgent): A Benchmark for Simulating Large Language Model Behaviors in Controlled Trading Environments"
@@ -312,46 +323,6 @@
         }
       ],
       "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.04915v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.04915",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/73e89574a5129a8bd058bc92a26762b1268ef2a3",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:73e89574a5129a8bd058bc92a26762b1268ef2a3"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242542731"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.04915"
-        }
-      ],
-      "title": "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation"
     },
     {
       "evidence": [
@@ -394,9 +365,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.06392v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06392",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340421"
+        },
         {
           "date": "2026-12-03",
           "event": "first_submission",
@@ -448,9 +430,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.06387v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06387",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340669"
+        },
         {
           "date": "2026-12-03",
           "event": "first_submission",
@@ -468,6 +461,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06451",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/4e40550f12bf17e7d1017828b06e369feaf457a5",
@@ -479,6 +478,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:4e40550f12bf17e7d1017828b06e369feaf457a5"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247341083"
         },
         {
           "date": "2026-12-03",
@@ -501,9 +505,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.05686",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/d373acbe1a5e37fa22c29324bbbc5c0c062724e3",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "semantic_scholar:d373acbe1a5e37fa22c29324bbbc5c0c062724e3"
+        },
         {
           "date": "2026-12-03",
           "event": "index_publication",
@@ -516,24 +531,6 @@
         }
       ],
       "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.06141v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.06141"
-        }
-      ],
-      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education"
     },
     {
       "evidence": [
@@ -691,6 +688,24 @@
         }
       ],
       "title": "Trace-Aligned Diagnostics for Agentic AI Pipelines"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://repozitorij.uni-lj.si/IzpisGradiva.php",
+          "venue": "Repository of the University of Ljubljana (University of Ljubljana)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7245868256"
+        }
+      ],
+      "title": "Towards corpus-grounded agentic LLMs for multilingual grammatical analysis"
     },
     {
       "evidence": [
@@ -1332,6 +1347,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24885779",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7246289268"
+        }
+      ],
+      "title": "Security of Model Context Protocols and LLM Agent Tool Ecosystems: A Systematic Review and Open Challenges"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.20944/preprints202611.2715.v1",
@@ -1389,9 +1422,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.06609v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06609",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247341392"
+        },
         {
           "date": "2026-12-03",
           "event": "first_submission",
@@ -1399,46 +1443,6 @@
         }
       ],
       "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.05225v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.05225",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/f0fee13d27c554a65c71e3707be9325f966ae316",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:f0fee13d27c554a65c71e3707be9325f966ae316"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242543341"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05225"
-        }
-      ],
-      "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits"
     },
     {
       "evidence": [
@@ -1586,6 +1590,12 @@
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.23319v2",
+          "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/9ec06b24cbdfcab321f161c0ee2631851a345479",
           "venue": ""
         }
       ],
@@ -1743,6 +1753,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06614",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/421b3fe19d6ec87826088f4d56650eac7c468590",
@@ -1754,6 +1770,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:421b3fe19d6ec87826088f4d56650eac7c468590"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340652"
         },
         {
           "date": "2026-12-03",
@@ -1800,30 +1821,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.01632v2",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/fa1ba7e8dbc3d11ebcfcffeea110ed08a11b5e8a",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "source_revision",
-          "record": "arxiv:2612.01632"
-        }
-      ],
-      "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data"
-    },
-    {
-      "evidence": [
-        {
           "kind": "dataset",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24692290",
@@ -1848,6 +1845,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06553",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/6244382165bf0e20c23a496f057ef3ecf4f7ddf4",
@@ -1862,40 +1865,16 @@
         },
         {
           "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340597"
+        },
+        {
+          "date": "2026-12-03",
           "event": "first_submission",
           "record": "arxiv:2612.06553"
         }
       ],
       "title": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.05815v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/dc5a55382111b7b93c1859c4704cde0844b8f71e",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:dc5a55382111b7b93c1859c4704cde0844b8f71e"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05815"
-        }
-      ],
-      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement"
     },
     {
       "evidence": [
@@ -1928,9 +1907,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.05992",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/c770311e9527491984ef859062ac77a4972e73d6",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "semantic_scholar:c770311e9527491984ef859062ac77a4972e73d6"
+        },
         {
           "date": "2026-12-03",
           "event": "index_publication",
@@ -2294,46 +2284,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.04935v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.04935",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/677f568f063ad7e616dac71918ff90e939256f2d",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:677f568f063ad7e616dac71918ff90e939256f2d"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242543205"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.04935"
-        }
-      ],
-      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.05220v1",
           "venue": ""
         },
@@ -2591,35 +2541,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.04826v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.04826",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242542790"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.04826"
-        }
-      ],
-      "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant"
-    },
-    {
-      "evidence": [
-        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1145/3859497.3859517",
@@ -2652,35 +2573,6 @@
         }
       ],
       "title": "One Verb Contract, Many GIS Engines: A Unified Gateway for AI Agents with an Evidence-Based Capability Ledger"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.04956v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/9661935278a965fa38cab46926689d1f90b56bba",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:9661935278a965fa38cab46926689d1f90b56bba"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.04956"
-        }
-      ],
-      "title": "OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection"
     },
     {
       "evidence": [
@@ -2725,9 +2617,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.06375v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06375",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340510"
+        },
         {
           "date": "2026-12-03",
           "event": "first_submission",
@@ -2832,6 +2735,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06455",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/5720c131f465e1f589c6b2fd2168c8f7a0417a74",
@@ -2843,6 +2752,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:5720c131f465e1f589c6b2fd2168c8f7a0417a74"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340670"
         },
         {
           "date": "2026-12-03",
@@ -3050,6 +2964,12 @@
         {
           "kind": "unknown",
           "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/d8f0101a2a1c49e8804c0fe36c77679d94f46456",
+          "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/f5c037b21de3062fd35648670ad8bcf6aa9ec58a",
           "venue": ""
         }
@@ -3059,6 +2979,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:f5c037b21de3062fd35648670ad8bcf6aa9ec58a"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "semantic_scholar:d8f0101a2a1c49e8804c0fe36c77679d94f46456"
         },
         {
           "date": "2026-12-03",
@@ -3108,46 +3033,6 @@
         }
       ],
       "title": "Mastyf Foresight-L: Benchmark Results for Pre-Execution Judgement of AI-Agent Actions"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.05121v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.05121",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/6657996a0bd1feca0fff8e0cb5a6c0b01ed17354",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:6657996a0bd1feca0fff8e0cb5a6c0b01ed17354"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242542472"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05121"
-        }
-      ],
-      "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures"
     },
     {
       "evidence": [
@@ -3415,6 +3300,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06607",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/28fc3c85e790c956b800db43e49491a9245b12c7",
@@ -3426,6 +3317,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:28fc3c85e790c956b800db43e49491a9245b12c7"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247340862"
         },
         {
           "date": "2026-12-03",
@@ -3839,6 +3735,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06385",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/06e68bb3850722a57e35768ab3323583a2c0c300",
@@ -3850,6 +3752,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:06e68bb3850722a57e35768ab3323583a2c0c300"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247341049"
         },
         {
           "date": "2026-12-03",
@@ -4008,35 +3915,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.05422v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.05422",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242582364"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05422"
-        }
-      ],
-      "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents"
-    },
-    {
-      "evidence": [
-        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24781200",
@@ -4124,9 +4002,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.05213v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/d39b438eeac573469ca4c75922f82fd48ef53e4e",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "semantic_scholar:d39b438eeac573469ca4c75922f82fd48ef53e4e"
+        },
         {
           "date": "2026-12-03",
           "event": "first_submission",
@@ -4240,46 +4129,6 @@
         }
       ],
       "title": "FireAnt: Efficient on-device agentic phone control"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.06021v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.06021",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/2f9e92c4ed8d5fad53abb050c76c58348b8b4740",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:2f9e92c4ed8d5fad53abb050c76c58348b8b4740"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242566250"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.06021"
-        }
-      ],
-      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent"
     },
     {
       "evidence": [
@@ -4445,6 +4294,24 @@
         {
           "kind": "article",
           "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24785753",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247775911"
+        }
+      ],
+      "title": "Engineering the Agent-Readable Web: Empirical Evaluation of Structured Discovery Surfaces Across Commercial AI Platforms"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24787613",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -4566,46 +4433,6 @@
         }
       ],
       "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.06105v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.06105",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/fa96256be57027aedaf374d3f48e05798b6fbe7f",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:fa96256be57027aedaf374d3f48e05798b6fbe7f"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242580186"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.06105"
-        }
-      ],
-      "title": "DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation"
     },
     {
       "evidence": [
@@ -5405,6 +5232,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.07444",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/2d8dc71f427ef36cb67f42b64def209302940274",
@@ -5416,6 +5249,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:2d8dc71f427ef36cb67f42b64def209302940274"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247609675"
         },
         {
           "date": "2026-12-03",
@@ -5589,6 +5427,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.06564",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/04c9edbb707b05419a2bf53247153d50e0fb8f47",
@@ -5600,6 +5444,11 @@
           "date": "2026-12-03",
           "event": "index_publication",
           "record": "semantic_scholar:04c9edbb707b05419a2bf53247153d50e0fb8f47"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "openalex:W7247341218"
         },
         {
           "date": "2026-12-03",
@@ -6025,35 +5874,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.06252v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/c665c04735b35c063a526a86cfead8b30d4f5537",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:c665c04735b35c063a526a86cfead8b30d4f5537"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.06252"
-        }
-      ],
-      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
-    },
-    {
-      "evidence": [
-        {
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24773325",
@@ -6277,6 +6097,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.64898/2026.12.02.770816",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/123b4db60a44fc9cba950222d8d3abbd14bc4666",
+          "venue": "bioRxiv"
         }
       ],
       "signals": [
@@ -6284,6 +6110,11 @@
           "date": "2026-12-03",
           "event": "publication",
           "record": "crossref:10.64898/2026.12.02.770816"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "index_publication",
+          "record": "semantic_scholar:123b4db60a44fc9cba950222d8d3abbd14bc4666"
         },
         {
           "date": "2026-12-03",
@@ -6765,6 +6596,12 @@
         {
           "kind": "Review",
           "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/ee318fda399cee63f032da469ecc4cf84529f9b7",
+          "venue": ""
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/f04ac4a7f482b39c1035eb6eeab4d23aec231cbe",
           "venue": ""
         }
@@ -6779,6 +6616,11 @@
           "date": "2026-12-02",
           "event": "index_publication",
           "record": "semantic_scholar:f04ac4a7f482b39c1035eb6eeab4d23aec231cbe"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "index_publication",
+          "record": "semantic_scholar:ee318fda399cee63f032da469ecc4cf84529f9b7"
         },
         {
           "date": "2026-12-02",
