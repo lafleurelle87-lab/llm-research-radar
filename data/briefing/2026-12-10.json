@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-10",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/979-8-8688-2909-3_4",
+          "venue": "Practical Agentic AI"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "online_publication",
+          "record": "crossref:10.1007/979-8-8688-2909-3_4"
+        }
+      ],
+      "title": "The Agentic Revolution in Insurance and Customer Advisory"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2611.08763v1",
+          "venue": ""
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3828647.3857300",
+          "venue": "ACM SIGGRAPH Conference on Motion, Interaction and Games (MIG)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7225625467"
+        }
+      ],
+      "title": "CrowdDirector: Runtime Orchestration of Crowd Simulation through Natural-Language Directives"
+    }
+  ]
+}

@@ -4,10 +4,70 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12333",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880281"
+        }
+      ],
+      "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24963414",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248847024"
+        }
+      ],
+      "title": "What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12725",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880177"
+        }
+      ],
+      "title": "What Makes an Agent Skill Effective?"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.21203/rs.3.rs-11978501/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.21203/rs.3.rs-11978501/v1",
+          "venue": "Research Square"
         }
       ],
       "signals": [
@@ -15,6 +75,11 @@
           "date": "2026-12-08",
           "event": "publication",
           "record": "crossref:10.21203/rs.3.rs-11978501/v1"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248858820"
         },
         {
           "date": "2026-12-08",
@@ -50,8 +115,68 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12438",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879859"
+        }
+      ],
+      "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12523",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879498"
+        }
+      ],
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24981875",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248759271"
+        }
+      ],
+      "title": "Tight Bounds on Prompt-Injection Risk under Cost-Based Model Routing"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1007/s11604-026-02118-y",
+          "venue": "Japanese Journal of Radiology"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.1007/s11604-026-02118-y",
           "venue": "Japanese Journal of Radiology"
         }
@@ -66,6 +191,11 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.1007/s11604-026-02118-y"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248855690"
         }
       ],
       "title": "The next frontier of AI in radiology: current developments in large language models"
@@ -132,6 +262,24 @@
     {
       "evidence": [
         {
+          "kind": "supplementary-materials",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24983346",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248856331"
+        }
+      ],
+      "title": "Supplementary data: Attacks on LLM-agent-based systems and the role of open-weight LLMs without safeguards — a systematic review"
+    },
+    {
+      "evidence": [
+        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1115/detc2026-195026",
@@ -152,6 +300,76 @@
         {
           "kind": "proceedings-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1145/3801920.3861029",
+          "venue": "Proceedings of the 27th International Middleware Conference Industry Track"
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3801920.3861029",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.1145/3801920.3861029"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3801920.3861029"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7212023514"
+        }
+      ],
+      "title": "Substrate-Portable Execution for Production LLM Workflows"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24963305",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248849260"
+        }
+      ],
+      "title": "StorageGuard and StorageAgentBench: code, benchmark and recorded episodes"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24984073",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248763378"
+        }
+      ],
+      "title": "Stability–Plasticity Trade-offs and Generalization Limits in Self-Evolving Cognitive Systems: Preliminary Cross-Architectural Observations and a Trajectory-Aware Accounting Framework"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
           "url": "https://doi.org/10.1145/3849742.3856075",
           "venue": "Proceedings of the 4th ACM SIGSPATIAL International Workshop on Advances in Urban-AI"
         }
@@ -164,6 +382,24 @@
         }
       ],
       "title": "Spatial Suitability and Agentic AI Framework for Floating Nuclear Power Plants in the Northeastern U.S."
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.34734/fzj-2026-07035",
+          "venue": "JuSER Publikationsportal"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248784765"
+        }
+      ],
+      "title": "Solving Physics and Optimization Problems Using LLM Agents"
     },
     {
       "evidence": [
@@ -190,6 +426,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3390/app162412154",
           "venue": "Applied Sciences"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.3390/app162412154",
+          "venue": "Applied Sciences"
         }
       ],
       "signals": [
@@ -202,6 +444,11 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.3390/app162412154"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248859673"
         }
       ],
       "title": "Small LLM Judges Detect Unseen Tool-Poisoning Attacks but Miscalibrate Across Tool Ecosystems: A Cue-Controlled Benchmark and Tail-Aware Few-Shot Calibration"
@@ -279,6 +526,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12436",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879031"
+        }
+      ],
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1115/detc2026-194240",
@@ -320,8 +585,50 @@
     {
       "evidence": [
         {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.65470/resnova.9788168680401.10",
+          "venue": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.65470/resnova.9788168680401.10"
+        }
+      ],
+      "title": "Responsible Agentic AI Frameworks for Ethical Governance and Accountability in Higher Education"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3859546.3859599",
+          "venue": "Proceedings of the 2026 4th International Conference on Educational Knowledge and Informatization"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3859546.3859599"
+        }
+      ],
+      "title": "Research on Model Context Protocol (MCP) and Its Application in Intelligent Lesson Preparation Systems for Education"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.54254/2755-2721/2026.ld39806",
+          "venue": "Applied and Computational Engineering"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.54254/2755-2721/2026.ld39806",
           "venue": "Applied and Computational Engineering"
         }
@@ -336,6 +643,11 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.54254/2755-2721/2026.ld39806"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248831071"
         }
       ],
       "title": "Research on Data Security Risks and Governance Paths of AI Agents in Financial Scenarios"
@@ -343,8 +655,55 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12493",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880291"
+        }
+      ],
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.04.771469",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.04.771469"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.04.771469"
+        }
+      ],
+      "title": "ProxiMate: A sensitive and user-friendly tool for statistical scoring of proximity labeling mass spectrometry data"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.20517/ir.2026.46",
+          "venue": "Intelligence & Robotics"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.20517/ir.2026.46",
           "venue": "Intelligence & Robotics"
         }
@@ -359,6 +718,11 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.20517/ir.2026.46"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248813192"
         }
       ],
       "title": "Predictive control method for composite mobile robots integrating multi-source data and cloud-edge agent collaboration"
@@ -384,6 +748,29 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.03.770563",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.03.770563"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.03.770563"
+        }
+      ],
+      "title": "Pinocchio: A Stateful Agentic System for Long-Horizon Autonomous Scientific Discovery"
+    },
+    {
+      "evidence": [
+        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1115/detc2026-195016",
@@ -402,6 +789,65 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24971391",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248756172"
+        }
+      ],
+      "title": "Multi-agent Analysis of Code Modifications and Security Guardrails in FastAPI Applications"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24982493",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248846101"
+        }
+      ],
+      "title": "Most Adjacent Entries on Agent Leaderboards Are Statistically Tied: A Re-analysis of Public Per-Task Results"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.04.771407",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.04.771407"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.04.771407"
+        }
+      ],
+      "title": "Modeling ecological dynamics via multi-agent systems of microbial metabolism"
+    },
+    {
+      "evidence": [
+        {
           "kind": "dataset",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24959212",
@@ -416,6 +862,84 @@
         }
       ],
       "title": "MindVille evaluation data: simulation-based technical evaluation with scripted users"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2611.23142v2",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.23142",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "source_revision",
+          "record": "arxiv:2611.23142"
+        }
+      ],
+      "title": "Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12367",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879640"
+        }
+      ],
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24964237",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248854501"
+        }
+      ],
+      "title": "Mahoraga Webapp Defender"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12621",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879281"
+        }
+      ],
+      "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory"
     },
     {
       "evidence": [
@@ -457,6 +981,24 @@
         }
       ],
       "title": "Level-based Agentic AI for Security and Data-Performance Management in Distributed Fog-Cloud Environments"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12681",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880576"
+        }
+      ],
+      "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring"
     },
     {
       "evidence": [
@@ -524,6 +1066,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.20944/preprints202612.0816.v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.20944/preprints202612.0816.v1",
+          "venue": "Preprints.org"
         }
       ],
       "signals": [
@@ -531,6 +1079,11 @@
           "date": "2026-12-08",
           "event": "publication",
           "record": "crossref:10.20944/preprints202612.0816.v1"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248759797"
         },
         {
           "date": "2026-12-08",
@@ -543,8 +1096,110 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12448",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879812"
+        }
+      ],
+      "title": "Kinex: One Self-Improving Agent for Every Robot"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://ijcjournal.org/InternationalJournalOfComputer/article/view/2594",
+          "venue": "International Journal of Computer (IJC)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7249054282"
+        }
+      ],
+      "title": "Interface Paradigms for Artificial Intelligence Assistants Based on the Model Context Protocol"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2611.24025v2",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.24025",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "source_revision",
+          "record": "arxiv:2611.24025"
+        }
+      ],
+      "title": "Intent Contracts: Taking Tools Away from Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.65470/resnova.9788168680401.18",
+          "venue": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.65470/resnova.9788168680401.18"
+        }
+      ],
+      "title": "Integrating Blockchain, Machine Learning, and Agentic AI for Academic Credential Authentication and Fraud Prevention"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24988272",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248788361"
+        }
+      ],
+      "title": "Inside a One-Founder Multi-Model Agent Fleet: Empirical Compute Economics, Rules-Before-Models Gating, and Swarm Coordination Limits"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1038/s41598-026-77364-1",
+          "venue": "Scientific Reports"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.1038/s41598-026-77364-1",
           "venue": "Scientific Reports"
         }
@@ -559,6 +1214,11 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.1038/s41598-026-77364-1"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248794385"
         }
       ],
       "title": "Information mutation across implemented AI-agent communication architectures"
@@ -566,8 +1226,194 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12325",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880101"
+        }
+      ],
+      "title": "Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24970042",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248815153"
+        }
+      ],
+      "title": "Hygiene Debt or Security Risk? A Two-Stage Census of 916,018 Agent Skill Trees"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12582",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880387"
+        }
+      ],
+      "title": "HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12439",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879065"
+        }
+      ],
+      "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12374",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880326"
+        }
+      ],
+      "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24967778",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248793029"
+        }
+      ],
+      "title": "Gamma-Keep: code and results for a certified decomposition of agent memory retention loss under demand shift"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12648",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880504"
+        }
+      ],
+      "title": "From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12383",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880313"
+        }
+      ],
+      "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24986463",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248784314"
+        }
+      ],
+      "title": "First Epistemic Moving Target Defense Against Autonomous LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24979661",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248756038"
+        }
+      ],
+      "title": "Fear in Language-Model Agents: code and session data (FAMF experiments, Llama 3.2, gpt-4o-mini, rule-based agent)"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.7759/cureus.120876",
+          "venue": "Cureus"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.7759/cureus.120876",
           "venue": "Cureus"
         }
@@ -577,9 +1423,102 @@
           "date": "2026-12-08",
           "event": "publication",
           "record": "crossref:10.7759/cureus.120876"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248869476"
         }
       ],
       "title": "Fast Automatic Matching of a Mild Cognitive Impairment Subject to a Clinical Trial Using Scout, a Large Language Model Agent"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12613",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879091"
+        }
+      ],
+      "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.3390/w18243086",
+          "venue": "Water"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248782265"
+        }
+      ],
+      "title": "Expert-Workflow Agents for Automated Urban Drainage Network Modeling and Simulation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.64388/ire1726456",
+          "venue": "Iconic Research and Engineering Journals"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.64388/ire1726456",
+          "venue": "Iconic Research and Engineering Journals"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.64388/ire1726456"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "online_publication",
+          "record": "crossref:10.64388/ire1726456"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248805075"
+        }
+      ],
+      "title": "Evaluating Multi-Step Data-Leakage Attribution in Tool-Using AI Agents: A Reproducible Synthetic Testbed and Research Protocol"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.chaos.2026.119589",
+          "venue": "Chaos Solitons & Fractals"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248818727"
+        }
+      ],
+      "title": "Error propagation and repair in star networks of LLM agents"
     },
     {
       "evidence": [
@@ -620,10 +1559,34 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12320",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879309"
+        }
+      ],
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1145/3801920.3861030",
           "venue": "Proceedings of the 27th International Middleware Conference Industry Track"
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3801920.3861030",
+          "venue": ""
         }
       ],
       "signals": [
@@ -636,9 +1599,68 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.1145/3801920.3861030"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248832565"
         }
       ],
       "title": "Deterministic Context Management for LLM-Agent Orchestration: A Middleware Approach (Industry Track)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24963087",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248772240"
+        }
+      ],
+      "title": "Data for: When the capability check is itself noisy: a latent-class measurement model for the prompt-injection vulnerability of LLM agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dissertation",
+          "source": "openalex",
+          "url": "https://doi.org/10.25394/pgs.35241376",
+          "venue": "Purdue"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248842572"
+        }
+      ],
+      "title": "DESIGN AND EVALUATION OF A SEMI-AUTONOMOUS LLM AGENT TROUBLESHOOTING SYSTEM FOR SELECTIVE BGP ROUTING ANOMALY SCENARIOS CAUSED BY BGP MISCONFIGURATIONS"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24980759",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248776208"
+        }
+      ],
+      "title": "Cost-Based Model Routing Leaves LLM Agents Open to Prompt Injection"
     },
     {
       "evidence": [
@@ -684,8 +1706,32 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://hostjournals.com/bulletincsr/article/view/1454",
+          "venue": "Bulletin of Computer Science Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7249355855"
+        }
+      ],
+      "title": "Component Libraries Trade Visual Quality for Precision in AI-Generated Figma Screens via MCP"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.54254/2755-2721/2026.39951",
+          "venue": "Applied and Computational Engineering"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.54254/2755-2721/2026.39951",
           "venue": "Applied and Computational Engineering"
         }
@@ -700,9 +1746,55 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.54254/2755-2721/2026.39951"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248817623"
         }
       ],
       "title": "Code-Assisted Intelligent Agent System Relying on ReAct+QLoRA"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24962775",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248851686"
+        }
+      ],
+      "title": "Code for: When the capability check is itself noisy: a latent-class measurement model for the prompt-injection vulnerability of LLM agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.06.26369507",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.06.26369507"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.06.26369507"
+        }
+      ],
+      "title": "Clinicians Vibe Coding Their Own Tools to Monitor Patients with Type 1 Diabetes"
     },
     {
       "evidence": [
@@ -726,6 +1818,60 @@
         }
       ],
       "title": "CareBridge Proof of Concept: LLM-Driven Adaptive Summaries for Health Literacy and Clinical Safety"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1371/journal.pone.0357817",
+          "venue": "PLoS ONE"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7120042788"
+        }
+      ],
+      "title": "Beyond the “Truth”: Detecting and analyzing election rumors on Truth Social during the 2024 election"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12514",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880390"
+        }
+      ],
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12718",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880552"
+        }
+      ],
+      "title": "BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization"
     },
     {
       "evidence": [
@@ -782,6 +1928,65 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.5815/ijmecs.2026.06.07",
+          "venue": "International Journal of Modern Education and Computer Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.5815/ijmecs.2026.06.07"
+        }
+      ],
+      "title": "Automated Detection and Reformulation of Ambiguous Educational Content Using LLM Agent-Based Evaluation: Validation Framework"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1063/5.0355483",
+          "venue": "The Journal of Chemical Physics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7221694348"
+        }
+      ],
+      "title": "AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.0900.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.0900.v1"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.0900.v1"
+        }
+      ],
+      "title": "Auditable by Construction: A Multi-Agent Simulation Sandbox and Iceberg Lakehouse for Reproducible Validation of Complex Temporal Workflows"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.20944/preprints202612.0740.v1",
@@ -809,6 +2014,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.20944/preprints202612.0809.v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.20944/preprints202612.0809.v1",
+          "venue": "Preprints.org"
         }
       ],
       "signals": [
@@ -819,11 +2030,34 @@
         },
         {
           "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248864666"
+        },
+        {
+          "date": "2026-12-08",
           "event": "first_posted",
           "record": "crossref:10.20944/preprints202612.0809.v1"
         }
       ],
       "title": "Arousal, Selfhood, and Stake: A Survey of Consciousness Research on Large Language Models and Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12292",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880611"
+        }
+      ],
+      "title": "An agentic CVD platform for human-AI collaborative investigation of 2D material growth"
     },
     {
       "evidence": [
@@ -878,6 +2112,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.26434/chemrxiv.15013543/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.26434/chemrxiv.15013543/v1",
+          "venue": "ChemRxiv"
         }
       ],
       "signals": [
@@ -885,6 +2125,11 @@
           "date": "2026-12-08",
           "event": "publication",
           "record": "crossref:10.26434/chemrxiv.15013543/v1"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248869109"
         },
         {
           "date": "2026-12-08",
@@ -924,6 +2169,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.63503/acset.189",
           "venue": "Adroid Conference Series: Engineering and Technology"
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.63503/acset.189",
+          "venue": "Adroid Conference Series Engineering and Technology"
         }
       ],
       "signals": [
@@ -936,9 +2187,122 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.63503/acset.189"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248829943"
         }
       ],
       "title": "Agentic AI-Driven Knowledge Intelligence Framework for Autonomous Reasoning and Adaptive Decision-Making in Complex Computing Environments"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.65470/resnova.9788168680401.11",
+          "venue": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.65470/resnova.9788168680401.11"
+        }
+      ],
+      "title": "Agentic AI-Based Research Integrity Monitoring and Detection of Questionable Research Practices"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.65470/resnova.9788168680401.01",
+          "venue": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.65470/resnova.9788168680401.01"
+        }
+      ],
+      "title": "Agentic AI for Transforming Higher Education: Autonomous Learning, Intelligent Tutoring, and Academic Decision Support"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.65470/resnova.9788168680401.14",
+          "venue": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.65470/resnova.9788168680401.14"
+        }
+      ],
+      "title": "Agentic AI for Automated Assessment, Feedback Generation, and Academic Irregularity Detection"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.65470/resnova.9788168680401.06",
+          "venue": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.65470/resnova.9788168680401.06"
+        }
+      ],
+      "title": "Agentic AI for Academic Integrity Monitoring and Ethical Decision-Making in Higher Education"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12289",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879666"
+        }
+      ],
+      "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24968268",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248868953"
+        }
+      ],
+      "title": "AgentMemory: Anti-Noise Hierarchical Memory, Episode-Isolated Consolidation, and Cross-Agent Context Handoff for Local Multi-Agent Systems"
     },
     {
       "evidence": [
@@ -961,6 +2325,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12769",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248879961"
+        }
+      ],
+      "title": "AUTOPERF: Automated Construction of Attributable Cycle-Level CPU Performance Models from RTL"
+    },
+    {
+      "evidence": [
+        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1115/detc2026-194316",
@@ -975,6 +2357,24 @@
         }
       ],
       "title": "A Zero-Shot Multi-Agent Framework for Human-Building Interaction via Programmatic Reasoning"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12419",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248880524"
+        }
+      ],
+      "title": "A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge for Cost-Effective Bug Detection"
     }
   ]
 }

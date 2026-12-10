@@ -516,9 +516,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09122v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09122",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7248817282"
+        },
         {
           "date": "2026-12-05",
           "event": "first_submission",
@@ -806,9 +817,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09179v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09179",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7248775348"
+        },
         {
           "date": "2026-12-05",
           "event": "first_submission",
@@ -1026,11 +1048,6 @@
           "date": "2026-12-05",
           "event": "source_revision",
           "record": "arxiv:2612.01632"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "source_revision",
-          "record": "arxiv:2612.01632"
         }
       ],
       "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data"
@@ -1131,21 +1148,6 @@
         {
           "date": "2026-12-05",
           "event": "source_revision",
-          "record": "arxiv:2612.04688"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "semantic_scholar:3fb1ac99d129ecd9d0c189d37f67846af0aff55b"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "openalex:W7242543363"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "first_submission",
           "record": "arxiv:2612.04688"
         }
       ],
@@ -1575,6 +1577,24 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24862323",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7243571526"
+        }
+      ],
+      "title": "How Much Does Architecture Documentation Help Coding Agents Extend Existing Microservice Systems? Frozen experiment package (Freeze 1)"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.08565v1",
@@ -1889,9 +1909,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09227v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09227",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7248853937"
+        },
         {
           "date": "2026-12-05",
           "event": "first_submission",
@@ -2106,9 +2137,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09197v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09197",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7248795386"
+        },
         {
           "date": "2026-12-05",
           "event": "first_submission",
@@ -2694,6 +2736,24 @@
         }
       ],
       "title": "AIR: Agentic Inverse Rendering of Indoor Lighting and Materials"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "review",
+          "source": "openalex",
+          "url": "https://doi.org/10.59395/ijadis.v7i3.1573",
+          "venue": "International Journal of Advances in Data and Information Systems"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7247744107"
+        }
+      ],
+      "title": "AI-Driven Student Support Agents in Online Learning: A Systematic Literature Review of Architectures, Design Patterns, and Effectiveness"
     },
     {
       "evidence": [

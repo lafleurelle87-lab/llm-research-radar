@@ -319,6 +319,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.02298",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1eecb39b7478dc631bfd235d00e6e8248cd26bca",
@@ -533,21 +539,6 @@
           "date": "2026-12-04",
           "event": "source_revision",
           "record": "arxiv:2612.05497"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:820f3ebd663e815e1d706ac6142266b8596785c0"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242564460"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05497"
         }
       ],
       "title": "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents"
@@ -715,11 +706,6 @@
         {
           "date": "2026-12-04",
           "event": "source_revision",
-          "record": "arxiv:2612.06141"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
           "record": "arxiv:2612.06141"
         }
       ],
@@ -1034,16 +1020,6 @@
         {
           "date": "2026-12-04",
           "event": "source_revision",
-          "record": "arxiv:2612.04925"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242543026"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
           "record": "arxiv:2612.04925"
         }
       ],
@@ -2487,21 +2463,6 @@
           "date": "2026-12-04",
           "event": "source_revision",
           "record": "arxiv:2612.05127"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:2ca800f40fdbb7ab16734ad5c84489a650b91d76"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242542952"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05127"
         }
       ],
       "title": "How to Create a Benchmark: Best Practices in the Agentic Era"
@@ -2898,16 +2859,6 @@
           "date": "2026-12-04",
           "event": "source_revision",
           "record": "arxiv:2612.05094"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:6810816b0c5691a5eab90d37a58cd5f4e07d0b56"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05094"
         }
       ],
       "title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding"
@@ -2979,16 +2930,6 @@
           "date": "2026-12-04",
           "event": "first_submission",
           "record": "arxiv:2612.06629"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:2b26610de717909f096139892966e1e22456ffd4"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7247340500"
         }
       ],
       "title": "EvoFoundry: Turning Experience into Enterprise Agent Capability"
@@ -3281,21 +3222,6 @@
           "date": "2026-12-04",
           "event": "source_revision",
           "record": "arxiv:2612.04162"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "semantic_scholar:1e45bdc2f8e36a3bd69fd2df4f857b5109f96b73"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "openalex:W7242373138"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "first_submission",
-          "record": "arxiv:2612.04162"
         }
       ],
       "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale"
@@ -3404,7 +3330,7 @@
           "record": "openalex:W7242578217"
         }
       ],
-      "title": "Countermodel-grounded reasoning for language-model agents: data and code (behavioural truth tables, local checks and countermodel exchange for Qwen2.5-7B, Llama-3.1-8B, Mistral-7B and Gemma-2-9B)"
+      "title": "Countermodel-grounded agentic reasoning: data and code (Studies 1-3, including engineering requirement specifications; Qwen2.5-7B, Llama-3.1-8B, Mistral-7B, Gemma-2-9B)"
     },
     {
       "evidence": [
@@ -3626,11 +3552,6 @@
       "signals": [
         {
           "date": "2026-12-04",
-          "event": "source_revision",
-          "record": "arxiv:2611.31082"
-        },
-        {
-          "date": "2026-12-02",
           "event": "source_revision",
           "record": "arxiv:2611.31082"
         }

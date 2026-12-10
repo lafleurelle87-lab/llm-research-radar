@@ -137,6 +137,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.11839",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248879080"
+        }
+      ],
+      "title": "When Better AI Negotiators Make Worse Markets"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.04376v2",
           "venue": ""
@@ -158,9 +176,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09365v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09365",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248863682"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -178,6 +207,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09395",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/060a5df242eaa05c300fea5603d56df789a1a1e4",
@@ -189,6 +224,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:060a5df242eaa05c300fea5603d56df789a1a1e4"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248823791"
         },
         {
           "date": "2026-12-06",
@@ -205,9 +245,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09291v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09291",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248772542"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -352,9 +403,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09394v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09394",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248798109"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -372,6 +434,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.10049",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/641c341b3c32d610d4824bcfd0d367426e0cdcfe",
@@ -383,6 +451,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:641c341b3c32d610d4824bcfd0d367426e0cdcfe"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248765398"
         },
         {
           "date": "2026-12-06",
@@ -418,11 +491,6 @@
           "date": "2026-12-06",
           "event": "source_revision",
           "record": "arxiv:2612.02064"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "source_revision",
-          "record": "arxiv:2612.02064"
         }
       ],
       "title": "Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval"
@@ -446,16 +514,6 @@
         {
           "date": "2026-12-06",
           "event": "source_revision",
-          "record": "arxiv:2612.03541"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "index_publication",
-          "record": "openalex:W7242525610"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "first_submission",
           "record": "arxiv:2612.03541"
         }
       ],
@@ -545,21 +603,6 @@
           "date": "2026-12-06",
           "event": "source_revision",
           "record": "arxiv:2612.05225"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:f0fee13d27c554a65c71e3707be9325f966ae316"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "openalex:W7242543341"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05225"
         }
       ],
       "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits"
@@ -571,9 +614,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09474v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09474",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248840176"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -589,9 +643,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09477v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09477",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248847304"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -609,6 +674,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09311",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0b133bca51b55d88722c7ac5fa0ff624e0c24724",
@@ -620,6 +691,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:0b133bca51b55d88722c7ac5fa0ff624e0c24724"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248777089"
         },
         {
           "date": "2026-12-06",
@@ -636,9 +712,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09980v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09980",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248863908"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -656,6 +743,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09905",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/55fd7b633779ff1c3433b37e147d1fe13f631a8a",
@@ -667,6 +760,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:55fd7b633779ff1c3433b37e147d1fe13f631a8a"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248864468"
         },
         {
           "date": "2026-12-06",
@@ -748,16 +846,6 @@
           "date": "2026-12-06",
           "event": "source_revision",
           "record": "arxiv:2612.05815"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:dc5a55382111b7b93c1859c4704cde0844b8f71e"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
-          "record": "arxiv:2612.05815"
         }
       ],
       "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers"
@@ -769,9 +857,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09587v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09587",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248859353"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -807,6 +906,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.10080",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0d929276c331af7c413b0337f3aadbb8fa214720",
@@ -818,6 +923,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:0d929276c331af7c413b0337f3aadbb8fa214720"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248862761"
         },
         {
           "date": "2026-12-06",
@@ -886,9 +996,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09851v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09851",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248824883"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -906,6 +1027,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09298",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/295466396c28b0a03671aa96b17c61963b76dd64",
@@ -917,6 +1044,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:295466396c28b0a03671aa96b17c61963b76dd64"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248791526"
         },
         {
           "date": "2026-12-06",
@@ -945,16 +1077,6 @@
         {
           "date": "2026-12-06",
           "event": "source_revision",
-          "record": "arxiv:2612.04956"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "index_publication",
-          "record": "semantic_scholar:9661935278a965fa38cab46926689d1f90b56bba"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "first_submission",
           "record": "arxiv:2612.04956"
         }
       ],
@@ -1067,9 +1189,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09442v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09442",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248846886"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1149,9 +1282,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.10040v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.10040",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248769411"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1167,9 +1311,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09306v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09306",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248783361"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1203,9 +1358,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09361v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09361",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248833538"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1246,6 +1412,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09581",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/f9e60a77a64eb387f0f6bb49d5f0ffdae85dca97",
@@ -1257,6 +1429,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:f9e60a77a64eb387f0f6bb49d5f0ffdae85dca97"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248830084"
         },
         {
           "date": "2026-12-06",
@@ -1345,6 +1522,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09551",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/d14e9b79badb19e421d8c9752deeeed5a6a27b01",
@@ -1356,6 +1539,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:d14e9b79badb19e421d8c9752deeeed5a6a27b01"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248840277"
         },
         {
           "date": "2026-12-06",
@@ -1410,6 +1598,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09503",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0752e79822456fdb5e596e55ba4e9b9c94992491",
@@ -1421,6 +1615,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:0752e79822456fdb5e596e55ba4e9b9c94992491"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248849283"
         },
         {
           "date": "2026-12-06",
@@ -1468,6 +1667,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09903",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/22629e5caea9974c7491484e58baa428573c9bf4",
@@ -1479,6 +1684,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:22629e5caea9974c7491484e58baa428573c9bf4"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248867834"
         },
         {
           "date": "2026-12-06",
@@ -1495,6 +1705,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09252v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09252",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -1502,9 +1718,14 @@
           "date": "2026-12-06",
           "event": "first_submission",
           "record": "arxiv:2612.09252"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "index_publication",
+          "record": "openalex:W7247716747"
         }
       ],
-      "title": "GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis"
+      "title": "GeoFEM-Bench: benchmarking AI agents on geotechnical finite element analysis"
     },
     {
       "evidence": [
@@ -1515,7 +1736,7 @@
           "venue": ""
         },
         {
-          "kind": "erratum",
+          "kind": "preprint",
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.03069",
           "venue": "arXiv"
@@ -1525,11 +1746,6 @@
         {
           "date": "2026-12-06",
           "event": "source_revision",
-          "record": "arxiv:2612.03069"
-        },
-        {
-          "date": "2026-12-02",
-          "event": "first_submission",
           "record": "arxiv:2612.03069"
         }
       ],
@@ -1605,9 +1821,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09438v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09438",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248798914"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1615,6 +1842,24 @@
         }
       ],
       "title": "Forensic Localization in LLM Multi-Agent Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24941363",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7247735453"
+        }
+      ],
+      "title": "Fluid Data Architecture ✦(AI): An Agent-Native Data Architecture for IoT, Industrial IoT and Physical AI"
     },
     {
       "evidence": [
@@ -1683,6 +1928,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09790",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/37262274b198dd377da8a85005667b30fffdd2a8",
@@ -1694,6 +1945,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:37262274b198dd377da8a85005667b30fffdd2a8"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248808584"
         },
         {
           "date": "2026-12-06",
@@ -1733,9 +1989,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09685v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09685",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248769902"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1769,9 +2036,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09750v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09750",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248801658"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1811,9 +2089,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09713v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09713",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248757155"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1847,9 +2136,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09388v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09388",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248795519"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -1867,6 +2167,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09314",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/dcc210555951ede77a10b34699727477eb2fb704",
@@ -1878,6 +2184,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:dcc210555951ede77a10b34699727477eb2fb704"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248804577"
         },
         {
           "date": "2026-12-06",
@@ -1991,12 +2302,41 @@
       "evidence": [
         {
           "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.09415v1",
-          "venue": ""
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.11844",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248878969"
+        }
+      ],
+      "title": "Coding2Anything"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.09415v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09415",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248829306"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -2041,9 +2381,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09258v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09258",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248761616"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -2061,6 +2412,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09483",
+          "venue": "arXiv"
+        },
+        {
           "kind": "Review",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/415514d4744b25d1e89fb14bebd5f588bdf0ed1b",
@@ -2072,6 +2429,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:415514d4744b25d1e89fb14bebd5f588bdf0ed1b"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248774894"
         },
         {
           "date": "2026-12-06",
@@ -2106,9 +2468,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09305v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09305",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248792190"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -2153,9 +2526,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09751v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09751",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248865128"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -2189,9 +2573,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09300v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09300",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248754418"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -2209,6 +2604,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09352",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1e84c304c02b7bdb60420581d28f490b0ff15acb",
@@ -2220,6 +2621,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:1e84c304c02b7bdb60420581d28f490b0ff15acb"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248855003"
         },
         {
           "date": "2026-12-06",
@@ -2391,9 +2797,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09613v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09613",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248823124"
+        },
         {
           "date": "2026-12-06",
           "event": "first_submission",
@@ -2429,6 +2846,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.09490",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0e7e0b393c00609c7a1e719b0b1af2cea19129e0",
@@ -2440,6 +2863,11 @@
           "date": "2026-12-06",
           "event": "index_publication",
           "record": "semantic_scholar:0e7e0b393c00609c7a1e719b0b1af2cea19129e0"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "index_publication",
+          "record": "openalex:W7248865240"
         },
         {
           "date": "2026-12-06",
