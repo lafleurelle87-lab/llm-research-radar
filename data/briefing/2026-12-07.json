@@ -1051,6 +1051,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5938d1014cceead4a4e5d8d21c7f82e1d881157c",
+          "venue": "Saudi Journal of Nursing and Health Care"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-07",
+          "event": "index_publication",
+          "record": "semantic_scholar:5938d1014cceead4a4e5d8d21c7f82e1d881157c"
+        }
+      ],
+      "title": "Student Engagement and Associated Factors of Online and Distance Learning Nursing Students"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.10285v1",
@@ -1124,9 +1142,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.15592v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.15592",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-07",
+          "event": "index_publication",
+          "record": "openalex:W7250277330"
+        },
         {
           "date": "2026-12-07",
           "event": "first_submission",
@@ -1326,40 +1355,6 @@
         }
       ],
       "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "posted-content",
-          "source": "crossref",
-          "url": "https://doi.org/10.26434/chemrxiv.15013472/v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://doi.org/10.26434/chemrxiv.15013472/v1",
-          "venue": "ChemRxiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-07",
-          "event": "publication",
-          "record": "crossref:10.26434/chemrxiv.15013472/v1"
-        },
-        {
-          "date": "2026-12-07",
-          "event": "index_publication",
-          "record": "openalex:W7247629365"
-        },
-        {
-          "date": "2026-12-07",
-          "event": "first_posted",
-          "record": "crossref:10.26434/chemrxiv.15013472/v1"
-        }
-      ],
-      "title": "Scalable chemistry-specific coarse-graining through agentic workflows"
     },
     {
       "evidence": [
@@ -3557,6 +3552,24 @@
     {
       "evidence": [
         {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/wg9r2",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-07",
+          "event": "index_publication",
+          "record": "openalex:W7250214577"
+        }
+      ],
+      "title": "How Language-Model Agents Price IPOs: A Closed-Form Benchmark, Pre-Registered Tests, and What an Agent Experiment Can Identify"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.11499v1",
@@ -4717,6 +4730,24 @@
     {
       "evidence": [
         {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/pc7hu",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-07",
+          "event": "index_publication",
+          "record": "openalex:W7250265982"
+        }
+      ],
+      "title": "Dependent, Stable, or Undetermined: A Preregistered Validation of a Provenance-Based Three-Valued Test for Sorting the Conclusions of LLM Agent Simulations"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.26434/chemrxiv.15013490/v1",
@@ -5839,6 +5870,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.55248/gengpi.07.1226.40034",
           "venue": "International Journal of Research Publication and Reviews"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/644238bc2b7945d7a94f03ab15a6102a1c533ee3",
+          "venue": "International Journal of Research Publication and Reviews"
         }
       ],
       "signals": [
@@ -5851,6 +5888,11 @@
           "date": "2026-12-07",
           "event": "online_publication",
           "record": "crossref:10.55248/gengpi.07.1226.40034"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "index_publication",
+          "record": "semantic_scholar:644238bc2b7945d7a94f03ab15a6102a1c533ee3"
         },
         {
           "date": "2026-12-07",

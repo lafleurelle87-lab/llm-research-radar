@@ -244,6 +244,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24985329",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7249782543"
+        }
+      ],
+      "title": "What Can an MCP Proxy Enforce? Measuring a Judge-Gated Security Proxy Against Tool Poisoning and Exfiltration"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.13085v1",
           "venue": ""
@@ -2055,6 +2073,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.64898/2026.12.03.770563",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1584d6ca280d6d1cb0bf5ce929e94d97cafd4e3d",
+          "venue": "bioRxiv"
         }
       ],
       "signals": [
@@ -2062,6 +2086,11 @@
           "date": "2026-12-08",
           "event": "publication",
           "record": "crossref:10.64898/2026.12.03.770563"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "semantic_scholar:1584d6ca280d6d1cb0bf5ce929e94d97cafd4e3d"
         },
         {
           "date": "2026-12-08",
@@ -2404,6 +2433,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.64898/2026.12.04.771407",
           "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/648a272f5b0d463568033a599803d7cb855110ac",
+          "venue": "bioRxiv"
         }
       ],
       "signals": [
@@ -2411,6 +2446,11 @@
           "date": "2026-12-08",
           "event": "publication",
           "record": "crossref:10.64898/2026.12.04.771407"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "semantic_scholar:648a272f5b0d463568033a599803d7cb855110ac"
         },
         {
           "date": "2026-12-08",
@@ -3191,6 +3231,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/computers15120930",
+          "venue": "Computers"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "publication",
+          "record": "crossref:10.3390/computers15120930"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "online_publication",
+          "record": "crossref:10.3390/computers15120930"
+        }
+      ],
+      "title": "Knowledge-Optimized Invocation Refinement for Reliable Tool Calling with Small Language Models"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.12448v1",
@@ -3493,6 +3556,24 @@
     {
       "evidence": [
         {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0cd152903a1ca62a5ec46b200d23ed1412ca782f",
+          "venue": "bioRxiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "semantic_scholar:0cd152903a1ca62a5ec46b200d23ed1412ca782f"
+        }
+      ],
+      "title": "Improved global accuracy in RNA structure prediction with Nucleo"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.09551v2",
@@ -3552,6 +3633,24 @@
         }
       ],
       "title": "Hygiene Debt or Security Risk? A Two-Stage Census of 916,018 Agent Skill Trees"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1073/pnas.2610278123",
+          "venue": "Proceedings of the National Academy of Sciences"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7141024863"
+        }
+      ],
+      "title": "Hybrid human–AI societies balance creativity and diversity"
     },
     {
       "evidence": [
@@ -5290,6 +5389,12 @@
           "venue": "The Journal of Chemical Physics"
         },
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1063/5.0355483",
+          "venue": "The Journal of Chemical Physics"
+        },
+        {
           "kind": "JournalArticle",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3beafc5f636892678426f25bf0856043289025d0",
@@ -5306,6 +5411,11 @@
           "date": "2026-12-08",
           "event": "index_publication",
           "record": "openalex:W7221694348"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7202171546"
         }
       ],
       "title": "AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation."
@@ -5875,42 +5985,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.13035v1",
-          "venue": ""
-        },
-        {
-          "kind": "proceedings-article",
-          "source": "crossref",
-          "url": "https://doi.org/10.1117/12.3116705",
-          "venue": "Artificial Intelligence for Security and Defence Applications IV"
-        },
-        {
-          "kind": "conference-abstract",
-          "source": "openalex",
-          "url": "https://doi.org/10.1117/12.3116705",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/04edc3c904b8cb5d7204cea16f761871c165a9fe",
-          "venue": "Artificial Intelligence for Security and Defence Applications IV"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
-          "record": "arxiv:2612.13035"
-        }
-      ],
-      "title": "Agentic AI red teaming framework in the military domain"
-    },
-    {
-      "evidence": [
-        {
           "kind": "book-chapter",
           "source": "crossref",
           "url": "https://doi.org/10.65470/resnova.9788168680401.01",
@@ -5961,6 +6035,42 @@
         }
       ],
       "title": "Agentic AI for Academic Integrity Monitoring and Ethical Decision-Making in Higher Education"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13035v1",
+          "venue": ""
+        },
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1117/12.3116705",
+          "venue": "Artificial Intelligence for Security and Defence Applications IV"
+        },
+        {
+          "kind": "conference-abstract",
+          "source": "openalex",
+          "url": "https://doi.org/10.1117/12.3116705",
+          "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/04edc3c904b8cb5d7204cea16f761871c165a9fe",
+          "venue": "Artificial Intelligence for Security and Defence Applications IV"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "first_submission",
+          "record": "arxiv:2612.13035"
+        }
+      ],
+      "title": "Agentic AI Red Teaming Framework in the Military Domain"
     },
     {
       "evidence": [

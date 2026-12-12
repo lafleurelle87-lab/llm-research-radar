@@ -50,6 +50,144 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/frai.2026.2047530",
+          "venue": "Frontiers in Artificial Intelligence"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3389/frai.2026.2047530"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3389/frai.2026.2047530"
+        }
+      ],
+      "title": "TriSovereign-ZT: lineage-aware zero-trust authorization for human–AI-agent–robot workflows"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/fcomp.2026.2033860",
+          "venue": "Frontiers in Computer Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3389/fcomp.2026.2033860"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3389/fcomp.2026.2033860"
+        }
+      ],
+      "title": "The rise of agentic AI in cybersecurity operations and autonomous defense"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.58776/ijitcsa.v4i3.280",
+          "venue": "International Journal of Information Technology and Computer Science Applications"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.58776/ijitcsa.v4i3.280"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.58776/ijitcsa.v4i3.280"
+        }
+      ],
+      "title": "TaskWeave: Budget-Aware Hierarchical Tool Routing for Tool-Using Agents under Executable Feedback"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/frai.2026.1981557",
+          "venue": "Frontiers in Artificial Intelligence"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3389/frai.2026.1981557"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3389/frai.2026.1981557"
+        }
+      ],
+      "title": "TRACE: a metrologically grounded engineering framework for trustworthy agentic AI systems in operationally critical domains"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.05.771581",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.05.771581"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.05.771581"
+        }
+      ],
+      "title": "Sustained human-AI collaboration on complex biomedical research projects with BioGPT"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3862471",
+          "venue": "ACM Transactions on Information Systems"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.1145/3862471"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3862471"
+        }
+      ],
+      "title": "SumAgent: A Multi-Agent Framework for Event-Centric Summarization with Event Information Enhancement"
+    },
+    {
+      "evidence": [
+        {
           "kind": "book-chapter",
           "source": "crossref",
           "url": "https://doi.org/10.2991/978-94-6239-899-3_25",
@@ -64,6 +202,109 @@
         }
       ],
       "title": "Securing Sustainable AI Adoption in Small Businesses: A Governance Framework for Agentic AI Risk"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.26434/chemrxiv.15013802/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.26434/chemrxiv.15013802/v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.26434/chemrxiv.15013802/v1"
+        }
+      ],
+      "title": "SHAPE: An Agentic Framework for Intent-Guided Hardware Design with Simulation-Based Evaluation and Refinement for Self-Driving Laboratories"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.31235/osf.io/duw9h",
+          "venue": ""
+        },
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.31235/osf.io/duw9h_v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.31235/osf.io/duw9h_v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.31235/osf.io/duw9h"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.31235/osf.io/duw9h_v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.31235/osf.io/duw9h"
+        }
+      ],
+      "title": "Responsible vibe researching: how social scientists should use coding agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-11342975/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-11342975/v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-11342975/v1"
+        }
+      ],
+      "title": "Quantum Similarity Search for LLM-Agent Memory Retrieval under Bounded State Preparation: A Preliminary Benchmark on Synthetic and Real Embeddings"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.34133/icomputing.1194",
+          "venue": "Intelligent Computing"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.34133/icomputing.1194"
+        }
+      ],
+      "title": "Prompt Engineering in the Segment Anything Model: Methodologies, Applications, and Emerging Challenges"
     },
     {
       "evidence": [
@@ -86,6 +327,162 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/math14244596",
+          "venue": "Mathematics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3390/math14244596"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3390/math14244596"
+        }
+      ],
+      "title": "Prediction-Hedged and Agent-Aware Migration of Agentic AI Sessions in 5G-Advanced and 6G Mobile Edge Networks"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.17148/iarjset.2026.131298",
+          "venue": "IARJSET"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.17148/iarjset.2026.131298"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.17148/iarjset.2026.131298"
+        }
+      ],
+      "title": "PolicyPilot: A Source-Grounded, Agentic Retrieval-Augmented Assistant for Querying Policy Documents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.09.772746",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.09.772746"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.09.772746"
+        }
+      ],
+      "title": "PhosphoLink: a benchmarked AI-agent framework for evidence-traceable curation of kinase-substrate and phosphatase-substrate relationships"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.1285.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.1285.v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.1285.v1"
+        }
+      ],
+      "title": "Ontological Agent Swarms with Graph Reasoning for Finite Element Solutions: Locality Bounds, Thermal Contact and American Option Pricing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.38094/jastt-721328",
+          "venue": "Journal of Applied Science and Technology Trends"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.38094/jastt-721328"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.38094/jastt-721328"
+        }
+      ],
+      "title": "MOFER: A Meta-Optimised Multi-Agent Framework for Adaptive Project Cost Forecasting and Resource Optimisation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.48175/ijarsct-41762",
+          "venue": "International Journal of Advanced Research in Science Communication and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.48175/ijarsct-41762"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.48175/ijarsct-41762"
+        }
+      ],
+      "title": "MAP: A Fault-Tolerant Multi-Agent AI Automation Platform with Confidence-Gated Execution and Circuit-Breaker Fallback"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "openalex",
+          "url": "https://doi.org/10.1007/979-8-8688-3518-6_4",
+          "venue": "Apress eBooks"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "index_publication",
+          "record": "openalex:W7250255069"
+        }
+      ],
+      "title": "LLMs, RAG, and the Moment That Changed Everything"
+    },
+    {
+      "evidence": [
+        {
           "kind": "book-chapter",
           "source": "crossref",
           "url": "https://doi.org/10.4018/979-8-2600-3985-4.ch004",
@@ -100,6 +497,121 @@
         }
       ],
       "title": "LLM-Assisted Cyber Threat Detection"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/systems14121603",
+          "venue": "Systems"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3390/systems14121603"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3390/systems14121603"
+        }
+      ],
+      "title": "Input Reach Versus Oracle Observation: A Systems Engineering Validation Protocol for AI-Reconstructed Components in Legacy System Replacement"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3874203",
+          "venue": "ACM Transactions on Software Engineering and Methodology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.1145/3874203"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3874203"
+        }
+      ],
+      "title": "FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-11812030/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-11812030/v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-11812030/v1"
+        }
+      ],
+      "title": "Emotion-linked threshold geometry reveals a process-level misalignment between humans and large language models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.09.772503",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.64898/2026.12.09.772503"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.64898/2026.12.09.772503"
+        }
+      ],
+      "title": "DuoSparse: Dual-agent-guided Sparse Multi-objective Optimization for Microbial Cell Factory Design"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/frhs.2026.1966649",
+          "venue": "Frontiers in Health Services"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3389/frhs.2026.1966649"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3389/frhs.2026.1966649"
+        }
+      ],
+      "title": "Cultural adaptation of digital suicide prevention tools to enhance agentic collaboration"
     },
     {
       "evidence": [
@@ -123,6 +635,203 @@
         }
       ],
       "title": "Conclusions: Navigating Without Sleepwalking in the Agentic Era"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1080/27660400.2026.2764418",
+          "venue": "Science and Technology of Advanced Materials: Methods"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.1080/27660400.2026.2764418"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.1080/27660400.2026.2764418"
+        }
+      ],
+      "title": "Building a research-software catalog with a coding agent: from hackathon prototype to public deployment"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25074651",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "index_publication",
+          "record": "openalex:W7250199108"
+        }
+      ],
+      "title": "Beyond General-Purpose LLMs: An Empirical Study of Specialist Decision Models for Enterprise AI"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-12075653/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-12075653/v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-12075653/v1"
+        }
+      ],
+      "title": "An AI-for-AI system for multimodal biomedical research"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.1257.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.1257.v1"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.1257.v1"
+        }
+      ],
+      "title": "AgenticWeb3: A Software Engineering Research Agenda for LLM Agents in Web3"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/fninf.2026.1998090",
+          "venue": "Frontiers in Neuroinformatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.3389/fninf.2026.1998090"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.3389/fninf.2026.1998090"
+        }
+      ],
+      "title": "Agentic artificial intelligence: a survey of architectures, multi-agent collaboration, evaluation and open challenges"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3874830",
+          "venue": "ACM Transactions on Information Systems"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.1145/3874830"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3874830"
+        }
+      ],
+      "title": "Agentic Information Retrieval with Reranking and Knowledge Graphs for MCQA"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "other",
+          "source": "crossref",
+          "url": "https://doi.org/10.1002/9781394468768.ch20",
+          "venue": "Beyond Adoption"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.1002/9781394468768.ch20"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.1002/9781394468768.ch20"
+        }
+      ],
+      "title": "Agentic Hiring: Evidence and Implications"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/s11213-026-09791-0",
+          "venue": "Systemic Practice and Action Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.1007/s11213-026-09791-0"
+        }
+      ],
+      "title": "Agentic Artificial Intelligence as Epistemic Collaborator: Augmenting Reflexivity in Organizational Action Research"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.30574/wjaets.2026.21.3.0485",
+          "venue": "World Journal of Advanced Engineering Technology and Sciences"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-11",
+          "event": "publication",
+          "record": "crossref:10.30574/wjaets.2026.21.3.0485"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "online_publication",
+          "record": "crossref:10.30574/wjaets.2026.21.3.0485"
+        }
+      ],
+      "title": "AI-POWERED FINANCIAL OPERATIONS PLATFORM USING PREDICTIVE ML, A GENAI FINANCE COPILOT, CONTROLLED AI AGENTS, AND EXPLAINABLE AI GOVERNANCE"
     }
   ]
 }
