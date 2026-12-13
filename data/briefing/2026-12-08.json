@@ -1863,21 +1863,6 @@
           "date": "2026-12-08",
           "event": "source_revision",
           "record": "arxiv:2612.09587"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:6909c68d402b494da24d861d2e8a86a2af48b3b7"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "openalex:W7248859353"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "first_submission",
-          "record": "arxiv:2612.09587"
         }
       ],
       "title": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology"
@@ -2075,6 +2060,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.64898/2026.12.03.770563",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1584d6ca280d6d1cb0bf5ce929e94d97cafd4e3d",
@@ -2091,6 +2082,11 @@
           "date": "2026-12-08",
           "event": "index_publication",
           "record": "semantic_scholar:1584d6ca280d6d1cb0bf5ce929e94d97cafd4e3d"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7248862362"
         },
         {
           "date": "2026-12-08",
@@ -3597,21 +3593,6 @@
           "date": "2026-12-08",
           "event": "source_revision",
           "record": "arxiv:2612.09551"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:d14e9b79badb19e421d8c9752deeeed5a6a27b01"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "openalex:W7248840277"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "first_submission",
-          "record": "arxiv:2612.09551"
         }
       ],
       "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See"
@@ -3858,6 +3839,30 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.jss.2026.113204",
+          "venue": "Journal of Systems and Software"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.jss.2026.113204",
+          "venue": "Journal of Systems and Software"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7118033503"
+        }
+      ],
+      "title": "From illusion to insight: Change-aware file-level software defect prediction using agentic AI"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.03069v3",
@@ -3873,11 +3878,6 @@
       "signals": [
         {
           "date": "2026-12-08",
-          "event": "source_revision",
-          "record": "arxiv:2612.03069"
-        },
-        {
-          "date": "2026-12-06",
           "event": "source_revision",
           "record": "arxiv:2612.03069"
         }
@@ -4489,21 +4489,6 @@
         {
           "date": "2026-12-08",
           "event": "source_revision",
-          "record": "arxiv:2612.09713"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:843707277c441435ae78a2dbdb1851ce05078e02"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "openalex:W7248757155"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "first_submission",
           "record": "arxiv:2612.09713"
         }
       ],
@@ -6406,7 +6391,7 @@
           "record": "openalex:W7248807830"
         }
       ],
-      "title": "A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease"
+      "title": "A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer’s Disease"
     },
     {
       "evidence": [

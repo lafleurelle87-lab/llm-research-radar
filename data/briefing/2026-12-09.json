@@ -1363,10 +1363,10 @@
           "venue": "Computers"
         },
         {
-          "kind": "preprint",
+          "kind": "article",
           "source": "openalex",
-          "url": "https://doi.org/10.20944/preprints202611.2715.v2",
-          "venue": "Preprints.org"
+          "url": "https://doi.org/10.3390/computers15120933",
+          "venue": "Computers"
         }
       ],
       "signals": [
@@ -1379,6 +1379,11 @@
           "date": "2026-12-09",
           "event": "online_publication",
           "record": "crossref:10.3390/computers15120933"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "index_publication",
+          "record": "openalex:W7240250705"
         }
       ],
       "title": "Same-Provider versus Cross-Provider LLM Auditing in Autonomous Linux System Administration: Task Success, Cost, Latency, and Auditor Agreement"
@@ -1772,8 +1777,8 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.09905",
-          "venue": "arXiv"
+          "url": "https://hdl.handle.net/10754/712988",
+          "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)"
         },
         {
           "kind": "Review",
@@ -1786,21 +1791,6 @@
         {
           "date": "2026-12-09",
           "event": "source_revision",
-          "record": "arxiv:2612.09905"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:55fd7b633779ff1c3433b37e147d1fe13f631a8a"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "openalex:W7248864468"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "first_submission",
           "record": "arxiv:2612.09905"
         }
       ],
@@ -2176,6 +2166,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3390/technologies14120850",
           "venue": "Technologies"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.3390/technologies14120850",
+          "venue": "Technologies"
         }
       ],
       "signals": [
@@ -2188,6 +2184,11 @@
           "date": "2026-12-09",
           "event": "online_publication",
           "record": "crossref:10.3390/technologies14120850"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "index_publication",
+          "record": "openalex:W7250401378"
         }
       ],
       "title": "Planner–Executor–Reviewer: A Role-Specialized Multi-Agent Framework for Collaborative Fault Localization and Automated Program Repair"
@@ -3212,6 +3213,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.26599/bdma.2026.9020044",
           "venue": "Big Data Mining and Analytics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0ed9b18a8d19d5677967834922a75ada92d0d6e1",
+          "venue": "Big Data Mining and Analytics"
         }
       ],
       "signals": [
@@ -3224,6 +3231,11 @@
           "date": "2026-12-09",
           "event": "online_publication",
           "record": "crossref:10.26599/bdma.2026.9020044"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "index_publication",
+          "record": "semantic_scholar:0ed9b18a8d19d5677967834922a75ada92d0d6e1"
         },
         {
           "date": "2026-12-09",
@@ -5211,16 +5223,6 @@
           "date": "2026-12-09",
           "event": "source_revision",
           "record": "arxiv:2612.09303"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:2e41cb6353e0b8e6242bab9d20aab0ad98b01958"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "first_submission",
-          "record": "arxiv:2612.09303"
         }
       ],
       "title": "Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever"
@@ -5708,10 +5710,10 @@
           "venue": "Electronics"
         },
         {
-          "kind": "preprint",
+          "kind": "article",
           "source": "openalex",
-          "url": "https://doi.org/10.20944/preprints202611.2539.v1",
-          "venue": "Preprints.org"
+          "url": "https://doi.org/10.3390/electronics15245782",
+          "venue": "Electronics"
         }
       ],
       "signals": [
@@ -5724,6 +5726,11 @@
           "date": "2026-12-09",
           "event": "online_publication",
           "record": "crossref:10.3390/electronics15245782"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "index_publication",
+          "record": "openalex:W7225079379"
         }
       ],
       "title": "Agentic AI in Payments and Financial Transactions: A Survey of Architectures, Safeguards and Open Problems"
@@ -5768,6 +5775,11 @@
           "date": "2026-12-08",
           "event": "online_publication",
           "record": "crossref:10.1021/jacs.6c12950"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "index_publication",
+          "record": "openalex:W7166307996"
         }
       ],
       "title": "Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data"
@@ -6091,21 +6103,6 @@
         {
           "date": "2026-12-09",
           "event": "source_revision",
-          "record": "arxiv:2612.09490"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:0e7e0b393c00609c7a1e719b0b1af2cea19129e0"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "openalex:W7248865240"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "first_submission",
           "record": "arxiv:2612.09490"
         }
       ],

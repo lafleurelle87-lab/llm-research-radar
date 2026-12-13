@@ -562,6 +562,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.65594/pzm0ww17",
+          "venue": "Pelita Intermedia Scholar Analytics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-07",
+          "event": "publication",
+          "record": "crossref:10.65594/pzm0ww17"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "online_publication",
+          "record": "crossref:10.65594/pzm0ww17"
+        }
+      ],
+      "title": "VIBE CODING DAN TRANSFORMASI PRAKTIK PEMROGRAMAN: KAJIAN INTEGRATIF TERHADAP PRODUKTIVITAS, KUALITAS KODE, DAN KEAMANAN PERANGKAT LUNAK"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.11138v1",
@@ -3997,11 +4020,6 @@
           "date": "2026-12-07",
           "event": "first_submission",
           "record": "arxiv:2612.10105"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:6a548ad342e3727e5de99a13ccd52273439d557e"
         }
       ],
       "title": "GALA: Global Amortized Latent Attention for KV Cache Compression"
@@ -4497,16 +4515,6 @@
           "date": "2026-12-07",
           "event": "first_submission",
           "record": "arxiv:2612.10099"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "semantic_scholar:6cdb7761486c763a49f2db1afcdc98c547b5fdcc"
-        },
-        {
-          "date": "2026-12-06",
-          "event": "index_publication",
-          "record": "openalex:W7248815533"
         }
       ],
       "title": "Effort Reallocation in Self-Verifying LLM Agent Teams"

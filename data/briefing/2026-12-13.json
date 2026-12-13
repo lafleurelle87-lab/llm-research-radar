@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-13",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3861043.3861049",
+          "venue": "Proceedings of the 2nd ACM Workshop on AI and Serverless"
+        },
+        {
+          "kind": "Book",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/24c47e1384c08c24ec5b088a28811c32a1ba851a",
+          "venue": "Proceedings of the 2nd ACM Workshop on AI and Serverless"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.1145/3861043.3861049"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3861043.3861049"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "index_publication",
+          "record": "semantic_scholar:24c47e1384c08c24ec5b088a28811c32a1ba851a"
+        }
+      ],
+      "title": "Static Before Smart: Exact Cost Accounting and Baselines for Pay-per-Token LLM Routing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3861043.3861054",
+          "venue": "Proceedings of the 2nd ACM Workshop on AI and Serverless"
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3861043.3861054",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.1145/3861043.3861054"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3861043.3861054"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "index_publication",
+          "record": "openalex:W7224141348"
+        }
+      ],
+      "title": "Making Agentic Composition Measurable: Experience from a Kubernetes-Native Placement Backend"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3861043.3861050",
+          "venue": "Proceedings of the 2nd ACM Workshop on AI and Serverless"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.1145/3861043.3861050"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3861043.3861050"
+        }
+      ],
+      "title": "Is Serverless a Misfit for Agentic AI?"
+    }
+  ]
+}
