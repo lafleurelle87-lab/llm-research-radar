@@ -4,6 +4,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1038/s41598-026-82431-8",
+          "venue": "Scientific Reports"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.1038/s41598-026-82431-8"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.1038/s41598-026-82431-8"
+        }
+      ],
+      "title": "The impact of agentic verbal expression in companion chatbots on user satisfaction"
+    },
+    {
+      "evidence": [
+        {
           "kind": "proceedings-article",
           "source": "crossref",
           "url": "https://doi.org/10.1145/3861043.3861049",
@@ -34,6 +57,29 @@
         }
       ],
       "title": "Static Before Smart: Exact Cost Accounting and Baselines for Pay-per-Token LLM Routing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.33774/coe-2026-gjlbt",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.33774/coe-2026-gjlbt"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "first_posted",
+          "record": "crossref:10.33774/coe-2026-gjlbt"
+        }
+      ],
+      "title": "PreCommitLens: Four Validity Gates for Internal-State Monitoring Before Agent Commit"
     },
     {
       "evidence": [
@@ -91,6 +137,75 @@
         }
       ],
       "title": "Is Serverless a Misfit for Agentic AI?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.30890/2709-1783.2026-47-00-020",
+          "venue": "SWorld-Ger Conference proceedings"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.30890/2709-1783.2026-47-00-020"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.30890/2709-1783.2026-47-00-020"
+        }
+      ],
+      "title": "Classification of memory and context poisoning channels in multi-agent code generation systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1002/cta.70696",
+          "venue": "International Journal of Circuit Theory and Applications"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.1002/cta.70696"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.1002/cta.70696"
+        }
+      ],
+      "title": "Agent‐Based RF Characteristic‐Curve Digitization and Database Construction for RF Device Characterization and Behavioral Modeling"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.48175/ijarsct-41836",
+          "venue": "International Journal of Advanced Research in Science Communication and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "publication",
+          "record": "crossref:10.48175/ijarsct-41836"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.48175/ijarsct-41836"
+        }
+      ],
+      "title": "A Multi-Agent AI System for Collaborative and Budget-Aware Travel Planning"
     }
   ]
 }
