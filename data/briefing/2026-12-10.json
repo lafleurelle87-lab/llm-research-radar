@@ -38,6 +38,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25071874",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250733220"
+        }
+      ],
+      "title": "Zero-Trust Telemetry Integrity, Human-Gated Agentic Diagnostics, and Communication-Optimal Multi-Agent Control for AI-Driven Network Operations"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.15967v1",
@@ -216,41 +234,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.10582v4",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.10582",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/3c49609492f9a77df76ff0af564d9b3298a55379",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "source_revision",
-          "record": "arxiv:2612.10582"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.10582"
-        }
-      ],
-      "title": "What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.16829v1",
           "venue": ""
         },
@@ -338,6 +321,35 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17522v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17522",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7251523094"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17522"
+        }
+      ],
+      "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.28167v2",
           "venue": ""
         },
@@ -366,6 +378,35 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17699v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17699",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7251523185"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17699"
+        }
+      ],
+      "title": "Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding"
+    },
+    {
+      "evidence": [
+        {
           "kind": "dataset",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25072017",
@@ -380,6 +421,24 @@
         }
       ],
       "title": "Verified Fallback: Timed Formal Guarantees for Small–Large LLM Agent Collaboration in Intermittently Connected IoT Cold Chains"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25068649",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250717075"
+        }
+      ],
+      "title": "Verifiable Closed-Loop Self-Healing, Hierarchical Reinforcement Learning, and Explainable Threat Triage in AI-Driven Network Operations"
     },
     {
       "evidence": [
@@ -894,6 +953,35 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17741v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17741",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7251523049"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17741"
+        }
+      ],
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+    },
+    {
+      "evidence": [
+        {
           "kind": "report",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25037537",
@@ -1140,35 +1228,6 @@
         }
       ],
       "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16433v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/af0e845342eb5caa4eae6de17fc9527d074f906c",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "semantic_scholar:af0e845342eb5caa4eae6de17fc9527d074f906c"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16433"
-        }
-      ],
-      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter"
     },
     {
       "evidence": [
@@ -1454,6 +1513,41 @@
         }
       ],
       "title": "Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.09905v3",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://hdl.handle.net/10754/712988",
+          "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/55fd7b633779ff1c3433b37e147d1fe13f631a8a",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "source_revision",
+          "record": "arxiv:2612.09905"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "source_revision",
+          "record": "arxiv:2612.09905"
+        }
+      ],
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents"
     },
     {
       "evidence": [
@@ -1803,6 +1897,35 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17605v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17605",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7251523879"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17605"
+        }
+      ],
+      "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.17324v1",
           "venue": ""
         },
@@ -2142,18 +2265,30 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16907v1",
+          "url": "https://arxiv.org/abs/2612.12367v2",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.12367",
+          "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/a2c0f6db91a333097ef9c187ae73965680194989",
           "venue": ""
         }
       ],
       "signals": [
         {
           "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16907"
+          "event": "source_revision",
+          "record": "arxiv:2612.12367"
         }
       ],
-      "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature"
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search"
     },
     {
       "evidence": [
@@ -2374,6 +2509,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25046180",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250216188"
+        }
+      ],
+      "title": "Level-Gated Autonomy and Protocol-Layer Security for LLM-Driven Network Operations"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.64898/2026.12.08.772165",
@@ -2433,6 +2586,24 @@
         }
       ],
       "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17584v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17584"
+        }
+      ],
+      "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces"
     },
     {
       "evidence": [
@@ -2643,36 +2814,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.08678v2",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.08678",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/9156c36fbcec7bc11bbb245320eaeb7e71356a5d",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "source_revision",
-          "record": "arxiv:2612.08678"
-        }
-      ],
-      "title": "Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.13060v2",
           "venue": ""
         }
@@ -2681,11 +2822,6 @@
         {
           "date": "2026-12-10",
           "event": "source_revision",
-          "record": "arxiv:2612.13060"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
           "record": "arxiv:2612.13060"
         }
       ],
@@ -2846,40 +2982,29 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.17072v1",
+          "url": "https://arxiv.org/abs/2612.17673v1",
           "venue": ""
         },
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.17072",
+          "url": "https://arxiv.org/abs/2612.17673",
           "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/40e13e3de6e59c542301e8f513f0079654fb5bc5",
-          "venue": ""
         }
       ],
       "signals": [
         {
           "date": "2026-12-10",
           "event": "index_publication",
-          "record": "semantic_scholar:40e13e3de6e59c542301e8f513f0079654fb5bc5"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250340753"
+          "record": "openalex:W7251523718"
         },
         {
           "date": "2026-12-10",
           "event": "first_submission",
-          "record": "arxiv:2612.17072"
+          "record": "arxiv:2612.17673"
         }
       ],
-      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+      "title": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory"
     },
     {
       "evidence": [
@@ -3067,45 +3192,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.13580v3",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.13580",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "source_revision",
-          "record": "arxiv:2612.13580"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.13580"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7250094596"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
-          "record": "arxiv:2612.13580"
-        }
-      ],
-      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.17087v1",
           "venue": ""
         },
@@ -3249,6 +3335,42 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25060056",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250745483"
+        }
+      ],
+      "title": "Evidence-Grounded AI in Security Operations Centers: Synthesis of Graph Memory, Calibrated Detection Under Class Imbalance, Guarded Triage, and Realistic Provenance Benchmarking"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17570v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17570"
+        }
+      ],
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25050529",
@@ -3316,13 +3438,13 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.17071v1",
+          "url": "https://arxiv.org/abs/2612.17597v1",
           "venue": ""
         },
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.17071",
+          "url": "https://arxiv.org/abs/2612.17597",
           "venue": "arXiv"
         }
       ],
@@ -3330,15 +3452,15 @@
         {
           "date": "2026-12-10",
           "event": "index_publication",
-          "record": "openalex:W7250396260"
+          "record": "openalex:W7251523073"
         },
         {
           "date": "2026-12-10",
           "event": "first_submission",
-          "record": "arxiv:2612.17071"
+          "record": "arxiv:2612.17597"
         }
       ],
-      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation"
+      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
     },
     {
       "evidence": [
@@ -3408,6 +3530,24 @@
         }
       ],
       "title": "Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25076874",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250382115"
+        }
+      ],
+      "title": "Did the agent tell the user? A disclosure construct, a send event study and a benchmark audit for indirect prompt injection"
     },
     {
       "evidence": [
@@ -3616,6 +3756,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25062198",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250716690"
+        }
+      ],
+      "title": "Cost-Aware Observability and Multimodal Root-Cause Analysis: Log Benchmarks, Knowledge-Augmented Pipelines, and Agent Harnesses"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.16206v1",
@@ -3799,35 +3957,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16912v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/f193a3b92059891581f0b0bfbe848833424cefcf",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "semantic_scholar:f193a3b92059891581f0b0bfbe848833424cefcf"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16912"
-        }
-      ],
-      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.11425v3",
           "venue": ""
         }
@@ -3931,6 +4060,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3856321",
+          "venue": "Proceedings of the ACM on Management of Data"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250251796"
+        }
+      ],
+      "title": "Catching Inconsistencies in Vector Similarity Retrieval"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.15908v1",
@@ -4027,35 +4174,6 @@
         }
       ],
       "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16587v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.16587",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250349938"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16587"
-        }
-      ],
-      "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents"
     },
     {
       "evidence": [
@@ -4194,42 +4312,20 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16421v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
+          "kind": "article",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.16421",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/30dbe6e508d8cf6869b4cb8604fa776eab06c6f5",
-          "venue": ""
+          "url": "https://doi.org/10.5281/zenodo.25064386",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
       ],
       "signals": [
         {
           "date": "2026-12-10",
           "event": "index_publication",
-          "record": "semantic_scholar:30dbe6e508d8cf6869b4cb8604fa776eab06c6f5"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250276878"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16421"
+          "record": "openalex:W7250743590"
         }
       ],
-      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents"
+      "title": "Beyond Standalone LLM Detectors in Security Operations Centers: Empirical Triage Trade-Offs, Hybrid DRL-Autoencoder Orchestration, and NIST-Mapped Architectural Gaps"
     },
     {
       "evidence": [
@@ -4319,6 +4415,24 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17590v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17590"
+        }
+      ],
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.16400v1",
           "venue": ""
         },
@@ -4357,6 +4471,35 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17689v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17689",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7251522979"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17689"
+        }
+      ],
+      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles"
+    },
+    {
+      "evidence": [
+        {
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.55041/ijcope.ngtdac.053",
@@ -4371,35 +4514,6 @@
         }
       ],
       "title": "AutoScreen AI: Automating Candidate Evaluation for Modern Recruitment"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16988v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.16988",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250356480"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16988"
-        }
-      ],
-      "title": "AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics"
     },
     {
       "evidence": [
@@ -4643,6 +4757,35 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17752v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17752",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7251523114"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "first_submission",
+          "record": "arxiv:2612.17752"
+        }
+      ],
+      "title": "Agentic Probe of Hyperbolic Cavities: From Theory to Experiment"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.16737v1",
           "venue": ""
         },
@@ -4736,6 +4879,24 @@
         }
       ],
       "title": "Agentic AI for Historical Data Extraction: A Paradigm Shift in Herbarium Specimen Digitization"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25036022",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "openalex:W7250210880"
+        }
+      ],
+      "title": "Agentic AI and Autonomous Multi-Agent Systems: From Passive Language Models to Collaborative Autonomous Agents"
     },
     {
       "evidence": [
@@ -5084,41 +5245,19 @@
       "evidence": [
         {
           "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.17181v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.17181",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/2183489586430e5b1b58e13e55d66347f358d7c9",
-          "venue": ""
+          "url": "https://doi.org/10.5281/zenodo.25072338",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
       ],
       "signals": [
         {
           "date": "2026-12-10",
           "event": "index_publication",
-          "record": "semantic_scholar:2183489586430e5b1b58e13e55d66347f358d7c9"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250370623"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.17181"
+          "record": "openalex:W7250216114"
         }
       ],
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications"
+      "title": "6GB Is All You Need: Equal-KV Shared-Weight Multi-Slot Orchestration (MoAS) for Local Agentic Engineering on a Single GPU"
     },
     {
       "evidence": [

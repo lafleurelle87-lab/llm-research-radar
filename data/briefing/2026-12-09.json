@@ -524,24 +524,6 @@
       "evidence": [
         {
           "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.15197v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "first_submission",
-          "record": "arxiv:2612.15197"
-        }
-      ],
-      "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.24991140",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
@@ -773,16 +755,6 @@
           "date": "2026-12-09",
           "event": "source_revision",
           "record": "arxiv:2612.13350"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7249500969"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
-          "record": "arxiv:2612.13350"
         }
       ],
       "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself"
@@ -899,11 +871,6 @@
           "date": "2026-12-09",
           "event": "first_submission",
           "record": "arxiv:2612.14106"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "semantic_scholar:7a140cdccaca59658d33a7cf765f48de89f0532e"
         }
       ],
       "title": "Structural Macroeconomics with AI Agents"
@@ -1021,16 +988,6 @@
           "date": "2026-12-09",
           "event": "source_revision",
           "record": "arxiv:2612.13254"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "semantic_scholar:4124ce2c4e62555e1b507d9140f084213e97b1c6"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
-          "record": "arxiv:2612.13254"
         }
       ],
       "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications"
@@ -1080,8 +1037,8 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.15434",
-          "venue": "arXiv"
+          "url": "https://doi.org/10.2139/ssrn.7776839",
+          "venue": "SSRN Electronic Journal"
         },
         {
           "kind": "unknown",
@@ -1121,24 +1078,6 @@
         }
       ],
       "title": "Signal Detection Analysis of Model- and Prompt-Dependent Persona Effects in LLM Agents: Research Data and Code"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.15873v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "first_submission",
-          "record": "arxiv:2612.15873"
-        }
-      ],
-      "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models"
     },
     {
       "evidence": [
@@ -1266,6 +1205,24 @@
         }
       ],
       "title": "Scaling Trajectory Evolution for Long-Horizon Search Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17494v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-09",
+          "event": "first_submission",
+          "record": "arxiv:2612.17494"
+        }
+      ],
+      "title": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review"
     },
     {
       "evidence": [
@@ -1567,36 +1524,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2611.40769v2",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2611.40769",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/a066220b7f0172a73efb93b95d255761185c94ff",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2611.40769"
-        }
-      ],
-      "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.15093v1",
           "venue": ""
         },
@@ -1725,36 +1652,6 @@
         }
       ],
       "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.09905v2",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://hdl.handle.net/10754/712988",
-          "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)"
-        },
-        {
-          "kind": "Review",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/55fd7b633779ff1c3433b37e147d1fe13f631a8a",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.09905"
-        }
-      ],
-      "title": "ResearchWorld: Evaluating and Improving AI Research Agents"
     },
     {
       "evidence": [
@@ -2022,7 +1919,7 @@
         {
           "kind": "article",
           "source": "openalex",
-          "url": "https://doi.org/10.25923/s7d8-y431",
+          "url": "https://repository.library.noaa.gov/view/noaa/78090",
           "venue": "NOAA Institutional Repository"
         }
       ],
@@ -2237,36 +2134,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.04826v3",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.04826",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/a7ab98ae156f79a16d21049f6a7242126781a362",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.04826"
-        }
-      ],
-      "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.13082v2",
           "venue": ""
         },
@@ -2281,16 +2148,6 @@
         {
           "date": "2026-12-09",
           "event": "source_revision",
-          "record": "arxiv:2612.13082"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7249724905"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
           "record": "arxiv:2612.13082"
         }
       ],
@@ -2570,21 +2427,6 @@
           "date": "2026-12-09",
           "event": "source_revision",
           "record": "arxiv:2612.13675"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "semantic_scholar:2ffce8f91a730ca9cf29999782634581100e822d"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7249560843"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
-          "record": "arxiv:2612.13675"
         }
       ],
       "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
@@ -2618,30 +2460,6 @@
         }
       ],
       "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.06559v2",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/5f36e89ee712259fc8be259178092d108ee0e7ec",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.06559"
-        }
-      ],
-      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments"
     },
     {
       "evidence": [
@@ -2780,35 +2598,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.14377v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.14377",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "openalex:W7250142476"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "first_submission",
-          "record": "arxiv:2612.14377"
-        }
-      ],
-      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.14970v1",
           "venue": ""
         },
@@ -2890,6 +2679,35 @@
         }
       ],
       "title": "Metal Dylan: an architecture for a continuing digital agent under a ratified constitution"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.17495v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.17495",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-09",
+          "event": "index_publication",
+          "record": "openalex:W7251523903"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "first_submission",
+          "record": "arxiv:2612.17495"
+        }
+      ],
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis"
     },
     {
       "evidence": [
@@ -3009,16 +2827,6 @@
           "date": "2026-12-09",
           "event": "first_submission",
           "record": "arxiv:2612.14093"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "semantic_scholar:e251a5fd5704d3b68865fff51a220b3dfc3348da"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7250141989"
         }
       ],
       "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies"
@@ -3270,6 +3078,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.19175v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-09",
+          "event": "first_submission",
+          "record": "arxiv:2612.19175"
+        }
+      ],
+      "title": "KBMAC: Knowledge Boundary-Grounded Multi-Agent Collaboration for Medical Report Generation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25006179",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
@@ -3302,11 +3128,6 @@
       "signals": [
         {
           "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2611.24025"
-        },
-        {
-          "date": "2026-12-08",
           "event": "source_revision",
           "record": "arxiv:2611.24025"
         }
@@ -3375,6 +3196,24 @@
         }
       ],
       "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.19170v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-09",
+          "event": "first_submission",
+          "record": "arxiv:2612.19170"
+        }
+      ],
+      "title": "Hardware Hallucinations: When Code Agents Fabricate Hardware Facts"
     },
     {
       "evidence": [
@@ -3502,24 +3341,6 @@
         }
       ],
       "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.07307v4",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.07307"
-        }
-      ],
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews"
     },
     {
       "evidence": [
@@ -3721,21 +3542,6 @@
           "date": "2026-12-09",
           "event": "source_revision",
           "record": "arxiv:2612.12648"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "semantic_scholar:618355efea21e2b5b20c5bfdf87e066367e1d941"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7248880504"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "first_submission",
-          "record": "arxiv:2612.12648"
         }
       ],
       "title": "From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing"
@@ -3816,35 +3622,6 @@
         }
       ],
       "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.14252v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/03e6fda87d3afdd847144074206b90114f3172c0",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "semantic_scholar:03e6fda87d3afdd847144074206b90114f3172c0"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "first_submission",
-          "record": "arxiv:2612.14252"
-        }
-      ],
-      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception"
     },
     {
       "evidence": [
@@ -4226,16 +4003,6 @@
           "date": "2026-12-09",
           "event": "first_submission",
           "record": "arxiv:2612.14084"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "semantic_scholar:1e65dd770465a6c100bfab34735b50c711b690d8"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7250142531"
         }
       ],
       "title": "Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering"
@@ -4552,43 +4319,9 @@
           "date": "2026-12-09",
           "event": "first_submission",
           "record": "arxiv:2612.14091"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "index_publication",
-          "record": "openalex:W7250142228"
         }
       ],
       "title": "CompActAD: Composition-Activated Nearest-Neighbor Matching for Language-Free Few-Shot Visual Anomaly Detection"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.14793v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/973d09bf6e5831c128b9910d91dce185949f08c2",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "semantic_scholar:973d09bf6e5831c128b9910d91dce185949f08c2"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "first_submission",
-          "record": "arxiv:2612.14793"
-        }
-      ],
-      "title": "Community detection in AI-agent social networks: A comparative study of Moltbook"
     },
     {
       "evidence": [
@@ -4633,35 +4366,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.14575v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/3ef8b4a17fcac86b4ab91ebe0c5307f583bc9d52",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "semantic_scholar:3ef8b4a17fcac86b4ab91ebe0c5307f583bc9d52"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "first_submission",
-          "record": "arxiv:2612.14575"
-        }
-      ],
-      "title": "Code-Native Visual Intelligence"
-    },
-    {
-      "evidence": [
-        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.6084/m9.figshare.35263261",
@@ -4700,30 +4404,6 @@
         }
       ],
       "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scams"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.11463v2",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/575b3194cf8aca739ac0d1579f025d3f2aaff1a5",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.11463"
-        }
-      ],
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale"
     },
     {
       "evidence": [
@@ -5683,21 +5363,6 @@
         },
         {
           "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "openalex:W7166307996"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "publication",
-          "record": "crossref:10.1021/jacs.6c12950"
-        },
-        {
-          "date": "2026-12-08",
-          "event": "online_publication",
-          "record": "crossref:10.1021/jacs.6c12950"
-        },
-        {
-          "date": "2026-12-08",
           "event": "index_publication",
           "record": "openalex:W7166307996"
         }
