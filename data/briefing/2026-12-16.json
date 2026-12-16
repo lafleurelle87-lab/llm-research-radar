@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-16",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.1515/9783112273098-013",
+          "venue": "Stablecoins, CBDCs, Tokenization: The New Frontiers of Money?"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "publication",
+          "record": "crossref:10.1515/9783112273098-013"
+        }
+      ],
+      "title": "Modernizing Payments with Agentic AI"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/978-3-032-44652-7_41",
+          "venue": "Communications in Computer and Information Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "publication",
+          "record": "crossref:10.1007/978-3-032-44652-7_41"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "online_publication",
+          "record": "crossref:10.1007/978-3-032-44652-7_41"
+        }
+      ],
+      "title": "Evaluating Agentic RAG and Parameter-Efficient Fine-Tuning for Cybersecurity Question Answering with Small Language Models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/978-3-032-44652-7_32",
+          "venue": "Communications in Computer and Information Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "publication",
+          "record": "crossref:10.1007/978-3-032-44652-7_32"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "online_publication",
+          "record": "crossref:10.1007/978-3-032-44652-7_32"
+        }
+      ],
+      "title": "Architectural Patterns for Model Context Protocol (MCP) Implementations in Microservice Applications"
+    }
+  ]
+}

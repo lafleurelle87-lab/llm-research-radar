@@ -87,24 +87,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16954v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16954"
-        }
-      ],
-      "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.15941v1",
           "venue": ""
         }
@@ -758,7 +740,7 @@
           "venue": "Requirements Engineering"
         },
         {
-          "kind": "Review",
+          "kind": "JournalArticle",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/11e6cfa5effce4caed154a0a1e477d006f6b2720",
           "venue": "Requirements Engineering"
@@ -1517,41 +1499,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.09905v3",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://hdl.handle.net/10754/712988",
-          "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)"
-        },
-        {
-          "kind": "Review",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/55fd7b633779ff1c3433b37e147d1fe13f631a8a",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "source_revision",
-          "record": "arxiv:2612.09905"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "source_revision",
-          "record": "arxiv:2612.09905"
-        }
-      ],
-      "title": "ResearchWorld: Evaluating and Improving AI Research Agents"
-    },
-    {
-      "evidence": [
-        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.23419786",
@@ -1800,6 +1747,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.66639/zrrzwe89",
           "venue": "Journal of Global Scientific Innovations"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/10181c113ea19247a4c2b83cd7e72fe43a3f4e64",
+          "venue": "Journal of Global Scientific Innovations"
         }
       ],
       "signals": [
@@ -1812,6 +1765,11 @@
           "date": "2026-12-10",
           "event": "online_publication",
           "record": "crossref:10.66639/zrrzwe89"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "semantic_scholar:10181c113ea19247a4c2b83cd7e72fe43a3f4e64"
         },
         {
           "date": "2026-12-10",
@@ -3357,9 +3315,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.17570v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/07f4a1947018aa1e87cf189b104459464ff668cb",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "semantic_scholar:07f4a1947018aa1e87cf189b104459464ff668cb"
+        },
         {
           "date": "2026-12-10",
           "event": "first_submission",
@@ -3432,35 +3401,6 @@
         }
       ],
       "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.17597v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.17597",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7251523073"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.17597"
-        }
-      ],
-      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
     },
     {
       "evidence": [
@@ -3683,6 +3623,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1145/3856326",
           "venue": "Proceedings of the ACM on Management of Data"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3ced4c7a5ca0b1c7b41e1352e02ca692820fde12",
+          "venue": "Proceedings of the ACM on Management of Data"
         }
       ],
       "signals": [
@@ -3695,6 +3641,11 @@
           "date": "2026-12-10",
           "event": "online_publication",
           "record": "crossref:10.1145/3856326"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "semantic_scholar:3ced4c7a5ca0b1c7b41e1352e02ca692820fde12"
         }
       ],
       "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI"
@@ -3857,35 +3808,6 @@
         }
       ],
       "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.16607v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.16607",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250375575"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
-          "record": "arxiv:2612.16607"
-        }
-      ],
-      "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked"
     },
     {
       "evidence": [
@@ -4347,11 +4269,6 @@
           "date": "2026-12-10",
           "event": "first_submission",
           "record": "arxiv:2612.15895"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "openalex:W7250277624"
         }
       ],
       "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation"
@@ -4417,9 +4334,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.17590v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/069ac674cb3693a1a5336e4ff08fc5c32293f00a",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "semantic_scholar:069ac674cb3693a1a5336e4ff08fc5c32293f00a"
+        },
         {
           "date": "2026-12-10",
           "event": "first_submission",
@@ -4609,6 +4537,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3390/educsci16122124",
           "venue": "Education Sciences"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0fe7e2b8ed08ee93dac4c75a7ed383b6e50f86bc",
+          "venue": "Education sciences"
         }
       ],
       "signals": [
@@ -4621,6 +4555,11 @@
           "date": "2026-12-10",
           "event": "online_publication",
           "record": "crossref:10.3390/educsci16122124"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "semantic_scholar:0fe7e2b8ed08ee93dac4c75a7ed383b6e50f86bc"
         }
       ],
       "title": "An Expert-Facing Agentic XAI–Contextual RAG Framework for Evidence-Grounded Student Depression and Anxiety Screening"
@@ -4725,11 +4664,6 @@
           "date": "2026-12-10",
           "event": "first_submission",
           "record": "arxiv:2612.15898"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "openalex:W7250277264"
         }
       ],
       "title": "Agentic Skill Attribution via Causal Graph Discovery"
@@ -5000,16 +4934,6 @@
           "date": "2026-12-10",
           "event": "first_submission",
           "record": "arxiv:2612.15914"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "semantic_scholar:193ccc2e3b8d6e69832e96b0595ee0ce9c2fcf8d"
-        },
-        {
-          "date": "2026-12-09",
-          "event": "index_publication",
-          "record": "openalex:W7250276962"
         }
       ],
       "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge"
@@ -5100,6 +5024,30 @@
         }
       ],
       "title": "ARTEX Agentic Web Attack Dataset v1: Labelled Cross-Layer Web Traffic of an Autonomous Multi-Agent LLM Penetration-Testing Framework, Vulnerability Scanners, Human Testers and Benign Users"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.11.16.767159",
+          "venue": ""
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/4ff01d1a5930318d57a9f421ac312e9aa24c3074",
+          "venue": "bioRxiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-10",
+          "event": "index_publication",
+          "record": "semantic_scholar:4ff01d1a5930318d57a9f421ac312e9aa24c3074"
+        }
+      ],
+      "title": "ARIPA: Agentic Reasoning for Image-based Pathology Analysis"
     },
     {
       "evidence": [
