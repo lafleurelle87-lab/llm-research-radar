@@ -1,11 +1,11 @@
 {
   "calendar": "Europe/Berlin",
-  "catalogue_records": 39717,
-  "completed_utc": "2026-12-16T04:55:39+00:00",
+  "catalogue_records": 41452,
+  "completed_utc": "2026-12-16T20:04:33+00:00",
   "end": "2026-12-16",
-  "included_clusters": 5623,
-  "new_observations": 1562,
-  "review_clusters": 13369,
+  "included_clusters": 5776,
+  "new_observations": 1914,
+  "review_clusters": 14270,
   "schema_version": 1,
   "source_subset": false,
   "sources": [
@@ -161,10 +161,10 @@
       "attempts": 1,
       "counts": {
         "missing_metadata": 1,
-        "out_of_scope": 1061,
+        "out_of_scope": 1063,
         "outside_window": 388,
         "relevant": 7,
-        "retrieved": 1470,
+        "retrieved": 1472,
         "review": 13
       },
       "partitions": [
@@ -172,10 +172,10 @@
           "attempts": 1,
           "counts": {
             "missing_metadata": 1,
-            "out_of_scope": 1061,
+            "out_of_scope": 1063,
             "outside_window": 388,
             "relevant": 7,
-            "retrieved": 1470,
+            "retrieved": 1472,
             "review": 13
           },
           "error": "",
@@ -193,18 +193,18 @@
       "attempts": 1,
       "counts": {
         "out_of_scope": 55,
-        "outside_window": 40,
+        "outside_window": 39,
         "retrieved": 100,
-        "review": 5
+        "review": 6
       },
       "partitions": [
         {
           "attempts": 1,
           "counts": {
             "out_of_scope": 55,
-            "outside_window": 40,
+            "outside_window": 39,
             "retrieved": 100,
-            "review": 5
+            "review": 6
           },
           "error": "",
           "partition": "public feed",
@@ -215,7 +215,7 @@
       "responses": 1,
       "source": "deepmind",
       "status": "ok",
-      "unique_observations": 5
+      "unique_observations": 6
     },
     {
       "attempts": 1,
@@ -248,9 +248,9 @@
       "counts": {
         "out_of_scope": 1,
         "outside_window": 3,
-        "relevant": 3,
+        "relevant": 2,
         "retrieved": 9,
-        "review": 2
+        "review": 3
       },
       "partitions": [
         {
@@ -258,9 +258,9 @@
           "counts": {
             "out_of_scope": 1,
             "outside_window": 3,
-            "relevant": 3,
+            "relevant": 2,
             "retrieved": 9,
-            "review": 2
+            "review": 3
           },
           "error": "",
           "partition": "public feed",
@@ -306,36 +306,36 @@
       "unique_observations": 593
     },
     {
-      "attempts": 9,
+      "attempts": 24,
       "counts": {
-        "out_of_scope": 101,
-        "relevant": 921,
-        "repeated_observation": 80,
-        "retrieved": 1787,
-        "review": 765
+        "out_of_scope": 625,
+        "relevant": 2597,
+        "repeated_observation": 423,
+        "retrieved": 7811,
+        "review": 4589
       },
       "partitions": [
         {
-          "attempts": 4,
+          "attempts": 18,
           "counts": {
-            "out_of_scope": 93,
-            "relevant": 237,
-            "retrieved": 1000,
-            "review": 670
+            "out_of_scope": 617,
+            "relevant": 1897,
+            "retrieved": 7000,
+            "review": 4486
           },
           "error": "HTTP 429",
           "partition": "topic-batch-1",
-          "responses": 1,
+          "responses": 7,
           "status": "error"
         },
         {
           "attempts": 1,
           "counts": {
             "out_of_scope": 8,
-            "relevant": 524,
-            "repeated_observation": 36,
-            "retrieved": 576,
-            "review": 44
+            "relevant": 536,
+            "repeated_observation": 299,
+            "retrieved": 591,
+            "review": 47
           },
           "error": "",
           "partition": "topic-batch-2",
@@ -343,12 +343,12 @@
           "status": "ok"
         },
         {
-          "attempts": 1,
+          "attempts": 2,
           "counts": {
-            "relevant": 160,
-            "repeated_observation": 44,
-            "retrieved": 211,
-            "review": 51
+            "relevant": 164,
+            "repeated_observation": 124,
+            "retrieved": 220,
+            "review": 56
           },
           "error": "",
           "partition": "topic-batch-3",
@@ -364,60 +364,60 @@
           "status": "error"
         }
       ],
-      "responses": 3,
+      "responses": 9,
       "source": "semantic_scholar",
       "status": "partial",
-      "unique_observations": 1606
+      "unique_observations": 6763
     },
     {
       "attempts": 102,
       "counts": {
-        "out_of_scope": 3053,
-        "relevant": 3992,
-        "repeated_observation": 1053,
-        "retrieved": 9423,
-        "review": 2378
+        "out_of_scope": 2780,
+        "relevant": 4262,
+        "repeated_observation": 1120,
+        "retrieved": 9488,
+        "review": 2446
       },
       "partitions": [
         {
-          "attempts": 48,
+          "attempts": 51,
           "counts": {
-            "out_of_scope": 464,
-            "relevant": 2923,
-            "retrieved": 4710,
-            "review": 1323
+            "out_of_scope": 500,
+            "relevant": 3133,
+            "retrieved": 5059,
+            "review": 1426
           },
           "error": "",
           "partition": "LLM agent",
-          "responses": 48,
+          "responses": 51,
           "status": "ok"
         },
         {
-          "attempts": 17,
+          "attempts": 18,
           "counts": {
-            "out_of_scope": 201,
-            "relevant": 923,
-            "repeated_observation": 974,
-            "retrieved": 1613,
-            "review": 489
+            "out_of_scope": 211,
+            "relevant": 998,
+            "repeated_observation": 1046,
+            "retrieved": 1729,
+            "review": 520
           },
           "error": "",
           "partition": "language model agent",
-          "responses": 17,
+          "responses": 18,
           "status": "ok"
         },
         {
-          "attempts": 36,
+          "attempts": 32,
           "counts": {
-            "out_of_scope": 2388,
-            "relevant": 146,
-            "repeated_observation": 79,
-            "retrieved": 3100,
-            "review": 566
+            "out_of_scope": 2069,
+            "relevant": 131,
+            "repeated_observation": 74,
+            "retrieved": 2700,
+            "review": 500
           },
           "error": "HTTP 429 (provider asks for longer pause)",
           "partition": "agentic",
-          "responses": 35,
+          "responses": 31,
           "status": "error"
         },
         {
@@ -552,25 +552,25 @@
       "responses": 100,
       "source": "openalex",
       "status": "partial",
-      "unique_observations": 5317
+      "unique_observations": 5588
     },
     {
-      "attempts": 76,
+      "attempts": 78,
       "counts": {
-        "out_of_scope": 82,
-        "relevant": 5578,
-        "repeated_observation": 4080,
-        "retrieved": 8511,
-        "review": 2851
+        "out_of_scope": 83,
+        "relevant": 5703,
+        "repeated_observation": 4244,
+        "retrieved": 8699,
+        "review": 2913
       },
       "partitions": [
         {
           "attempts": 23,
           "counts": {
-            "out_of_scope": 80,
-            "relevant": 2811,
-            "retrieved": 4324,
-            "review": 1433
+            "out_of_scope": 81,
+            "relevant": 2823,
+            "retrieved": 4348,
+            "review": 1444
           },
           "error": "",
           "partition": "submissions",
@@ -723,10 +723,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 51,
+            "relevant": 52,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 29
+            "review": 28
           },
           "error": "",
           "partition": "known-versions-12",
@@ -749,10 +749,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 56,
+            "relevant": 55,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 24
+            "review": 25
           },
           "error": "",
           "partition": "known-versions-14",
@@ -762,10 +762,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 51,
+            "relevant": 52,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 29
+            "review": 28
           },
           "error": "",
           "partition": "known-versions-15",
@@ -775,10 +775,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 52,
+            "relevant": 51,
             "repeated_observation": 79,
             "retrieved": 80,
-            "review": 28
+            "review": 29
           },
           "error": "",
           "partition": "known-versions-16",
@@ -840,10 +840,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 44,
+            "relevant": 45,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 36
+            "review": 35
           },
           "error": "",
           "partition": "known-versions-21",
@@ -866,10 +866,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 44,
+            "relevant": 43,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 36
+            "review": 37
           },
           "error": "",
           "partition": "known-versions-23",
@@ -879,10 +879,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 59,
+            "relevant": 60,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 21
+            "review": 20
           },
           "error": "",
           "partition": "known-versions-24",
@@ -918,10 +918,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 50,
+            "relevant": 49,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 30
+            "review": 31
           },
           "error": "",
           "partition": "known-versions-27",
@@ -996,10 +996,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 55,
+            "relevant": 56,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 25
+            "review": 24
           },
           "error": "",
           "partition": "known-versions-33",
@@ -1009,10 +1009,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 52,
+            "relevant": 51,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 28
+            "review": 29
           },
           "error": "",
           "partition": "known-versions-34",
@@ -1022,10 +1022,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 56,
+            "relevant": 57,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 24
+            "review": 23
           },
           "error": "",
           "partition": "known-versions-35",
@@ -1075,10 +1075,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 50,
+            "relevant": 49,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 30
+            "review": 31
           },
           "error": "",
           "partition": "known-versions-39",
@@ -1114,10 +1114,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 50,
+            "relevant": 51,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 30
+            "review": 29
           },
           "error": "",
           "partition": "known-versions-42",
@@ -1153,10 +1153,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 55,
+            "relevant": 54,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 25
+            "review": 26
           },
           "error": "",
           "partition": "known-versions-45",
@@ -1166,10 +1166,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 51,
+            "relevant": 52,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 29
+            "review": 28
           },
           "error": "",
           "partition": "known-versions-46",
@@ -1205,10 +1205,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 59,
+            "relevant": 58,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 21
+            "review": 22
           },
           "error": "",
           "partition": "known-versions-49",
@@ -1218,10 +1218,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 53,
+            "relevant": 54,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 27
+            "review": 26
           },
           "error": "",
           "partition": "known-versions-50",
@@ -1231,10 +1231,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 55,
+            "relevant": 54,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 25
+            "review": 26
           },
           "error": "",
           "partition": "known-versions-51",
@@ -1244,10 +1244,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 49,
+            "relevant": 50,
             "repeated_observation": 80,
             "retrieved": 80,
-            "review": 31
+            "review": 30
           },
           "error": "",
           "partition": "known-versions-52",
@@ -1257,42 +1257,68 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 18,
-            "repeated_observation": 27,
-            "retrieved": 27,
-            "review": 9
+            "relevant": 61,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 19
           },
           "error": "",
           "partition": "known-versions-53",
           "responses": 1,
           "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 51,
+            "repeated_observation": 80,
+            "retrieved": 80,
+            "review": 29
+          },
+          "error": "",
+          "partition": "known-versions-54",
+          "responses": 1,
+          "status": "ok"
+        },
+        {
+          "attempts": 1,
+          "counts": {
+            "relevant": 18,
+            "repeated_observation": 31,
+            "retrieved": 31,
+            "review": 13
+          },
+          "error": "",
+          "partition": "known-versions-55",
+          "responses": 1,
+          "status": "ok"
         }
       ],
-      "responses": 76,
+      "responses": 78,
       "source": "arxiv",
       "status": "ok",
-      "unique_observations": 4349
+      "unique_observations": 4372
     },
     {
-      "attempts": 168,
+      "attempts": 174,
       "counts": {
-        "missing_day": 3424,
-        "out_of_scope": 128732,
+        "missing_day": 3634,
+        "out_of_scope": 133540,
         "outside_window": 39,
-        "relevant": 4992,
-        "repeated_observation": 18979,
-        "retrieved": 154367,
-        "review": 20604
+        "relevant": 5272,
+        "repeated_observation": 19787,
+        "retrieved": 160300,
+        "review": 21449
       },
       "partitions": [
         {
           "attempts": 3,
           "counts": {
-            "missing_day": 672,
+            "missing_day": 713,
             "out_of_scope": 13,
-            "relevant": 424,
-            "retrieved": 2488,
-            "review": 2051
+            "relevant": 449,
+            "retrieved": 2596,
+            "review": 2134
           },
           "error": "",
           "partition": "pub-date: LLM agent",
@@ -1305,10 +1331,10 @@
             "missing_day": 8,
             "out_of_scope": 13,
             "outside_window": 9,
-            "relevant": 276,
-            "repeated_observation": 1345,
-            "retrieved": 1580,
-            "review": 1282
+            "relevant": 289,
+            "repeated_observation": 1396,
+            "retrieved": 1633,
+            "review": 1322
           },
           "error": "",
           "partition": "online-pub-date: LLM agent",
@@ -1318,10 +1344,10 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 107,
-            "repeated_observation": 328,
-            "retrieved": 328,
-            "review": 221
+            "relevant": 113,
+            "repeated_observation": 339,
+            "retrieved": 339,
+            "review": 226
           },
           "error": "",
           "partition": "posted-date: LLM agent",
@@ -1329,30 +1355,30 @@
           "status": "ok"
         },
         {
-          "attempts": 22,
+          "attempts": 24,
           "counts": {
-            "missing_day": 942,
-            "out_of_scope": 17223,
-            "relevant": 486,
-            "repeated_observation": 1601,
-            "retrieved": 21251,
-            "review": 3542
+            "missing_day": 998,
+            "out_of_scope": 17821,
+            "relevant": 515,
+            "repeated_observation": 1668,
+            "retrieved": 22038,
+            "review": 3702
           },
           "error": "",
           "partition": "pub-date: language model agent",
-          "responses": 22,
+          "responses": 23,
           "status": "ok"
         },
         {
           "attempts": 15,
           "counts": {
             "missing_day": 11,
-            "out_of_scope": 11902,
+            "out_of_scope": 12341,
             "outside_window": 12,
-            "relevant": 307,
-            "repeated_observation": 2339,
-            "retrieved": 14415,
-            "review": 2194
+            "relevant": 320,
+            "repeated_observation": 2444,
+            "retrieved": 14965,
+            "review": 2292
           },
           "error": "",
           "partition": "online-pub-date: language model agent",
@@ -1362,11 +1388,11 @@
         {
           "attempts": 2,
           "counts": {
-            "out_of_scope": 1220,
-            "relevant": 145,
-            "repeated_observation": 695,
-            "retrieved": 1915,
-            "review": 550
+            "out_of_scope": 1262,
+            "relevant": 152,
+            "repeated_observation": 719,
+            "retrieved": 1981,
+            "review": 567
           },
           "error": "",
           "partition": "posted-date: language model agent",
@@ -1376,11 +1402,11 @@
         {
           "attempts": 1,
           "counts": {
-            "missing_day": 94,
+            "missing_day": 105,
             "out_of_scope": 2,
-            "relevant": 483,
-            "repeated_observation": 59,
-            "retrieved": 485
+            "relevant": 516,
+            "repeated_observation": 62,
+            "retrieved": 518
           },
           "error": "",
           "partition": "pub-date: agentic",
@@ -1392,9 +1418,9 @@
           "counts": {
             "missing_day": 3,
             "out_of_scope": 2,
-            "relevant": 299,
-            "repeated_observation": 267,
-            "retrieved": 301
+            "relevant": 319,
+            "repeated_observation": 285,
+            "retrieved": 321
           },
           "error": "",
           "partition": "online-pub-date: agentic",
@@ -1404,9 +1430,9 @@
         {
           "attempts": 1,
           "counts": {
-            "relevant": 85,
-            "repeated_observation": 85,
-            "retrieved": 85
+            "relevant": 88,
+            "repeated_observation": 88,
+            "retrieved": 88
           },
           "error": "",
           "partition": "posted-date: agentic",
@@ -1416,12 +1442,12 @@
         {
           "attempts": 2,
           "counts": {
-            "missing_day": 11,
-            "out_of_scope": 1635,
-            "relevant": 40,
-            "repeated_observation": 59,
-            "retrieved": 1766,
-            "review": 91
+            "missing_day": 12,
+            "out_of_scope": 1699,
+            "relevant": 41,
+            "repeated_observation": 62,
+            "retrieved": 1840,
+            "review": 100
           },
           "error": "",
           "partition": "pub-date: tool calling",
@@ -1432,11 +1458,11 @@
           "attempts": 2,
           "counts": {
             "missing_day": 1,
-            "out_of_scope": 1150,
-            "relevant": 22,
-            "repeated_observation": 90,
-            "retrieved": 1246,
-            "review": 74
+            "out_of_scope": 1198,
+            "relevant": 23,
+            "repeated_observation": 98,
+            "retrieved": 1303,
+            "review": 82
           },
           "error": "",
           "partition": "online-pub-date: tool calling",
@@ -1446,10 +1472,10 @@
         {
           "attempts": 1,
           "counts": {
-            "out_of_scope": 122,
+            "out_of_scope": 125,
             "relevant": 18,
             "repeated_observation": 33,
-            "retrieved": 155,
+            "retrieved": 158,
             "review": 15
           },
           "error": "",
@@ -1458,30 +1484,30 @@
           "status": "ok"
         },
         {
-          "attempts": 25,
+          "attempts": 26,
           "counts": {
-            "missing_day": 499,
-            "out_of_scope": 22539,
-            "relevant": 371,
-            "repeated_observation": 1906,
-            "retrieved": 24803,
-            "review": 1893
+            "missing_day": 531,
+            "out_of_scope": 23365,
+            "relevant": 394,
+            "repeated_observation": 1997,
+            "retrieved": 25741,
+            "review": 1982
           },
           "error": "",
           "partition": "pub-date: tool-using agent",
-          "responses": 25,
+          "responses": 26,
           "status": "ok"
         },
         {
           "attempts": 17,
           "counts": {
             "missing_day": 7,
-            "out_of_scope": 14793,
+            "out_of_scope": 15367,
             "outside_window": 6,
-            "relevant": 237,
-            "repeated_observation": 1482,
-            "retrieved": 16310,
-            "review": 1274
+            "relevant": 246,
+            "repeated_observation": 1549,
+            "retrieved": 16952,
+            "review": 1333
           },
           "error": "",
           "partition": "online-pub-date: tool-using agent",
@@ -1491,11 +1517,11 @@
         {
           "attempts": 2,
           "counts": {
-            "out_of_scope": 1315,
-            "relevant": 109,
-            "repeated_observation": 332,
-            "retrieved": 1647,
-            "review": 223
+            "out_of_scope": 1361,
+            "relevant": 114,
+            "repeated_observation": 339,
+            "retrieved": 1700,
+            "review": 225
           },
           "error": "",
           "partition": "posted-date: tool-using agent",
@@ -1505,12 +1531,12 @@
         {
           "attempts": 3,
           "counts": {
-            "missing_day": 432,
-            "out_of_scope": 455,
-            "relevant": 314,
-            "repeated_observation": 1541,
-            "retrieved": 2027,
-            "review": 1258
+            "missing_day": 449,
+            "out_of_scope": 474,
+            "relevant": 334,
+            "repeated_observation": 1597,
+            "retrieved": 2102,
+            "review": 1294
           },
           "error": "",
           "partition": "pub-date: coding agent",
@@ -1521,12 +1547,12 @@
           "attempts": 2,
           "counts": {
             "missing_day": 5,
-            "out_of_scope": 307,
+            "out_of_scope": 318,
             "outside_window": 6,
-            "relevant": 203,
-            "repeated_observation": 971,
-            "retrieved": 1284,
-            "review": 768
+            "relevant": 212,
+            "repeated_observation": 1003,
+            "retrieved": 1327,
+            "review": 791
           },
           "error": "",
           "partition": "online-pub-date: coding agent",
@@ -1536,10 +1562,10 @@
         {
           "attempts": 1,
           "counts": {
-            "out_of_scope": 47,
-            "relevant": 92,
-            "repeated_observation": 227,
-            "retrieved": 274,
+            "out_of_scope": 51,
+            "relevant": 97,
+            "repeated_observation": 232,
+            "retrieved": 283,
             "review": 135
           },
           "error": "",
@@ -1550,12 +1576,12 @@
         {
           "attempts": 16,
           "counts": {
-            "missing_day": 468,
-            "out_of_scope": 13116,
-            "relevant": 356,
-            "repeated_observation": 1657,
-            "retrieved": 15039,
-            "review": 1567
+            "missing_day": 488,
+            "out_of_scope": 13605,
+            "relevant": 376,
+            "repeated_observation": 1721,
+            "retrieved": 15603,
+            "review": 1622
           },
           "error": "",
           "partition": "pub-date: deep research agent",
@@ -1563,29 +1589,29 @@
           "status": "ok"
         },
         {
-          "attempts": 10,
+          "attempts": 11,
           "counts": {
             "missing_day": 5,
-            "out_of_scope": 8715,
+            "out_of_scope": 9092,
             "outside_window": 5,
-            "relevant": 232,
-            "repeated_observation": 1228,
-            "retrieved": 9974,
-            "review": 1022
+            "relevant": 242,
+            "repeated_observation": 1274,
+            "retrieved": 10397,
+            "review": 1058
           },
           "error": "",
           "partition": "online-pub-date: deep research agent",
-          "responses": 10,
+          "responses": 11,
           "status": "ok"
         },
         {
           "attempts": 2,
           "counts": {
-            "out_of_scope": 814,
-            "relevant": 97,
-            "repeated_observation": 270,
-            "retrieved": 1084,
-            "review": 173
+            "out_of_scope": 840,
+            "relevant": 102,
+            "repeated_observation": 278,
+            "retrieved": 1118,
+            "review": 176
           },
           "error": "",
           "partition": "posted-date: deep research agent",
@@ -1593,44 +1619,44 @@
           "status": "ok"
         },
         {
-          "attempts": 21,
+          "attempts": 22,
           "counts": {
-            "missing_day": 264,
-            "out_of_scope": 18978,
-            "relevant": 153,
-            "repeated_observation": 1303,
-            "retrieved": 20372,
-            "review": 1241
+            "missing_day": 296,
+            "out_of_scope": 19668,
+            "relevant": 167,
+            "repeated_observation": 1387,
+            "retrieved": 21152,
+            "review": 1317
           },
           "error": "",
           "partition": "pub-date: model context protocol",
-          "responses": 21,
+          "responses": 22,
           "status": "ok"
         },
         {
-          "attempts": 14,
+          "attempts": 15,
           "counts": {
             "missing_day": 2,
-            "out_of_scope": 12874,
+            "out_of_scope": 13370,
             "outside_window": 1,
-            "relevant": 81,
-            "repeated_observation": 867,
-            "retrieved": 13747,
-            "review": 791
+            "relevant": 85,
+            "repeated_observation": 912,
+            "retrieved": 14288,
+            "review": 832
           },
           "error": "",
           "partition": "online-pub-date: model context protocol",
-          "responses": 14,
+          "responses": 15,
           "status": "ok"
         },
         {
           "attempts": 2,
           "counts": {
-            "out_of_scope": 1497,
-            "relevant": 55,
-            "repeated_observation": 294,
-            "retrieved": 1791,
-            "review": 239
+            "out_of_scope": 1553,
+            "relevant": 60,
+            "repeated_observation": 304,
+            "retrieved": 1857,
+            "review": 244
           },
           "error": "",
           "partition": "posted-date: model context protocol",
@@ -1638,13 +1664,13 @@
           "status": "ok"
         }
       ],
-      "responses": 168,
+      "responses": 173,
       "source": "crossref",
       "status": "ok",
-      "unique_observations": 6617
+      "unique_observations": 6934
     }
   ],
   "start": "2026-11-17",
-  "started_utc": "2026-12-16T04:47:46+00:00",
+  "started_utc": "2026-12-16T19:58:13+00:00",
   "status": "degraded"
 }
