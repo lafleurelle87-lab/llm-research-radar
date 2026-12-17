@@ -930,7 +930,7 @@
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.1016/j.chbah.2026.100444",
-          "venue": "Computers in Human Behavior Artificial Humans"
+          "venue": "Computers in Human Behavior: Artificial Humans"
         }
       ],
       "signals": [
@@ -1401,6 +1401,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://theamericanjournals.com/index.php/tajet/article/view/8730",
+          "venue": "The American Journal of Engineering And Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252464418"
+        }
+      ],
+      "title": "Smart City: An Autonomous Multi-Agent Platform For Smart City Surveillance And Intelligent Emergency Response"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.21776v1",
@@ -1473,35 +1491,6 @@
         }
       ],
       "title": "Shared specification makes biological interactions traceable across scales in AI-generated crop models"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.21321v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/4e932b31ccc814784b86bfac682972cd89e811cc",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "semantic_scholar:4e932b31ccc814784b86bfac682972cd89e811cc"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "first_submission",
-          "record": "arxiv:2612.21321"
-        }
-      ],
-      "title": "Sequential Reasoning in Ophthalmology using Large Language Models"
     },
     {
       "evidence": [
@@ -1580,16 +1569,6 @@
         {
           "date": "2026-12-14",
           "event": "source_revision",
-          "record": "arxiv:2612.16433"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "semantic_scholar:af0e845342eb5caa4eae6de17fc9527d074f906c"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
           "record": "arxiv:2612.16433"
         }
       ],
@@ -1984,6 +1963,24 @@
         }
       ],
       "title": "RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25219927",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252444686"
+        }
+      ],
+      "title": "Revoking the Past: Certificate-Bound Trust Labels and Retroactive Quarantine for Multi-Agent LLM Systems"
     },
     {
       "evidence": [
@@ -2622,24 +2619,6 @@
         }
       ],
       "title": "Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.21382v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-14",
-          "event": "first_submission",
-          "record": "arxiv:2612.21382"
-        }
-      ],
-      "title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution"
     },
     {
       "evidence": [
@@ -3583,6 +3562,12 @@
           "venue": "JAMA Network Open"
         },
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.48886",
+          "venue": "JAMA Network Open"
+        },
+        {
           "kind": "JournalArticle",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/4df60291b48729b10d04a6afccb879ec8aef26df",
@@ -3599,9 +3584,48 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.1001/jamanetworkopen.2026.48886"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7251604899"
         }
       ],
       "title": "Large Language Models in Qualitative Research: A Systematic Review."
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.48895",
+          "venue": "JAMA Network Open"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.48895",
+          "venue": "JAMA Network Open"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "publication",
+          "record": "crossref:10.1001/jamanetworkopen.2026.48895"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "online_publication",
+          "record": "crossref:10.1001/jamanetworkopen.2026.48895"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252002902"
+        }
+      ],
+      "title": "Large Language Models and Qualitative Analysis—A Call for Best Practices"
     },
     {
       "evidence": [
@@ -4626,11 +4650,6 @@
           "date": "2026-12-14",
           "event": "source_revision",
           "record": "arxiv:2612.13580"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "source_revision",
-          "record": "arxiv:2612.13580"
         }
       ],
       "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL"
@@ -5091,6 +5110,24 @@
         }
       ],
       "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25217911",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252394991"
+        }
+      ],
+      "title": "Do Closed Feedback Loops Steer Coding Agents? An Exploratory Study of Task Choice, Verification, and Submission"
     },
     {
       "evidence": [
@@ -5683,31 +5720,20 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.21269v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
+          "kind": "article",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.21269",
-          "venue": "arXiv"
+          "url": "https://doi.org/10.54606/rs.v34i1.246",
+          "venue": "Revista SEXTANTE"
         }
       ],
       "signals": [
         {
           "date": "2026-12-14",
           "event": "index_publication",
-          "record": "openalex:W7252469431"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "first_submission",
-          "record": "arxiv:2612.21269"
+          "record": "openalex:W7252397319"
         }
       ],
-      "title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence"
+      "title": "Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries"
     },
     {
       "evidence": [
@@ -5877,6 +5903,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.55248/gengpi.07.1226.41019",
           "venue": "International Journal of Research Publication and Reviews"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.55248/gengpi.07.1226.41019",
+          "venue": "International Journal of Research Publication and Reviews"
         }
       ],
       "signals": [
@@ -5889,6 +5921,11 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.55248/gengpi.07.1226.41019"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252608585"
         }
       ],
       "title": "Autonomous Campus Service Agent Using AI"
@@ -5912,16 +5949,6 @@
         {
           "date": "2026-12-14",
           "event": "source_revision",
-          "record": "arxiv:2612.16988"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250356480"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
           "record": "arxiv:2612.16988"
         }
       ],
@@ -7132,26 +7159,6 @@
         {
           "date": "2026-12-14",
           "event": "source_revision",
-          "record": "arxiv:2612.17181"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "semantic_scholar:90b92dbc20c6cb22a042c4d7dda3468532327577"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "semantic_scholar:2183489586430e5b1b58e13e55d66347f358d7c9"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250370623"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
           "record": "arxiv:2612.17181"
         }
       ],

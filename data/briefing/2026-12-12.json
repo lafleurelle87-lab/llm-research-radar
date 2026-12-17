@@ -1442,6 +1442,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.36347/sjet.2026.v14i12.001",
+          "venue": "Scholars Journal of Engineering and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-12",
+          "event": "publication",
+          "record": "crossref:10.36347/sjet.2026.v14i12.001"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "online_publication",
+          "record": "crossref:10.36347/sjet.2026.v14i12.001"
+        }
+      ],
+      "title": "Guardpay-RM: A Stateful Policy-Bound Authorization Protocol for Secure Agentic Payments"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25129913",

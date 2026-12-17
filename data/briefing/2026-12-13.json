@@ -614,6 +614,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.25624v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "first_submission",
+          "record": "arxiv:2612.25624"
+        }
+      ],
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion"
+    },
+    {
+      "evidence": [
+        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25142557",
@@ -1154,6 +1172,24 @@
         {
           "kind": "study-registration",
           "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/5cq9j",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "index_publication",
+          "record": "openalex:W7252631329"
+        }
+      ],
+      "title": "Priors, Not Feedback: Decomposing Where LLM Agents Gain in Architecture Search"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
           "url": "https://doi.org/10.17605/osf.io/5b6rv",
           "venue": "Open Science Framework"
         }
@@ -1394,6 +1430,24 @@
         }
       ],
       "title": "New Computational Bounds for Convex $k$-gons: AI-Assisted Search and Flag Algebras"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.2478/ijasitels-2026-0009",
+          "venue": "International Journal of Advanced Statistics and IT&C for Economics and Life Sciences"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "online_publication",
+          "record": "crossref:10.2478/ijasitels-2026-0009"
+        }
+      ],
+      "title": "Neutralization, Peer-Correlated Goal Conflict, and ACT-R in Multi-Agent LLM Swarms: An Empirical Proof of Concept"
     },
     {
       "evidence": [
@@ -1743,35 +1797,6 @@
         }
       ],
       "title": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.20946v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.20946",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-13",
-          "event": "index_publication",
-          "record": "openalex:W7251953513"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "first_submission",
-          "record": "arxiv:2612.20946"
-        }
-      ],
-      "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation"
     },
     {
       "evidence": [
@@ -2399,16 +2424,6 @@
         {
           "date": "2026-12-13",
           "event": "source_revision",
-          "record": "arxiv:2612.17071"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "index_publication",
-          "record": "openalex:W7250396260"
-        },
-        {
-          "date": "2026-12-10",
-          "event": "first_submission",
           "record": "arxiv:2612.17071"
         }
       ],
