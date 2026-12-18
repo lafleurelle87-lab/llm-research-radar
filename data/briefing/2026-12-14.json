@@ -191,46 +191,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.22175v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.22175",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/27c61f602552cf39bb2b7ece6b1fc4363e81173b",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "semantic_scholar:27c61f602552cf39bb2b7ece6b1fc4363e81173b"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "openalex:W7252462891"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "first_submission",
-          "record": "arxiv:2612.22175"
-        }
-      ],
-      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls"
-    },
-    {
-      "evidence": [
-        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25189238",
@@ -1466,6 +1426,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.61173/stecep16482",
+          "venue": "Science and Technology of Engineering, Chemistry and Environmental Protection"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "publication",
+          "record": "crossref:10.61173/stecep16482"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "online_publication",
+          "record": "crossref:10.61173/stecep16482"
+        }
+      ],
+      "title": "Situational Integrity of the Large Model: The Mechanism and Boundary of Information Flow Specification, Reasoning Mechanism and Reinforcement Learning Internalization"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.22135v1",
@@ -2142,30 +2125,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2611.27068v3",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2611.27068",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-14",
-          "event": "source_revision",
-          "record": "arxiv:2611.27068"
-        }
-      ],
-      "title": "Reinforcement Learning with Decision Models"
-    },
-    {
-      "evidence": [
-        {
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.1109/tpami.2026.3763604",
@@ -2572,21 +2531,6 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.1145/3857994"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "publication",
-          "record": "crossref:10.1145/3857994"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "semantic_scholar:5cb8b254872589b9eddb5f9bf8451bd2987a50d9"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "openalex:W7110820691"
         }
       ],
       "title": "ProAgent: Harnessing On-Demand Sensory Contexts for Proactive Agent Systems in the Wild"
@@ -2825,16 +2769,6 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.1145/3857999"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "publication",
-          "record": "crossref:10.1145/3857999"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "openalex:W7161690476"
         }
       ],
       "title": "PULSE: Agentic Investigation with Passive Sensing for Proactive Intervention in Cancer Survivorship"
@@ -3056,16 +2990,6 @@
         {
           "date": "2026-12-14",
           "event": "source_revision",
-          "record": "arxiv:2612.18240"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "semantic_scholar:39202c52d0333c70c3aed52b0bc27dafff4a6546"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "first_submission",
           "record": "arxiv:2612.18240"
         }
       ],
@@ -3521,16 +3445,6 @@
           "date": "2026-12-14",
           "event": "source_revision",
           "record": "arxiv:2612.18862"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "openalex:W7251734702"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "first_submission",
-          "record": "arxiv:2612.18862"
         }
       ],
       "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models"
@@ -3644,6 +3558,29 @@
         }
       ],
       "title": "Large Language Model-based Multi-agent Systems for Data Science: A Systematic Review of Architectures, Evaluation Practices and Reliability (retrospective registration)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.61173/stecep16492",
+          "venue": "Science and Technology of Engineering, Chemistry and Environmental Protection"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "publication",
+          "record": "crossref:10.61173/stecep16492"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "online_publication",
+          "record": "crossref:10.61173/stecep16492"
+        }
+      ],
+      "title": "Large Language Model Multi-Agent Cooperation Mechanism: Task Performance Comparison of Different Cooperation Strategies"
     },
     {
       "evidence": [
@@ -3793,16 +3730,6 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.1145/3857975"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "publication",
-          "record": "crossref:10.1145/3857975"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "openalex:W7252218770"
         }
       ],
       "title": "KGIoT: Grounding LLM Agents in Actionable Spaces for Reliable Smart Home Automation"
@@ -5248,6 +5175,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.61173/stecep16512",
+          "venue": "Science and Technology of Engineering, Chemistry and Environmental Protection"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "publication",
+          "record": "crossref:10.61173/stecep16512"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "online_publication",
+          "record": "crossref:10.61173/stecep16512"
+        }
+      ],
+      "title": "Credit Assignment Problem from Classical MARL to LLM Multi-Agent Systems"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.41829v2",
@@ -5320,31 +5270,16 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3e7ccfcb7b978b641cd19e4c2d5463dbcc375c3b",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
         {
           "date": "2026-12-14",
           "event": "source_revision",
-          "record": "arxiv:2612.18192"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "semantic_scholar:3e7ccfcb7b978b641cd19e4c2d5463dbcc375c3b"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "index_publication",
-          "record": "openalex:W7251523394"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "first_submission",
           "record": "arxiv:2612.18192"
         }
       ],
@@ -6695,6 +6630,24 @@
         }
       ],
       "title": "AIOA Neural Bridge: Infrastructure-aware, LLM-first semantic execution and a controlled research path toward latent inter-agent communication"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/rv7fk",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252709581"
+        }
+      ],
+      "title": "AI-assisted deliberation and the quality of citizens’ statements: A survey experiment with university staff and students"
     },
     {
       "evidence": [

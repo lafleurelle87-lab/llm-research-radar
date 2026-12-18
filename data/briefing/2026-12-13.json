@@ -618,9 +618,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.25624v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/d2c84fc5cdc937760e105dfff74bc83ea148fca6",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "index_publication",
+          "record": "semantic_scholar:d2c84fc5cdc937760e105dfff74bc83ea148fca6"
+        },
         {
           "date": "2026-12-13",
           "event": "first_submission",
@@ -1265,6 +1276,24 @@
         }
       ],
       "title": "Power System Education in the AI Era: An Interactive and Personalized Learning Platform"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25140842",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-13",
+          "event": "index_publication",
+          "record": "openalex:W7251287670"
+        }
+      ],
+      "title": "PolyAct: Organising Many Agent Loops Around a Shared Log"
     },
     {
       "evidence": [
@@ -2375,35 +2404,6 @@
         }
       ],
       "title": "El Agente Creativo: The Many Ways an Idea Begins"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.20864v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/5b84d5e8c27137dea080bad3de82b04749014da6",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-13",
-          "event": "index_publication",
-          "record": "semantic_scholar:5b84d5e8c27137dea080bad3de82b04749014da6"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "first_submission",
-          "record": "arxiv:2612.20864"
-        }
-      ],
-      "title": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video"
     },
     {
       "evidence": [
