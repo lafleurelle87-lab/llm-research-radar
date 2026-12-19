@@ -236,6 +236,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25341646",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252697501"
+        }
+      ],
+      "title": "When should a coding agent recompute a saved answer?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.26833v1",
           "venue": ""
@@ -392,9 +410,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27611v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.48550/arxiv.2612.27611",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252872802"
+        },
         {
           "date": "2026-12-16",
           "event": "first_submission",
@@ -952,6 +981,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25342096",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252719707"
+        }
+      ],
+      "title": "Selecting Minimal Repairs for Frozen Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.65879/3070-5789.2026.02.10",
@@ -1166,9 +1213,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27330v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.48550/arxiv.2612.27330",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252827023"
+        },
         {
           "date": "2026-12-16",
           "event": "first_submission",
@@ -1755,9 +1813,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27532v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.48550/arxiv.2612.27532",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252915970"
+        },
         {
           "date": "2026-12-16",
           "event": "first_submission",
@@ -1876,8 +1945,8 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25302657",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+          "url": "https://doi.org/10.48550/arxiv.2612.28507",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -2617,6 +2686,24 @@
         }
       ],
       "title": "LeakyGrader: code and data for \"Leaky Graders: Measuring and Inducing Evaluation Exploitation in Locally Deployed Open-Weight LLM Agents\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25347818",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252692882"
+        }
+      ],
+      "title": "Latent Dynamics Bench v1: Evaluating Autonomous Scientific Discovery and Scale-Up Under Sealed Realities"
     },
     {
       "evidence": [
@@ -3730,9 +3817,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27548v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.48550/arxiv.2612.27548",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252947994"
+        },
         {
           "date": "2026-12-16",
           "event": "first_submission",
@@ -5414,9 +5512,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28485v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.48550/arxiv.2612.28485",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-16",
+          "event": "index_publication",
+          "record": "openalex:W7252852026"
+        },
         {
           "date": "2026-12-16",
           "event": "first_submission",

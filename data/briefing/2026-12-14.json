@@ -787,6 +787,30 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.ejdp.2026.100078",
+          "venue": "EURO Journal on Decision Processes"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.ejdp.2026.100078",
+          "venue": "EURO Journal on Decision Processes"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7251638733"
+        }
+      ],
+      "title": "Towards a holistic evaluation framework for agentic AI systems: A critical review of alternatives, criteria, and multi-criteria decision-making methods"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25173406",
@@ -1188,6 +1212,24 @@
         }
       ],
       "title": "Study 2A: Presence penalty and the end-of-turn token in a goalless open-weight LLM agent (data, code and results, v1)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dissertation",
+          "source": "openalex",
+          "url": "https://hdl.handle.net/1807/155812",
+          "venue": "TSpace (University of Toronto)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252523074"
+        }
+      ],
+      "title": "Structured 3D World Models: Open-World Perception, Reconstruction, and Controllable Generation"
     },
     {
       "evidence": [
@@ -2015,6 +2057,24 @@
     {
       "evidence": [
         {
+          "kind": "dissertation",
+          "source": "openalex",
+          "url": "https://hdl.handle.net/1807/155630",
+          "venue": "TSpace (University of Toronto)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252508588"
+        }
+      ],
+      "title": "Retrieval-Augmented Generation for Financial Document Understanding: A Two-Axis Survey and an Agent-Guided Hybrid Retrieval System"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.18502/fbt.v13i4.23452",
@@ -2092,6 +2152,24 @@
         }
       ],
       "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25172305",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252934272"
+        }
+      ],
+      "title": "Replication package for \"Authorization-Aware Retrieval: A Systematic Review of Access Control, Leakage Channels, and Enforcement in Enterprise Retrieval-Augmented Generation\""
     },
     {
       "evidence": [
@@ -3476,7 +3554,7 @@
           "venue": "JAMA Network Open"
         },
         {
-          "kind": "article",
+          "kind": "review",
           "source": "openalex",
           "url": "https://doi.org/10.1001/jamanetworkopen.2026.48886",
           "venue": "JAMA Network Open"
@@ -6856,7 +6934,7 @@
           "venue": "Alzheimer's & Dementia"
         },
         {
-          "kind": "article",
+          "kind": "conference-abstract",
           "source": "openalex",
           "url": "https://doi.org/10.1002/alz71966_002914",
           "venue": "Alzheimer's & Dementia"

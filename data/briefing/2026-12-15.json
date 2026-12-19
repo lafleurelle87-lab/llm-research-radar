@@ -1864,6 +1864,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25311297",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252675870"
+        }
+      ],
+      "title": "Optimizing Local AI Coding Agents: A Systems Case Study on Unified-Memory Hardware"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.1007/s43681-026-01624-z",
@@ -2750,6 +2768,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25240212",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252420712"
+        }
+      ],
+      "title": "LOOKING HELPFUL VERSUS BEING HELPFUL: DO THINKING SKILLS HELP A MODEL FIND WHY PLANS FAIL?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.23474v1",
           "venue": ""
@@ -3459,7 +3495,7 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
+          "kind": "review",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25203959",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
@@ -4174,21 +4210,6 @@
           "date": "2026-12-15",
           "event": "source_revision",
           "record": "arxiv:2612.19550"
-        },
-        {
-          "date": "2026-12-12",
-          "event": "index_publication",
-          "record": "semantic_scholar:34fdad8eaf691b0d42a4bd770b0e4a704138b5a0"
-        },
-        {
-          "date": "2026-12-12",
-          "event": "index_publication",
-          "record": "openalex:W7252307420"
-        },
-        {
-          "date": "2026-12-12",
-          "event": "first_submission",
-          "record": "arxiv:2612.19550"
         }
       ],
       "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills"
@@ -4402,6 +4423,24 @@
         }
       ],
       "title": "Context as a view over a lossless log: Keeping context small and bounded by offloading to a memory database matches full context at lower cost"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://ujet.uniabuja.edu.ng/index.php/ujet/article/view/237",
+          "venue": "UNIABUJA Journal of Engineering and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252790289"
+        }
+      ],
+      "title": "Concaretti: A Policy-Mediated Multi-Agent Orchestration Architecture with Declarative Execution Authority"
     },
     {
       "evidence": [
@@ -5189,9 +5228,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27492v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.48550/arxiv.2612.27492",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252953697"
+        },
         {
           "date": "2026-12-15",
           "event": "first_submission",
@@ -5385,6 +5435,24 @@
         }
       ],
       "title": "Agentic AI in Public Health and Prevention: A Systematic Scoping Review of the Gap Between Task Execution and Health Benefit"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/4hkj9",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252895732"
+        }
+      ],
+      "title": "Agentic AI for Scientific Workflow Platforms in Biomedical Research: A Scoping Review and Taxonomy"
     },
     {
       "evidence": [
