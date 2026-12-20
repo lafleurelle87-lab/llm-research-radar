@@ -48,7 +48,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29038",
+          "url": "https://arxiv.org/abs/2612.29038",
           "venue": "arXiv"
         }
       ],
@@ -148,6 +148,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.chbr.2026.101539",
+          "venue": "Computers in Human Behavior Reports"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252559159"
+        }
+      ],
+      "title": "When the option set changes: Confidence-based escalation to human reviewers in decision layers with runtime option sets"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.16477v2",
@@ -204,7 +222,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28456",
+          "url": "https://arxiv.org/abs/2612.28456",
           "venue": "arXiv"
         }
       ],
@@ -251,7 +269,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28759",
+          "url": "https://arxiv.org/abs/2612.28759",
           "venue": "arXiv"
         }
       ],
@@ -370,7 +388,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.27839",
+          "url": "https://arxiv.org/abs/2612.27839",
           "venue": "arXiv"
         }
       ],
@@ -567,7 +585,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.27994",
+          "url": "https://arxiv.org/abs/2612.27994",
           "venue": "arXiv"
         }
       ],
@@ -610,9 +628,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28679v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28679",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252907414"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -687,7 +716,7 @@
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.3390/aiagents1010001",
-          "venue": ""
+          "venue": "AI Agents and Autonomous Systems"
         }
       ],
       "signals": [
@@ -734,9 +763,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29338v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29338",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252859054"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -876,7 +916,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29384",
+          "url": "https://arxiv.org/abs/2612.29384",
           "venue": "arXiv"
         }
       ],
@@ -955,9 +995,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29124v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29124",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252856806"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -965,6 +1016,24 @@
         }
       ],
       "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://osf.io/wd73q",
+          "venue": "OSF Preprints (OSF Preprints)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7159560697"
+        }
+      ],
+      "title": "SIGMA: Foundations and Formal Architecture for Epistemic Containment in AI Agents"
     },
     {
       "evidence": [
@@ -1146,9 +1215,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29305v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29305",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252942081"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1252,9 +1332,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29118v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29118",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252906756"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1294,9 +1385,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28911v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28911",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252832391"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1316,7 +1418,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29390",
+          "url": "https://arxiv.org/abs/2612.29390",
           "venue": "arXiv"
         }
       ],
@@ -1359,9 +1461,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27692v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27692",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252860738"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1377,9 +1490,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28359v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28359",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252836980"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1399,7 +1523,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28010",
+          "url": "https://arxiv.org/abs/2612.28010",
           "venue": "arXiv"
         }
       ],
@@ -1446,7 +1570,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29325",
+          "url": "https://arxiv.org/abs/2612.29325",
           "venue": "arXiv"
         }
       ],
@@ -1471,9 +1595,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27884v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27884",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252840908"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1548,9 +1683,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29043v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29043",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252920658"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1593,7 +1739,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28717",
+          "url": "https://arxiv.org/abs/2612.28717",
           "venue": "arXiv"
         }
       ],
@@ -1652,7 +1798,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28644",
+          "url": "https://arxiv.org/abs/2612.28644",
           "venue": "arXiv"
         }
       ],
@@ -1681,7 +1827,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29028",
+          "url": "https://arxiv.org/abs/2612.29028",
           "venue": "arXiv"
         }
       ],
@@ -1746,7 +1892,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28038",
+          "url": "https://arxiv.org/abs/2612.28038",
           "venue": "arXiv"
         }
       ],
@@ -1816,7 +1962,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28783",
+          "url": "https://arxiv.org/abs/2612.28783",
           "venue": "arXiv"
         }
       ],
@@ -1841,9 +1987,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27806v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27806",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252901624"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1863,7 +2020,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28703",
+          "url": "https://arxiv.org/abs/2612.28703",
           "venue": "arXiv"
         }
       ],
@@ -1888,9 +2045,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27860v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27860",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252915008"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1906,9 +2074,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28226v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28226",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252916382"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1946,7 +2125,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28153",
+          "url": "https://arxiv.org/abs/2612.28153",
           "venue": "arXiv"
         }
       ],
@@ -2049,9 +2228,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28412v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28412",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252861196"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2119,9 +2309,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28037v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28037",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252884560"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2137,9 +2338,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28888v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28888",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252891245"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2159,7 +2371,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28020",
+          "url": "https://arxiv.org/abs/2612.28020",
           "venue": "arXiv"
         }
       ],
@@ -2184,9 +2396,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28004v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28004",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252854297"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2238,9 +2461,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27668v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27668",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252867782"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2248,6 +2482,24 @@
         }
       ],
       "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25344701",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252826716"
+        }
+      ],
+      "title": "Governing Subgoal Adoption in AI Coding Agents"
     },
     {
       "evidence": [
@@ -2334,9 +2586,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29424v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29424",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252907741"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2392,7 +2655,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29115",
+          "url": "https://arxiv.org/abs/2612.29115",
           "venue": "arXiv"
         }
       ],
@@ -2421,7 +2684,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29081",
+          "url": "https://arxiv.org/abs/2612.29081",
           "venue": "arXiv"
         }
       ],
@@ -2450,7 +2713,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28517",
+          "url": "https://arxiv.org/abs/2612.28517",
           "venue": "arXiv"
         }
       ],
@@ -2568,9 +2831,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28372v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28372",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252844297"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2656,7 +2930,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29131",
+          "url": "https://arxiv.org/abs/2612.29131",
           "venue": "arXiv"
         }
       ],
@@ -2781,16 +3055,6 @@
           "date": "2026-12-17",
           "event": "source_revision",
           "record": "arxiv:2612.20864"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "index_publication",
-          "record": "semantic_scholar:5b84d5e8c27137dea080bad3de82b04749014da6"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "first_submission",
-          "record": "arxiv:2612.20864"
         }
       ],
       "title": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video"
@@ -2806,7 +3070,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29183",
+          "url": "https://arxiv.org/abs/2612.29183",
           "venue": "arXiv"
         }
       ],
@@ -2867,9 +3131,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29442v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29442",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252816420"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -2921,9 +3196,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27710v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27710",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252827522"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3003,9 +3289,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27947v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27947",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252852673"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3039,6 +3336,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.26434/chemrxiv.15014331/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.26434/chemrxiv.15014331/v1",
+          "venue": "ChemRxiv"
         }
       ],
       "signals": [
@@ -3046,6 +3349,11 @@
           "date": "2026-12-17",
           "event": "publication",
           "record": "crossref:10.26434/chemrxiv.15014331/v1"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252895572"
         },
         {
           "date": "2026-12-17",
@@ -3066,7 +3374,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.27877",
+          "url": "https://arxiv.org/abs/2612.27877",
           "venue": "arXiv"
         }
       ],
@@ -3150,9 +3458,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28403v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28403",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252908902"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3190,7 +3509,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28309",
+          "url": "https://arxiv.org/abs/2612.28309",
           "venue": "arXiv"
         }
       ],
@@ -3256,9 +3575,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28288v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28288",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252839347"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3274,9 +3604,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28569v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28569",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252838033"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3339,9 +3680,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29155v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29155",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252847671"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3432,9 +3784,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29393v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29393",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252868723"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3454,7 +3817,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.27733",
+          "url": "https://arxiv.org/abs/2612.27733",
           "venue": "arXiv"
         }
       ],
@@ -3615,9 +3978,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27881v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27881",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252941830"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3633,9 +4007,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.29408v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.29408",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252902043"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3836,9 +4221,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28639v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.28639",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252835377"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -3858,7 +4254,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.29005",
+          "url": "https://arxiv.org/abs/2612.29005",
           "venue": "arXiv"
         }
       ],
@@ -3901,9 +4297,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27996v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27996",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252851950"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -4000,9 +4407,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27944v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27944",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252918564"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -4164,11 +4582,6 @@
           "date": "2026-12-17",
           "event": "source_revision",
           "record": "arxiv:2612.20742"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "first_submission",
-          "record": "arxiv:2612.20742"
         }
       ],
       "title": "\"Subtask Is All You Need\" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench"
@@ -4184,7 +4597,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.28460",
+          "url": "https://arxiv.org/abs/2612.28460",
           "venue": "arXiv"
         }
       ],

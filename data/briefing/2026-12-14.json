@@ -1472,6 +1472,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.61173/stecep16482",
           "venue": "Science and Technology of Engineering, Chemistry and Environmental Protection"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.61173/stecep16482",
+          "venue": "Science and Technology of Engineering Chemistry and Environmental Protection"
         }
       ],
       "signals": [
@@ -1484,6 +1490,11 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.61173/stecep16482"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252843672"
         }
       ],
       "title": "Situational Integrity of the Large Model: The Mechanism and Boundary of Information Flow Specification, Reasoning Mechanism and Reinforcement Learning Internalization"
@@ -2720,11 +2731,6 @@
           "date": "2026-12-14",
           "event": "first_submission",
           "record": "arxiv:2612.21234"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "index_publication",
-          "record": "openalex:W7252471789"
         }
       ],
       "title": "PreMortem: Predicting the Payoff of Agentic Code Changes"
@@ -4877,6 +4883,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25204190",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252920194"
+        }
+      ],
+      "title": "EnterpArch: Formalizing a Decentralized Neurosymbolic Architecture for Edge-Cloud Hybrid Enterprise AI Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.22220v1",
           "venue": ""
@@ -5257,6 +5281,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.61173/stecep16512",
           "venue": "Science and Technology of Engineering, Chemistry and Environmental Protection"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.61173/stecep16512",
+          "venue": "Science and Technology of Engineering Chemistry and Environmental Protection"
         }
       ],
       "signals": [
@@ -5269,6 +5299,11 @@
           "date": "2026-12-14",
           "event": "online_publication",
           "record": "crossref:10.61173/stecep16512"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "index_publication",
+          "record": "openalex:W7252934473"
         }
       ],
       "title": "Credit Assignment Problem from Classical MARL to LLM Multi-Agent Systems"

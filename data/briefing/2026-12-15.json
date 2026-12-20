@@ -2681,11 +2681,6 @@
           "date": "2026-12-15",
           "event": "source_revision",
           "record": "arxiv:2612.20811"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "first_submission",
-          "record": "arxiv:2612.20811"
         }
       ],
       "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding"
@@ -2744,21 +2739,6 @@
         {
           "date": "2026-12-15",
           "event": "source_revision",
-          "record": "arxiv:2612.20517"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "index_publication",
-          "record": "semantic_scholar:49a50bbb2f2b246a7056c073614bd1ffe2abad4b"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "index_publication",
-          "record": "openalex:W7252427407"
-        },
-        {
-          "date": "2026-12-13",
-          "event": "first_submission",
           "record": "arxiv:2612.20517"
         }
       ],
@@ -3126,9 +3106,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.27703v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.27703",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252897611"
+        },
         {
           "date": "2026-12-15",
           "event": "first_submission",
@@ -4409,24 +4400,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25240663",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "openalex:W7252488850"
-        }
-      ],
-      "title": "Context as a view over a lossless log: Keeping context small and bounded by offloading to a memory database matches full context at lower cost"
-    },
-    {
-      "evidence": [
-        {
           "kind": "article",
           "source": "openalex",
           "url": "https://ujet.uniabuja.edu.ng/index.php/ujet/article/view/237",
@@ -5232,7 +5205,7 @@
         {
           "kind": "preprint",
           "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.27492",
+          "url": "https://arxiv.org/abs/2612.27492",
           "venue": "arXiv"
         }
       ],
@@ -5938,6 +5911,24 @@
         }
       ],
       "title": "ADEF — Agent Definition and Exchange Format (Schema Commons SC-006)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25240663",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7252488850"
+        }
+      ],
+      "title": "A searchable event log enables a small, capped context, reducing cost with no measurable loss in accuracy"
     },
     {
       "evidence": [

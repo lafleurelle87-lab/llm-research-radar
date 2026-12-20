@@ -4,8 +4,122 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25429504",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252977849"
+        }
+      ],
+      "title": "kurzemnek/mrm-guardbench: MRM-GuardBench v1.1.0 — 60-Scenario Benchmark (F1..F12) & 7-Month Longitudinal Field Study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25411823",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253013010"
+        }
+      ],
+      "title": "drsanthoshmaddilaphd/integrity-aware-policy-narrowing: Integrity-Aware Policy Narrowing for Tool-Using LLM Agents: Prototype, Live-Run Data and Audit"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/pg97t",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253041704"
+        }
+      ],
+      "title": "Who Gets Wrongly Rejected? Study 2: Reviewer Selection across Seven Executor Settings and Two Tasks (RQ2 preregistration)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25411480",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252990683"
+        }
+      ],
+      "title": "What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study (replication package)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25420414",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253011181"
+        }
+      ],
+      "title": "Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25409539",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253023473"
+        }
+      ],
+      "title": "Toward Agentic Retrieval-Augmented Generation for Enterprise Retail Workflows over Heterogeneous Data Sources"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.51584/ijrias.2026.11120033",
+          "venue": "International Journal of Research and Innovation in Applied Science"
+        },
+        {
+          "kind": "review",
+          "source": "openalex",
           "url": "https://doi.org/10.51584/ijrias.2026.11120033",
           "venue": "International Journal of Research and Innovation in Applied Science"
         }
@@ -15,6 +129,11 @@
           "date": "2026-12-19",
           "event": "online_publication",
           "record": "crossref:10.51584/ijrias.2026.11120033"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252987957"
         }
       ],
       "title": "The Untested Premise: A Systematic Review of Multi-Agent Artificial Intelligence for Cyber Defence."
@@ -99,6 +218,42 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25431816",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253060695"
+        }
+      ],
+      "title": "Refuse or Resolve? Evaluating Merge Tools for Concurrent Coding Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25409984",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253059587"
+        }
+      ],
+      "title": "Priority Tagging and Source Tagging for Long-Running LLM Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "book",
           "source": "crossref",
           "url": "https://doi.org/10.4324/9781003766780",
@@ -122,8 +277,125 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25404952",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252983327"
+        }
+      ],
+      "title": "Knowing Servility: A Fine-Tuned Language Model That Decides Correctly Alone and Reverses Under an Authority's Order"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25416233",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253059442"
+        }
+      ],
+      "title": "JJS-EB-COTTY-K J183043.96+273223.2: previously unreported eclipses with a 597-day period in the red-giant binary HD 336306 (Gaia DR4 4585481774421353984 = TYC 2114-1049-1)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25405058",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252984001"
+        }
+      ],
+      "title": "JJS-DIP-DY-K J055439.98-144703.9: a previously unreported star with episodic grey dimming (Gaia DR4 2995576720721521280 = TYC 5360-1167-1), seen by Gaia DR4 and ASAS-SN in 2019-2020 and dimming again in December 2026"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.7146/hn.171074",
+          "venue": "HIPHIL Novum"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "publication",
+          "record": "crossref:10.7146/hn.171074"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "online_publication",
+          "record": "crossref:10.7146/hn.171074"
+        }
+      ],
+      "title": "Introducing Context-Fabric: Scalable Corpus Analysis for the Agentic Era"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.31223/x5sj9g",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.31223/x5sj9g",
+          "venue": "EarthArXiv (California Digital Library)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "publication",
+          "record": "crossref:10.31223/x5sj9g"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253000123"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "first_posted",
+          "record": "crossref:10.31223/x5sj9g"
+        }
+      ],
+      "title": "HydroInquire: Answering Natural-Language Weather and Climate Questions with Selective Reads across Heterogeneous Archives"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/s41347-026-00783-4",
+          "venue": "Journal of Technology in Behavioral Science"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.1007/s41347-026-00783-4",
           "venue": "Journal of Technology in Behavioral Science"
         }
@@ -138,6 +410,11 @@
           "date": "2026-12-19",
           "event": "online_publication",
           "record": "crossref:10.1007/s41347-026-00783-4"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253055022"
         }
       ],
       "title": "From Screening Scores to Narrative Reports: Section Level Computational Reliability of Multi Agent LLMs for Autism Screening Interpretation"
@@ -163,6 +440,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25429056",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253005200"
+        }
+      ],
+      "title": "Finding Files by Name and by Intent: How Effectively Do LLM Agents Search File Systems?"
+    },
+    {
+      "evidence": [
+        {
           "kind": "book-chapter",
           "source": "crossref",
           "url": "https://doi.org/10.4324/9781003766780-11",
@@ -181,6 +476,24 @@
     {
       "evidence": [
         {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25407563",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252996587"
+        }
+      ],
+      "title": "EC2-Bench: Edge-Cloud LLM Agent Execution Tasks Index, Table 2 Results & Reproducible Protocol"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.51584/ijrias.2026.11120038",
@@ -195,6 +508,24 @@
         }
       ],
       "title": "Designing an Agentic AI Academic Advisor for Smart Campus Environments: An Architecture-Driven Study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "review",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25387439",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252984407"
+        }
+      ],
+      "title": "Data and code for: Combining large language models for screening in systematic reviews: a proposed framework for measurement, analysis and reporting"
     },
     {
       "evidence": [
@@ -254,6 +585,60 @@
         }
       ],
       "title": "Cognitive Boundaries and Sacred Belief under Hybrid Laws: An Evolutionary Game-Theoretic and Information-Theoretic Model of Human Petitionary Behaviour and Its Implications for Artificial Intelligence"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1145/3872974",
+          "venue": "ACM Transactions on Intelligent Systems and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7118618871"
+        }
+      ],
+      "title": "CaveAgent: Transforming LLMs into Stateful Runtime Operators"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25422734",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253035556"
+        }
+      ],
+      "title": "A State-of-the-Art Long-Horizon Benchmark: 525 Chained Computational Steps for Codex, Claude and Gemini"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25409741",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253014237"
+        }
+      ],
+      "title": "A Fake System Notice Is Enough: Pre-specified Evidence of Indirect Prompt-Injection Hijacking in a Frontier LLM Agent"
     }
   ]
 }
