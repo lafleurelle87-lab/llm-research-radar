@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-21",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25465799",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7253565370"
+        }
+      ],
+      "title": "Who Caught the Agent? Reference labels, tooling and detector baselines for AIR-DS-2026-001"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-11969071/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-11969071/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-11969071/v1"
+        }
+      ],
+      "title": "Using AI Agents for generating dynamic educational plans"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.20414/nazhair.v3i2.723",
+          "venue": "An Nazhair: Journal of Arabic Education"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.20414/nazhair.v3i2.723"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.20414/nazhair.v3i2.723"
+        }
+      ],
+      "title": "Transformasi Makna dan Pola Penggunaan Kosakata Bahasa Arab di Era Generative Artificial Intelligence: Kajian Linguistik Korpus terhadap Teks yang Dihasilkan oleh Large Language Models (LLMs)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.22541/essoar.15013634/v1",
+          "venue": ""
+        },
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.22541/essoar.15013634/v2",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.22541/essoar.15013634/v1",
+          "venue": "ESS Open Archive"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.22541/essoar.15013634/v2"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.22541/essoar.15013634/v2"
+        }
+      ],
+      "title": "Three-dimensional site geological modelling with a language model agent that marks the data-supported part of the model"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/frai.2026.1939183",
+          "venue": "Frontiers in Artificial Intelligence"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.3389/frai.2026.1939183"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.3389/frai.2026.1939183"
+        }
+      ],
+      "title": "StrongCharacter: building a cross-domain dialogue dataset for interdisciplinary reasoning in large language models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1002/alz71971_013774",
+          "venue": "Alzheimer's & Dementia"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1002/alz71971_013774"
+        }
+      ],
+      "title": "Self‐improving Discovery Agents In Ai‐driven Neurodegenerative Disease Research"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-11458791/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-11458791/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-11458791/v1"
+        }
+      ],
+      "title": "STARE: Lightweight Statistical Tool Selection for SLM-Based Edge Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-12158565/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-12158565/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-12158565/v1"
+        }
+      ],
+      "title": "Proof of Improvement: Decentralized Consensus for Recursive Self-Improvement in Multi-Agent Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.54254/2755-2721/2027.melb40334",
+          "venue": "Applied and Computational Engineering"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.54254/2755-2721/2027.melb40334"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.54254/2755-2721/2027.melb40334"
+        }
+      ],
+      "title": "Privacy and Security of LLM-Based Agents: Threats, Defenses, and Open Issues"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-12185036/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-12185036/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-12185036/v1"
+        }
+      ],
+      "title": "Novel Algorithms and Model Architectures for DeepLearning in Intelligent Systems: A ComprehensiveSurvey of Methods, Evaluation, and ScalableDeployment"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25459835",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7253329547"
+        }
+      ],
+      "title": "Making Model Mistakes Non-Actionable: An Action Safety Layer for LLM-Driven Automation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.84066/ijarv3i82026279",
+          "venue": "International Journal of Advanced Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.84066/ijarv3i82026279"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.84066/ijarv3i82026279"
+        }
+      ],
+      "title": "LOST IN TRANSLITERATION: DO PROMPT-INJECTION DEFENSES FOR LLM AGENTS WORK ON URDU, ROMAN URDU AND CODE-MIXED TEXT?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.37965/jdmd.2026.1850",
+          "venue": "Journal of Dynamics, Monitoring and Diagnostics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.37965/jdmd.2026.1850"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.37965/jdmd.2026.1850"
+        }
+      ],
+      "title": "Knowledge-Enhanced Large Language Model for Fault Diagnosis and Maintenance Decision Optimization in Unmanned Equipment Operations"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-11977807/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-11977807/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-11977807/v1"
+        }
+      ],
+      "title": "In-Process Quality Assessment Based on Multiple Metrics of Top-Surface Backscattered Electron Images and a Large Language Model in Electron Beam Powder Bed Fusion"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1002/alz71971_013543",
+          "venue": "Alzheimer's & Dementia"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1002/alz71971_013543"
+        }
+      ],
+      "title": "GAM‐RAG A Multi‐agent AI System For Functional Annotation Of Alzheimer's Disease‐associated Long Non‐coding RNAs"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2172.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2172.v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2172.v1"
+        }
+      ],
+      "title": "Evaluating Large Language Models as Mathematical Reviewers on P Versus NP Proof Attempts"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.54254/2755-2721/2027.se40333",
+          "venue": "Applied and Computational Engineering"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.54254/2755-2721/2027.se40333"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.54254/2755-2721/2027.se40333"
+        }
+      ],
+      "title": "Effects of Information-Sharing Mechanisms on Large Language Model Agents in Software Development"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1007/s10791-026-10916-1",
+          "venue": "Discover Computing"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.1007/s10791-026-10916-1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1007/s10791-026-10916-1"
+        }
+      ],
+      "title": "Correction to: Agentic workflows in large language models: a comprehensive review of architectures, planning strategies, and real-world applications"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2169.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2169.v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2169.v1"
+        }
+      ],
+      "title": "Causality in Agentic AI: A Literature Survey"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.26434/chemrxiv.15014565/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.26434/chemrxiv.15014565/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.26434/chemrxiv.15014565/v1"
+        }
+      ],
+      "title": "CatalyticSkills: An Agent-Executable Framework for Machine Learning Interatomic Potential-Driven Homogeneous Catalyst Design and Evaluation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3389/fchem.2026.2054526",
+          "venue": "Frontiers in Chemistry"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.3389/fchem.2026.2054526"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.3389/fchem.2026.2054526"
+        }
+      ],
+      "title": "BEAD: a human-in-the-loop agentic framework for explainable and prospective drug discovery"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-12168300/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-12168300/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-12168300/v1"
+        }
+      ],
+      "title": "Approval-Gate Visibility and Layered Defences Against Prompt Injection in Tool-Using AI Agents: An Exploratory Single-Model Study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.68336/zt16zs18",
+          "venue": "Open Research Europe"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.68336/zt16zs18"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.68336/zt16zs18"
+        }
+      ],
+      "title": "An ontology of normative role design for LLM agent interactions in multi-agent systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1017/cts.2026.10902",
+          "venue": "Journal of Clinical and Translational Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1017/cts.2026.10902"
+        }
+      ],
+      "title": "An end-to-end agentic artificial intelligence platform to automate clinical trials: A proof-of-concept and evaluation study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1038/s41592-026-03322-4",
+          "venue": "Nature Methods"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.1038/s41592-026-03322-4"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1038/s41592-026-03322-4"
+        }
+      ],
+      "title": "An agentic AI spatial molecular foundation model of the brain"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.14293/pr2199.005020.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.14293/pr2199.005020.v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.14293/pr2199.005020.v1"
+        }
+      ],
+      "title": "Agents Without a Safety Net An Autonomy and Control Framework for Agentic AI in Telecommunications Back-Office Operations, Beyond Robotic Process Automation A Strategic Enabler of Vision 2030 Digital Transformation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/socsci15120899",
+          "venue": "Social Sciences"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.3390/socsci15120899"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.3390/socsci15120899"
+        }
+      ],
+      "title": "Agentic Empowerment Beliefs, Perceived Gender Equality and Entrepreneurial Intention in a Convenience Sample of Women from Northern Peru"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-12126050/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-12126050/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-12126050/v1"
+        }
+      ],
+      "title": "Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy Framework with a Reliability, Safety and Cost Simulation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1038/s41598-026-84877-2",
+          "venue": "Scientific Reports"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.1038/s41598-026-84877-2"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1038/s41598-026-84877-2"
+        }
+      ],
+      "title": "Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.22541/essoar.15014626/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.22541/essoar.15014626/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.22541/essoar.15014626/v1"
+        }
+      ],
+      "title": "Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1557/s43578-026-02058-3",
+          "venue": "Journal of Materials Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.1557/s43578-026-02058-3"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.1557/s43578-026-02058-3"
+        }
+      ],
+      "title": "Agentic AI and machine learning for accelerated materials discovery and applications"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.83834/ijths.0204073",
+          "venue": "International Journal of Technology Health and Sustainability"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.83834/ijths.0204073"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.83834/ijths.0204073"
+        }
+      ],
+      "title": "Advances in Agentic Artificial Intelligence and Retrieval-Augmented Generation for Financial Audit Automation and Regulatory Intelligence"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-11892400/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-11892400/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-11892400/v1"
+        }
+      ],
+      "title": "ATRA:A Bayesian, Lifecycle-Aware Threat and Risk Assessment Framework for Agentic AI Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.21203/rs.3.rs-12155516/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.21203/rs.3.rs-12155516/v1"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "first_posted",
+          "record": "crossref:10.21203/rs.3.rs-12155516/v1"
+        }
+      ],
+      "title": "A three-dimensional taxonomy and interface audit of self-modification controls in open-source AI agent frameworks"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/ai7120545",
+          "venue": "AI"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.3390/ai7120545"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.3390/ai7120545"
+        }
+      ],
+      "title": "A Roadmap to Generative AI: A Layered Abstraction Framework from Mathematical Foundations to Agentic Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.17537/2026.21.676",
+          "venue": "Mathematical Biology and Bioinformatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.17537/2026.21.676"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.17537/2026.21.676"
+        }
+      ],
+      "title": "A Mathematical Model of Inflammation and Reparative Processes in Myocardial Infarction Accounting for Fibroblasts and Collagen"
+    }
+  ]
+}

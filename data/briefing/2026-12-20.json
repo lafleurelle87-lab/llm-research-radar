@@ -27,8 +27,397 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25451321",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253589314"
+        }
+      ],
+      "title": "tooltrip: declarative invariant checks over LLM agent tool calls"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/9axrd",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253404444"
+        }
+      ],
+      "title": "Who Gets Wrongly Rejected? Study 3: Revisions That See the Reviewer's Critique (RQ2 preregistration)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://westminstersp.com/index.php/JTCS/article/view/107",
+          "venue": "Journal of Technology, Culture & Sustainability"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253805215"
+        }
+      ],
+      "title": "Triage by Abstraction Level: Memory Granularity Alignment and Negative Experience Interference in Long-Horizon LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "peer-review",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25460663",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253721153"
+        }
+      ],
+      "title": "Structured PREreview of \"Demoting the Master Control Program: Deterministic Orchestration of a Fleet of LLM Agents\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25443257",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253221794"
+        }
+      ],
+      "title": "Statute Fit: A Model-Free Checker for Statute Citations in Agent-Written Korean Administrative Documents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25442148",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253253279"
+        }
+      ],
+      "title": "Skill-Induced Privilege Escalation (SIPE): Trust-Boundary Asymmetry and Why Prose-Mediated Auth Discovery (auth.md) Must Not Be Standardized"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25449030",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253620896"
+        }
+      ],
+      "title": "Replication Package: Can LLM Agents Evaluate Software Architectures? Comparing an Agentic Tradeoff Analysis with Expert Judgment"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25446458",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253191281"
+        }
+      ],
+      "title": "Replication Package for \"When a retry depends on tool order: Testing local language model agents for duplicate and missing writes\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25458302",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253759361"
+        }
+      ],
+      "title": "Relay: A Zero-Copy Causal-DAG Kernel for Deterministic LLM Agent Sessions"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25446699",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253315175"
+        }
+      ],
+      "title": "Privilege-Differential Drift: Data Deposit v1 — Collection, D6 Review, Positive Control and Zero-Event Verdict"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25462232",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253361971"
+        }
+      ],
+      "title": "Price Levels Are Not Enough: A Counterfactual Test for LLM Seller Collusion, with Negative Results for Price-Based and Probe-Based Detectors"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25453534",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253489281"
+        }
+      ],
+      "title": "PACT-5A: An Anti-Agentic Security Framework for Disrupting Autonomous Offensive AI in Code Development and System Architecture"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "report",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25443778",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253509930"
+        }
+      ],
+      "title": "NLX round two: does a local language model acting as a monitor read the motif in the observer's messages, with and without the source's descriptions and with labelled examples from use? A test on sealed morphology runs from GlossoGen"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25440914",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253201015"
+        }
+      ],
+      "title": "MsyncGate Service-Mesh Telemetry: Labeled Envoy/Istio Access Logs from a Pre-Registered Live Evaluation of Agent-Swarm Detection"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25439795",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253435271"
+        }
+      ],
+      "title": "MEDIATION PLACEMENT ALGORITHMS AND THEIR EFFICIENCY FOR PROTECTING LLM AGENTS AGAINST INDIRECT PROMPT INJECTION"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25436747",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253170899"
+        }
+      ],
+      "title": "JJS-TR-SANGH-K J101047.24-420320.6: a companion of about one Jupiter radius transiting the F star TYC 7716-713-1 every 1.309 days, with a brown-dwarf mass favoured (Gaia DR4 5417014136142149632 = TIC 260413460)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25465800",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253174933"
+        }
+      ],
+      "title": "JJS-ML-OCTO-K J193359.84-003736.7: a previously unreported microlensing event candidate of 2017 (Gaia DR4 source_id 4239103485328885632), rise, peak and decline seen in Gaia DR4 and ATLAS"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25465807",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253633522"
+        }
+      ],
+      "title": "JJS-ML-HEE-K J183413.81-151242.2: a previously unreported microlensing event candidate of 2019-2020 (Gaia DR4 source_id 4103231885668803584), rise seen in Gaia DR4, rise and fall in ATLAS; peak not observed"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.5772/intechopen.1019313",
+          "venue": "Hospital Management and Administration - Governance, Workforce, and Technology [Working Title]"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "publication",
+          "record": "crossref:10.5772/intechopen.1019313"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "online_publication",
+          "record": "crossref:10.5772/intechopen.1019313"
+        }
+      ],
+      "title": "From Custody to Context: Rearchitecting Digital Knowledge for Goal-Directed Care"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25449873",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253717318"
+        }
+      ],
+      "title": "From Concentration Risk to Sovereign Compute: Steve Eisman's Warning, Citizen-Scale Deterministic AI, and the Transition Math for the Big Four"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25448285",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253166738"
+        }
+      ],
+      "title": "Expert Ratings: Can LLM Agents Evaluate Software Architectures? Comparing an Agentic Tradeoff Analysis with Expert Judgment"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1038/s41746-026-03083-6",
+          "venue": "npj Digital Medicine"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.1038/s41746-026-03083-6",
           "venue": "npj Digital Medicine"
         }
@@ -43,6 +432,11 @@
           "date": "2026-12-20",
           "event": "online_publication",
           "record": "crossref:10.1038/s41746-026-03083-6"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7212283122"
         }
       ],
       "title": "Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training"
@@ -50,8 +444,168 @@
     {
       "evidence": [
         {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25398109",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253464697"
+        }
+      ],
+      "title": "Entry regulation of 53 professions in 48 jurisdictions: a dataset collected by AI agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/zj6xe",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253640613"
+        }
+      ],
+      "title": "Do language-model agents avoid an option after a recorded failure? Protocol for a systematic review of the hot-stove hypothesis"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1177/15485129261516041",
+          "venue": "The Journal of Defense Modeling and Simulation: Applications, Methodology, Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "publication",
+          "record": "crossref:10.1177/15485129261516041"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "online_publication",
+          "record": "crossref:10.1177/15485129261516041"
+        }
+      ],
+      "title": "Design of confidence-driven LLM-based multi-agent systems for tactical fire direction support"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25458579",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253321653"
+        }
+      ],
+      "title": "CodeCraft study data and statistical analysis scripts for \"Should LLM Agents Write Structural Code? A Controlled Ablation in Schema-Driven Full-Stack Web Application Generation\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25438542",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253278982"
+        }
+      ],
+      "title": "Code and data for \"A Trust Layer for Anonymous Agent Markets: Deterrence, Forgiveness and Evidence about Intent\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25445696",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253448382"
+        }
+      ],
+      "title": "Capping, labelling or screening? Defences for poisoned memory in LLM agents: code and results"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25454183",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253275978"
+        }
+      ],
+      "title": "Can an Agent's Journal Be Traced Back to What Its Operator Said? A Pre-registered, Exploratory Audit of Operator Attributions in One Record-Continued LLM Agent"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.26434/chemrxiv.15014537/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "publication",
+          "record": "crossref:10.26434/chemrxiv.15014537/v1"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "first_posted",
+          "record": "crossref:10.26434/chemrxiv.15014537/v1"
+        }
+      ],
+      "title": "Can a Local Open Model with Domain Tools Answer Chemical-Engineering Property Questions?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.66408/fr.2026.27048",
+          "venue": "Proceedings of Smart and Sustainable Built Environment Conference Series"
+        },
+        {
+          "kind": "conference-paper",
+          "source": "openalex",
           "url": "https://doi.org/10.66408/fr.2026.27048",
           "venue": "Proceedings of Smart and Sustainable Built Environment Conference Series"
         }
@@ -66,9 +620,32 @@
           "date": "2026-12-20",
           "event": "online_publication",
           "record": "crossref:10.66408/fr.2026.27048"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7167808281"
         }
       ],
       "title": "Bridging Human-Digital Twin Interaction: An LLM-Driven Multi-Agent System for Built Infrastructure Management"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25455271",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253764766"
+        }
+      ],
+      "title": "Benchmark, harness and records for 'Evaluating LLM Agents on Detecting Unported Upstream Bug Fixes in Library Ports'"
     },
     {
       "evidence": [
@@ -136,8 +713,50 @@
     {
       "evidence": [
         {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25313023",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253255299"
+        }
+      ],
+      "title": "Are We Ready For An Agent-Native Memory System?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25441849",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253127251"
+        }
+      ],
+      "title": "An AI agent vets companions in real Gaia DR4 epoch astrometry: a disguised-quasar benchmark and a pre-registered test against classical detectors"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.26798/jiss.v5i2.2826",
+          "venue": "Journal of Intelligent Software Systems"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.26798/jiss.v5i2.2826",
           "venue": "Journal of Intelligent Software Systems"
         }
@@ -152,9 +771,55 @@
           "date": "2026-12-20",
           "event": "online_publication",
           "record": "crossref:10.26798/jiss.v5i2.2826"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253701666"
         }
       ],
       "title": "Agentic AI Workflow for Automated Document Quality Assurance in Software Requirements Engineering"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25457825",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253623179"
+        }
+      ],
+      "title": "Agent IFC Boundaries: Joint Observation and Information Flow Control for Multi-Principal LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.26434/chemrxiv.15014514/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "publication",
+          "record": "crossref:10.26434/chemrxiv.15014514/v1"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "first_posted",
+          "record": "crossref:10.26434/chemrxiv.15014514/v1"
+        }
+      ],
+      "title": "AGENTIC OPTICAL CHEMICAL STRUCTURE RECOGNITION WITH RECOGNIZER-CONSENSUS GUARDRAILS FOR HEAVILY DEGRADED DEPICTIONS"
     }
   ]
 }

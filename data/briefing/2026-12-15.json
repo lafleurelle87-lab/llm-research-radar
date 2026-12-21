@@ -64,10 +64,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3fd2f676c0c5e40b98a49be0315db624e199fc3d",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -339,7 +339,7 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/a975c9429ffc0cdd6094fe0d514b2baabf37fda5",
           "venue": "medRxiv"
@@ -452,16 +452,6 @@
         {
           "date": "2026-12-15",
           "event": "source_revision",
-          "record": "arxiv:2612.21640"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "openalex:W7252470435"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "first_submission",
           "record": "arxiv:2612.21640"
         }
       ],
@@ -706,11 +696,6 @@
           "date": "2026-12-15",
           "event": "source_revision",
           "record": "arxiv:2612.18668"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "source_revision",
-          "record": "arxiv:2612.18668"
         }
       ],
       "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
@@ -748,10 +733,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0860bf3cd89a55aa523fe52240ca4ac62be104a5",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -789,7 +774,7 @@
           "record": "openalex:W7252478452"
         }
       ],
-      "title": "The Monitorability-Welfare Frontier of Latent Agent Communication: Involuntary Deception Leakage vs. Adversarial KV Evasion"
+      "title": "The Monitorability-Welfare Frontier of Latent Agent Communication: Involuntary Contextual Leakage vs. Adaptive Spectral KV Evasion"
     },
     {
       "evidence": [
@@ -851,9 +836,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.25272v1",
           "venue": ""
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2c9b0efe284d27dd6e6c51d38165ddc1ea52be84",
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:2c9b0efe284d27dd6e6c51d38165ddc1ea52be84"
+        },
         {
           "date": "2026-12-15",
           "event": "first_submission",
@@ -934,6 +930,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3390/jpm16120634",
           "venue": "Journal of Personalized Medicine"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/116a222c0fe9c6014733db1faaa43ece993916ba",
+          "venue": "Journal of Personalized Medicine"
         }
       ],
       "signals": [
@@ -946,6 +948,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.3390/jpm16120634"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:116a222c0fe9c6014733db1faaa43ece993916ba"
         }
       ],
       "title": "Specializing Large Language Models for Low-Evidence Clinical Domains: A Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain"
@@ -993,10 +1000,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/847e17d4e5dcc5fa9595ee0a77b6fce4dba08e51",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1054,19 +1061,13 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.23635v1",
+          "url": "https://arxiv.org/abs/2612.25417v1",
           "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.23635",
-          "venue": "arXiv"
         },
         {
           "kind": "unknown",
           "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/1d74ea8d7f767ef2a10da4bca8e44650ce8d2036",
+          "url": "https://www.semanticscholar.org/paper/180a8fe79029968829b2db24eb7965f6d1bbf64f",
           "venue": ""
         }
       ],
@@ -1074,31 +1075,8 @@
         {
           "date": "2026-12-15",
           "event": "index_publication",
-          "record": "semantic_scholar:1d74ea8d7f767ef2a10da4bca8e44650ce8d2036"
+          "record": "semantic_scholar:180a8fe79029968829b2db24eb7965f6d1bbf64f"
         },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "openalex:W7252496484"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "first_submission",
-          "record": "arxiv:2612.23635"
-        }
-      ],
-      "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.25417v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
         {
           "date": "2026-12-15",
           "event": "first_submission",
@@ -1162,6 +1140,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.54254/2755-2721/2026.40105",
           "venue": "Applied and Computational Engineering"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/11aae3405001c7aea89c06155a1bc03521c50c1c",
+          "venue": "Applied and Computational Engineering"
         }
       ],
       "signals": [
@@ -1174,6 +1158,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.54254/2755-2721/2026.40105"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:11aae3405001c7aea89c06155a1bc03521c50c1c"
         }
       ],
       "title": "Self-Evaluated Prompt Learning for Product Knowledge Extraction in Large Language Models"
@@ -1454,10 +1443,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/86a6c456fea3dc9daf07ec77eb6cc16e62125076",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1563,9 +1552,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.25287",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2ab7f11260abe2f6339e3d29d8390793cc6e487b",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:2ab7f11260abe2f6339e3d29d8390793cc6e487b"
+        },
         {
           "date": "2026-12-15",
           "event": "index_publication",
@@ -1658,6 +1658,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/a52fb4e526bb808d3e9e3d29a9b24123f066e0b0",
+          "venue": "Applied and Computational Engineering"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:a52fb4e526bb808d3e9e3d29a9b24123f066e0b0"
+        }
+      ],
+      "title": "Pop-TTED: Popularity-Aware Test-Time Environment Decomposition for Robust Web Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.25144v1",
@@ -1699,10 +1717,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3aa96fd1c3681093db0adc6f73c8c3b34602a8dc",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1739,10 +1757,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/328fb46055f62a95b2edd45ae548de32a324d69a",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1802,10 +1820,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/142055637d4918f048f08475a4d1b294bf620f96",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2083,6 +2101,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.1186/s12859-026-06796-3",
           "venue": "BMC Bioinformatics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0aa96a430dfe549f491453512f5c0d2b83faf854",
+          "venue": "BMC Bioinformatics"
         }
       ],
       "signals": [
@@ -2095,6 +2119,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.1186/s12859-026-06796-3"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:0aa96a430dfe549f491453512f5c0d2b83faf854"
         },
         {
           "date": "2026-12-15",
@@ -2307,6 +2336,24 @@
         }
       ],
       "title": "Methods of Allowlist-Based Network Intrusion Detection in the Ics/Ot Segment of Critical Infrastructure"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dissertation",
+          "source": "openalex",
+          "url": "https://elartu.tntu.edu.ua/handle/lib/54702",
+          "venue": "ELARTU (Ternopil National Technical University)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "openalex:W7253068147"
+        }
+      ],
+      "title": "Methods and Tools for Monitoring, Optimizing, and Self-Healing Cloud Infrastructures Using Autonomous DevOps Agents"
     },
     {
       "evidence": [
@@ -2533,16 +2580,6 @@
           "date": "2026-12-15",
           "event": "first_submission",
           "record": "arxiv:2612.23439"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "semantic_scholar:563ce8615aaa4a72775766a9197f309e64f2357f"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "openalex:W7252495561"
         }
       ],
       "title": "MANTA: Medical Answers, Natively from Text And images"
@@ -2603,10 +2640,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/e900ac70598b741428f4e5d66a1d07c8a7c0fb22",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2761,6 +2798,30 @@
         }
       ],
       "title": "LOOKING HELPFUL VERSUS BEING HELPFUL: DO THINKING SKILLS HELP A MODEL FIND WHY PLANS FAIL?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/jiot.2026.3746497",
+          "venue": "IEEE Internet of Things Journal"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1a79c3d3f01935e50138e838b31d678a5d9289e5",
+          "venue": "IEEE Internet of Things Journal"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:1a79c3d3f01935e50138e838b31d678a5d9289e5"
+        }
+      ],
+      "title": "LLM-Driven Transmitter-Side Semantic Adaptation for Multiagent Communications"
     },
     {
       "evidence": [
@@ -3047,9 +3108,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.25436",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/14a69b4fc749462d4eef233a2dac00f613b6ab43",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:14a69b4fc749462d4eef233a2dac00f613b6ab43"
+        },
         {
           "date": "2026-12-15",
           "event": "index_publication",
@@ -3516,10 +3588,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3e86cb126e18c114646c661cefcea3a4335f76c2",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -3826,6 +3898,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.70267/ic-ccet.2026.25.114120",
           "venue": "Exploring Science Academic Conference Series"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2509142bd5ec2c5dc7dd0098b811771884ac7d7d",
+          "venue": "Exploring Science Academic Conference Series"
         }
       ],
       "signals": [
@@ -3838,6 +3916,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.70267/ic-ccet.2026.25.114120"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:2509142bd5ec2c5dc7dd0098b811771884ac7d7d"
         },
         {
           "date": "2026-12-15",
@@ -3951,10 +4034,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/2d0d765aaf699a8873075c435f95b384569bac09",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4125,6 +4208,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.23939/acps2026.02.221",
           "venue": "Advances in Cyber-Physical Systems"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/eb89a2459649a27f632029a04532244da00498c0",
+          "venue": "Advances in Cyber-Physical Systems"
         }
       ],
       "signals": [
@@ -4137,6 +4226,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.23939/acps2026.02.221"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:eb89a2459649a27f632029a04532244da00498c0"
         },
         {
           "date": "2026-12-15",
@@ -4261,10 +4355,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/31018780385cb88ffdf7cd784577602d0ea67b52",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4326,10 +4420,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/4247316d63271738a762f34dc9dd6e319d8b1a69",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4477,10 +4571,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/20662d29838e12a87b6400b251bc37e226a7c03d",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4488,16 +4582,6 @@
           "date": "2026-12-15",
           "event": "first_submission",
           "record": "arxiv:2612.23458"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "semantic_scholar:20662d29838e12a87b6400b251bc37e226a7c03d"
-        },
-        {
-          "date": "2026-12-14",
-          "event": "index_publication",
-          "record": "openalex:W7252495856"
         }
       ],
       "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination"
@@ -4645,10 +4729,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/6ea637978d826f0d64bc23f24653f7bc9fa5a5b8",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4834,6 +4918,42 @@
     {
       "evidence": [
         {
+          "kind": "Study",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/35ee11c555923dc99a62bfabbeb991e6bf48ba4b",
+          "venue": "bioRxiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:35ee11c555923dc99a62bfabbeb991e6bf48ba4b"
+        }
+      ],
+      "title": "BioSecBench-Structure: Benchmarking the structural reasoning of AI agents for pathogen risk assessment and countermeasure design"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/20e0c1dc6df8596b199aa3c7c772313bef324c7f",
+          "venue": "RSC Advances"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:20e0c1dc6df8596b199aa3c7c772313bef324c7f"
+        }
+      ],
+      "title": "Beyond the tool: a LangGraph-based multi-agent system for molecular property prediction, structural optimization, and uncertainty quantification"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.25370v1",
@@ -4873,9 +4993,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.25372",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Study",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3aba3355948ea66ba0c8175b329f0cc37520697d",
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:3aba3355948ea66ba0c8175b329f0cc37520697d"
+        },
         {
           "date": "2026-12-15",
           "event": "index_publication",
@@ -4961,6 +5092,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3390/engproc2026141045",
           "venue": "The 9th Eurasian Conference on Educational Innovation 2026 (ECEI 2026)"
+        },
+        {
+          "kind": "Conference",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/387badfd4190ab980ada38d45848da7353100e58",
+          "venue": "The 9th Eurasian Conference on Educational Innovation 2026 (ECEI 2026)"
         }
       ],
       "signals": [
@@ -4973,6 +5110,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.3390/engproc2026141045"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:387badfd4190ab980ada38d45848da7353100e58"
         }
       ],
       "title": "Architecture Design of Question Expansion-Type Question Generation Agent Based on Webb’s Depth of Knowledge and Large Language Models"
@@ -5169,10 +5311,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/8704e304e41448d13503500ae22a1b65317ccdf9",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5250,10 +5392,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/22204fccee02eedc78f4c297455ad8552b8601f4",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5285,10 +5427,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/102880ab01cedeecfddace7a754d8f73ad67f94e",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5360,6 +5502,30 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/jiot.2026.3743403",
+          "venue": "IEEE Internet of Things Journal"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3867b1c556d574ca41b35527eaaee52fd36aeb3a",
+          "venue": "IEEE Internet of Things Journal"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:3867b1c556d574ca41b35527eaaee52fd36aeb3a"
+        }
+      ],
+      "title": "Agentic AI-Based Medical Support System for Cardiovascular Diseases Using IoMT Sensors"
+    },
+    {
+      "evidence": [
+        {
           "kind": "dataset",
           "source": "crossref",
           "url": "https://doi.org/10.1148/radiol.253226.podcast",
@@ -5388,6 +5554,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.3390/healthcare14244383",
           "venue": "Healthcare"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3c3b0dd1c98e3f9e70ba1159bb94c8c83ce50f27",
+          "venue": "Healthcare"
         }
       ],
       "signals": [
@@ -5400,6 +5572,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.3390/healthcare14244383"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:3c3b0dd1c98e3f9e70ba1159bb94c8c83ce50f27"
         },
         {
           "date": "2026-12-15",
@@ -5595,6 +5772,12 @@
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.32628/cseit2612655",
+          "venue": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/de35895702cecb5e041465d060aa7458956bb263",
           "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology"
         }
       ],
@@ -5608,6 +5791,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.32628/cseit2612655"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:de35895702cecb5e041465d060aa7458956bb263"
         },
         {
           "date": "2026-12-15",
@@ -5632,10 +5820,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/269f0adffc5249f10619a86052a3a092b2cc9c0c",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5729,6 +5917,24 @@
         }
       ],
       "title": "Addressing the Psychological Small-Sample Problem with Multimodal Large Language Models: Evidence from Moral Emotion Recognition Studies"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2e6bb1dc910c1f58d1f07004a76b3cbaa9a5ac81",
+          "venue": "IEEE journal of biomedical and health informatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:2e6bb1dc910c1f58d1f07004a76b3cbaa9a5ac81"
+        }
+      ],
+      "title": "ActiveMel-KG: Executable Temporal Validity and Knowledge-Guided Agentic Reasoning for Auditing MAPK-Inhibitor Prognosis in Advanced Melanoma."
     },
     {
       "evidence": [
@@ -5984,6 +6190,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.3390/technologies14120874",
           "venue": "Technologies"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5a826fcd74fd935e8b86dc222f12ba4a9acc3230",
+          "venue": "Technologies"
         }
       ],
       "signals": [
@@ -5996,6 +6208,11 @@
           "date": "2026-12-15",
           "event": "online_publication",
           "record": "crossref:10.3390/technologies14120874"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "index_publication",
+          "record": "semantic_scholar:5a826fcd74fd935e8b86dc222f12ba4a9acc3230"
         },
         {
           "date": "2026-12-15",

@@ -4,42 +4,6 @@
     {
       "evidence": [
         {
-          "kind": "software",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25429504",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7252977849"
-        }
-      ],
-      "title": "kurzemnek/mrm-guardbench: MRM-GuardBench v1.1.0 — 60-Scenario Benchmark (F1..F12) & 7-Month Longitudinal Field Study"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "software",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25411823",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253013010"
-        }
-      ],
-      "title": "drsanthoshmaddilaphd/integrity-aware-policy-narrowing: Integrity-Aware Policy Narrowing for Tool-Using LLM Agents: Prototype, Live-Run Data and Audit"
-    },
-    {
-      "evidence": [
-        {
           "kind": "study-registration",
           "source": "openalex",
           "url": "https://doi.org/10.17605/osf.io/pg97t",
@@ -94,6 +58,24 @@
     {
       "evidence": [
         {
+          "kind": "report",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25412291",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253048259"
+        }
+      ],
+      "title": "Variable Zero: The Answer Gate on Plain Models (Rules v0.3)"
+    },
+    {
+      "evidence": [
+        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25409539",
@@ -108,6 +90,24 @@
         }
       ],
       "title": "Toward Agentic Retrieval-Augmented Generation for Enterprise Retail Workflows over Heterogeneous Data Sources"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25417779",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253022402"
+        }
+      ],
+      "title": "The agent is not the model: authority separation and permission to fail in a live autonomous AI agent"
     },
     {
       "evidence": [
@@ -141,6 +141,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25429589",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252999234"
+        }
+      ],
+      "title": "The Standing of Inherited Warnings: Artificial Intelligence and the Prevention of Repeated Failure"
+    },
+    {
+      "evidence": [
+        {
           "kind": "book-chapter",
           "source": "crossref",
           "url": "https://doi.org/10.4324/9781003766780-2",
@@ -155,6 +173,24 @@
         }
       ],
       "title": "The Evolutionary Trajectory of Agentic AI"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25430319",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253052346"
+        }
+      ],
+      "title": "The Boundaries of an Undertaking: Artificial Intelligence and the Meaning of Completion"
     },
     {
       "evidence": [
@@ -179,6 +215,42 @@
         {
           "kind": "preprint",
           "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25429504",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252977849"
+        }
+      ],
+      "title": "Silent Data Failures, Multi-Attribution Divergence, and Runtime Guardrails in Autonomous Ad-Spend Agents: Longitudinal Field Evidence and the MRM-GuardBench v1.2 Ablation Study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25427705",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252989660"
+        }
+      ],
+      "title": "Show Me Your Workstation: A Web Trap That Gets Cairn's Agents to Name Their Orchestrator"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25401126",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -191,6 +263,24 @@
         }
       ],
       "title": "SAVE-Guard: Diagnosing and Fixing Structured-Data Failures in Open-Source Prompt-Injection Classifiers"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "retraction",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25438026",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253282480"
+        }
+      ],
+      "title": "Retraction-Manifold Confinement: Eliminating Multi-Turn Agent Composition Exploits Without Monotonic Provenance Saturation"
     },
     {
       "evidence": [
@@ -238,6 +328,24 @@
         {
           "kind": "preprint",
           "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25422798",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253005172"
+        }
+      ],
+      "title": "RUAFlow: Post-Training LLMs for Full-Duplex Streaming Robot-Use Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25409984",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -249,7 +357,25 @@
           "record": "openalex:W7253059587"
         }
       ],
-      "title": "Priority Tagging and Source Tagging for Long-Running LLM Agents"
+      "title": "Priority Tagging, Source Tagging, and Context Tagging for Long-Running LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25416709",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253052314"
+        }
+      ],
+      "title": "Personal Research Knowledge Management Using Retrieval-Augmented Generation and LLMs"
     },
     {
       "evidence": [
@@ -354,6 +480,24 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25411823",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253013010"
+        }
+      ],
+      "title": "Integrity-Aware Policy Narrowing for Tool-Using LLM Agents: Prototype, Live-Run Data and Audit"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.31223/x5sj9g",
@@ -418,6 +562,24 @@
         }
       ],
       "title": "From Screening Scores to Narrative Reports: Section Level Computational Reliability of Multi Agent LLMs for Autism Screening Interpretation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25387949",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253002213"
+        }
+      ],
+      "title": "From Human Knowledge to Machine Strategy"
     },
     {
       "evidence": [
@@ -494,6 +656,35 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.0976.v1",
+          "venue": ""
+        },
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/electronics15245975",
+          "venue": "Electronics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "publication",
+          "record": "crossref:10.3390/electronics15245975"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "online_publication",
+          "record": "crossref:10.3390/electronics15245975"
+        }
+      ],
+      "title": "Dynamic Multi-Agent Evidence Assessment and Claim Verification for Trustworthy Scientific Knowledge Generation"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.51584/ijrias.2026.11120038",
@@ -508,6 +699,24 @@
         }
       ],
       "title": "Designing an Agentic AI Academic Advisor for Smart Campus Environments: An Architecture-Driven Study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25430776",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253021430"
+        }
+      ],
+      "title": "Deception as a Shortcut: An Economy Hypothesis Assessed against Evidence from Animals, Humans and Artificial Agents"
     },
     {
       "evidence": [
@@ -544,6 +753,24 @@
         }
       ],
       "title": "DZEVA: A Context-Aware, Human-Governed Agentic AI Platform for Business Operations"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25409516",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253034948"
+        }
+      ],
+      "title": "Corporate Public-Benefit Disclosures Versus Verifiable Engineering Receipts: A Primary-Source Forensic Audit of the 2026 OpenAI Group PBC Annual Impact Report"
     },
     {
       "evidence": [
@@ -609,6 +836,78 @@
         {
           "kind": "preprint",
           "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25387155",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253031195"
+        }
+      ],
+      "title": "Assuring Large Language Model Outputs: Consistency, Accuracy, Source Validity and Information Integrity"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25407517",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253056444"
+        }
+      ],
+      "title": "Anthropic's Rattle: Architecture, Verification Pipeline, and Prospects for Agent-Driven Formal Methods in 2027"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25427448",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253025224"
+        }
+      ],
+      "title": "All Is One, and Is Not One, and Is in All: From the Original Bracket to the Geometry of Being — An Operational Ontology with Complete Proofs, Read with Ten Contemplative Traditions, and What It Means for Science and Law"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25420551",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7253049630"
+        }
+      ],
+      "title": "AI-Based Resume Screening and Candidate Recommendation Application"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25422734",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -621,6 +920,29 @@
         }
       ],
       "title": "A State-of-the-Art Long-Horizon Benchmark: 525 Chained Computational Steps for Codex, Claude and Gemini"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.67440/ahj.vi.4920",
+          "venue": "Adolescência e Saúde"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "publication",
+          "record": "crossref:10.67440/ahj.vi.4920"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "online_publication",
+          "record": "crossref:10.67440/ahj.vi.4920"
+        }
+      ],
+      "title": "A MULTI-AGENT CLINICAL DECISION SUPPORT FRAMEWORK INTEGRATING PRIMEKG GRAPH RETRIEVAL, PUBMEDBERT DENSE RETRIEVAL AND CROSS ENCODER RERANKING WITH RULE-BASED CLAIM VERIFICATION"
     },
     {
       "evidence": [
@@ -639,6 +961,24 @@
         }
       ],
       "title": "A Fake System Notice Is Enough: Pre-specified Evidence of Indirect Prompt-Injection Hijacking in a Frontier LLM Agent"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25424415",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7252992401"
+        }
+      ],
+      "title": "\"Confirmed Working\": A Rigged Key Check Makes LLM Attacker Agents Leave With Decoy ASP.NET Keys (in Simulation)"
     }
   ]
 }
