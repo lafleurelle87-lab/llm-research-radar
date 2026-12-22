@@ -162,6 +162,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.32770v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "first_submission",
+          "record": "arxiv:2612.32770"
+        }
+      ],
+      "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction"
+    },
+    {
+      "evidence": [
+        {
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.1016/j.chbr.2026.101539",
@@ -507,11 +525,6 @@
       "signals": [
         {
           "date": "2026-12-17",
-          "event": "source_revision",
-          "record": "arxiv:2612.22483"
-        },
-        {
-          "date": "2026-12-15",
           "event": "source_revision",
           "record": "arxiv:2612.22483"
         }
@@ -1177,46 +1190,6 @@
       "evidence": [
         {
           "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.29124v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.29124",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/8a9a5aaab5e5de7c7f48e1e83853d3e4472602ad",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "semantic_scholar:8a9a5aaab5e5de7c7f48e1e83853d3e4472602ad"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252856806"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
-          "record": "arxiv:2612.29124"
-        }
-      ],
-      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
           "source": "openalex",
           "url": "https://osf.io/wd73q",
           "venue": "OSF Preprints (OSF Preprints)"
@@ -1424,35 +1397,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.29305v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.29305",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252942081"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
-          "record": "arxiv:2612.29305"
-        }
-      ],
-      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation"
-    },
-    {
-      "evidence": [
-        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.3389/frma.2026.1987979",
@@ -1530,46 +1474,6 @@
         }
       ],
       "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.27713v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://doi.org/10.48550/arxiv.2612.27713",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/3c786ddecc2aa00d4610aea3a174b8fec39c78c0",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "semantic_scholar:3c786ddecc2aa00d4610aea3a174b8fec39c78c0"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
-          "record": "arxiv:2612.27713"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "openalex:W7252391353"
-        }
-      ],
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling"
     },
     {
       "evidence": [
@@ -1682,9 +1586,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.31089v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.31089",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7253924050"
+        },
         {
           "date": "2026-12-17",
           "event": "first_submission",
@@ -1721,35 +1636,6 @@
         }
       ],
       "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.29390v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.29390",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252889532"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
-          "record": "arxiv:2612.29390"
-        }
-      ],
-      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving"
     },
     {
       "evidence": [
@@ -2453,6 +2339,24 @@
         }
       ],
       "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25337927",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7252909485"
+        }
+      ],
+      "title": "Language-model agents produce false positives for null treatments in biological data under neutral requests and differ in what they disclose"
     },
     {
       "evidence": [
@@ -3353,21 +3257,6 @@
           "date": "2026-12-17",
           "event": "source_revision",
           "record": "arxiv:2612.23709"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "semantic_scholar:3a0b3f07fea43f035de2bf9948c300ae4e0204f7"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "openalex:W7252496490"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "first_submission",
-          "record": "arxiv:2612.23709"
         }
       ],
       "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory"
@@ -3895,24 +3784,6 @@
     {
       "evidence": [
         {
-          "kind": "dataset",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25337927",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252909485"
-        }
-      ],
-      "title": "Data and code: Language-model analysis agents produce false positives on null biological data under neutral requests and differ in what they disclose"
-    },
-    {
-      "evidence": [
-        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.26434/chemrxiv.15014331/v1",
@@ -4296,11 +4167,6 @@
           "date": "2026-12-17",
           "event": "source_revision",
           "record": "arxiv:2612.16587"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "source_revision",
-          "record": "arxiv:2612.16587"
         }
       ],
       "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents"
@@ -4560,21 +4426,6 @@
         {
           "date": "2026-12-17",
           "event": "source_revision",
-          "record": "arxiv:2612.23541"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "semantic_scholar:2a4a0680beedc94aff1d45295f0d9624a3e1fcc9"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "openalex:W7252495786"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "first_submission",
           "record": "arxiv:2612.23541"
         }
       ],
@@ -4891,6 +4742,24 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.32764v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "first_submission",
+          "record": "arxiv:2612.32764"
+        }
+      ],
+      "title": "Agentic Verification for Faithful Image Editing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.28639v1",
           "venue": ""
         },
@@ -5078,21 +4947,6 @@
         {
           "date": "2026-12-17",
           "event": "source_revision",
-          "record": "arxiv:2612.24947"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "semantic_scholar:52fcf6cbbc797cddd54a968acbc7b6bbdec06983"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "index_publication",
-          "record": "openalex:W7252595039"
-        },
-        {
-          "date": "2026-12-15",
-          "event": "first_submission",
           "record": "arxiv:2612.24947"
         }
       ],
@@ -5294,6 +5148,24 @@
         }
       ],
       "title": "A Large Language Model–Powered Exposure Therapy Homework Assistant for Youth With Anxiety: Formative Evaluation Based on Clinician Feedback"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25348880",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-17",
+          "event": "index_publication",
+          "record": "openalex:W7253469540"
+        }
+      ],
+      "title": "5 Missing Safeguards Behind Brittle AI SRE Agents (Verified Architecture)"
     },
     {
       "evidence": [
