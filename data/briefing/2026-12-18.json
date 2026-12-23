@@ -486,6 +486,24 @@
     {
       "evidence": [
         {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25392482",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-18",
+          "event": "index_publication",
+          "record": "openalex:W7253990645"
+        }
+      ],
+      "title": "Transcripts for Semantic dynamics of LLM agent populations as an early warning of hidden cooperation"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.30830v1",
@@ -880,9 +898,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.31719",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0e7b42b2aebbbb7d9cce098f0285f93cb2296310",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-18",
+          "event": "index_publication",
+          "record": "semantic_scholar:0e7b42b2aebbbb7d9cce098f0285f93cb2296310"
+        },
         {
           "date": "2026-12-18",
           "event": "index_publication",
@@ -1590,11 +1619,6 @@
       "signals": [
         {
           "date": "2026-12-18",
-          "event": "index_publication",
-          "record": "openalex:W7252560355"
-        },
-        {
-          "date": "2026-12-16",
           "event": "index_publication",
           "record": "openalex:W7252560355"
         }
@@ -2642,31 +2666,16 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/43ba04a314e250124115992d36813a63fed66e5b",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
         {
           "date": "2026-12-18",
           "event": "source_revision",
-          "record": "arxiv:2612.27619"
-        },
-        {
-          "date": "2026-12-16",
-          "event": "index_publication",
-          "record": "semantic_scholar:43ba04a314e250124115992d36813a63fed66e5b"
-        },
-        {
-          "date": "2026-12-16",
-          "event": "index_publication",
-          "record": "openalex:W7252937751"
-        },
-        {
-          "date": "2026-12-16",
-          "event": "first_submission",
           "record": "arxiv:2612.27619"
         }
       ],
@@ -2691,16 +2700,6 @@
         {
           "date": "2026-12-18",
           "event": "source_revision",
-          "record": "arxiv:2612.26529"
-        },
-        {
-          "date": "2026-12-16",
-          "event": "index_publication",
-          "record": "openalex:W7252734599"
-        },
-        {
-          "date": "2026-12-16",
-          "event": "first_submission",
           "record": "arxiv:2612.26529"
         }
       ],
@@ -3074,11 +3073,6 @@
       "signals": [
         {
           "date": "2026-12-18",
-          "event": "source_revision",
-          "record": "arxiv:2612.09551"
-        },
-        {
-          "date": "2026-12-16",
           "event": "source_revision",
           "record": "arxiv:2612.09551"
         }
@@ -3785,24 +3779,6 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.30218v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-18",
-          "event": "first_submission",
-          "record": "arxiv:2612.30218"
-        }
-      ],
-      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness"
-    },
-    {
-      "evidence": [
-        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.25124/logic.v4i2.12166",
@@ -3870,35 +3846,6 @@
         }
       ],
       "title": "Earned Autonomy for Agentic AI: The TRACE Framework for Delegating Security Operations Tasks"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.30799v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.30799",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-18",
-          "event": "index_publication",
-          "record": "openalex:W7253857942"
-        },
-        {
-          "date": "2026-12-18",
-          "event": "first_submission",
-          "record": "arxiv:2612.30799"
-        }
-      ],
-      "title": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents"
     },
     {
       "evidence": [
@@ -4300,24 +4247,6 @@
         }
       ],
       "title": "Code, protocol and run records for \"Confident When the Cause Is Dark: LLM-Agent Root Cause Analysis under Incomplete Telemetry and the Limits of Risk-Controlled Abstention\""
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.30258v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-18",
-          "event": "first_submission",
-          "record": "arxiv:2612.30258"
-        }
-      ],
-      "title": "Code as Policies via Geometry-Conditioned Branching and Evolution"
     },
     {
       "evidence": [
@@ -4944,35 +4873,6 @@
         }
       ],
       "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.29983v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.29983",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-18",
-          "event": "index_publication",
-          "record": "openalex:W7253787174"
-        },
-        {
-          "date": "2026-12-18",
-          "event": "first_submission",
-          "record": "arxiv:2612.29983"
-        }
-      ],
-      "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos"
     },
     {
       "evidence": [
@@ -5750,6 +5650,30 @@
         }
       ],
       "title": "A second transit-like event on the Kepler single-transit candidate KIC 10284575 (KOI-3210) in TESS: six allowed periods and predicted transits in 2027 and 2028"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.csi.2026.104227",
+          "venue": "Computer Standards & Interfaces"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.csi.2026.104227",
+          "venue": "Computer Standards & Interfaces"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-18",
+          "event": "index_publication",
+          "record": "openalex:W7252880250"
+        }
+      ],
+      "title": "A review of Model Context Protocol (MCP) and MCP servers in building AI agents and agentic systems: Taxonomies, integration strategies and challenges"
     },
     {
       "evidence": [
