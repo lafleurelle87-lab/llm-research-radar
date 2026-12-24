@@ -388,6 +388,24 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25486633",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7254182691"
+        }
+      ],
+      "title": "Weave: A Workflow Management System for Self-Improving LLM Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.35337v1",
@@ -1500,6 +1518,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25509747",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7253956727"
+        }
+      ],
+      "title": "Scope-gated conformal rule selection with a fail-closed budget preflight: the scope layer carries the recall gain and the calibrated threshold sets the operating point"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.35965v1",
           "venue": ""
@@ -1564,24 +1600,6 @@
         }
       ],
       "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.35592v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.35592"
-        }
-      ],
-      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents"
     },
     {
       "evidence": [
@@ -1999,16 +2017,6 @@
         {
           "date": "2026-12-21",
           "event": "source_revision",
-          "record": "arxiv:2612.29305"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252942081"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
           "record": "arxiv:2612.29305"
         }
       ],
@@ -2488,6 +2496,12 @@
           "venue": ""
         },
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.41804",
+          "venue": "arXiv"
+        },
+        {
           "kind": "unknown",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/938cbe5d6bca7e45d2a000287244823873f5f9c9",
@@ -2522,16 +2536,6 @@
         {
           "date": "2026-12-21",
           "event": "source_revision",
-          "record": "arxiv:2612.29390"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252889532"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
           "record": "arxiv:2612.29390"
         }
       ],
@@ -3101,21 +3105,6 @@
           "date": "2026-12-21",
           "event": "source_revision",
           "record": "arxiv:2612.29043"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "semantic_scholar:68e34bb0e726a78c7caf42330559228ff9318c58"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252920658"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
-          "record": "arxiv:2612.29043"
         }
       ],
       "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents"
@@ -3394,35 +3383,6 @@
         }
       ],
       "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.34691v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.34691",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "openalex:W7253973346"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.34691"
-        }
-      ],
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation"
     },
     {
       "evidence": [
@@ -3860,46 +3820,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.35428v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.35428",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/e23de034e00feb35c0aef4a3f28417c965e48e38",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "semantic_scholar:e23de034e00feb35c0aef4a3f28417c965e48e38"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "openalex:W7253991418"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.35428"
-        }
-      ],
-      "title": "Intellect-4"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.30546v2",
           "venue": ""
         },
@@ -4065,35 +3985,6 @@
       "evidence": [
         {
           "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.34622v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/2df3923b8ae9dab7ff5a48fcfca07b3dad3dcf03",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "semantic_scholar:2df3923b8ae9dab7ff5a48fcfca07b3dad3dcf03"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.34622"
-        }
-      ],
-      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25474723",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
@@ -4165,6 +4056,24 @@
         }
       ],
       "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.asej.2026.104567",
+          "venue": "Ain Shams Engineering Journal"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7253866987"
+        }
+      ],
+      "title": "Generative behavioral modeling of crisis contagion: A multi-agent framework driven by LLMs and topological dynamics"
     },
     {
       "evidence": [
@@ -4505,6 +4414,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.58254/viti.10.2026.02.17.245",
+          "venue": "Communication informatization and cybersecurity systems and technologies"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "publication",
+          "record": "crossref:10.58254/viti.10.2026.02.17.245"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "online_publication",
+          "record": "crossref:10.58254/viti.10.2026.02.17.245"
+        }
+      ],
+      "title": "Experimental study of adaptive orchestration of software functions and language models for event log analysis"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.22033v2",
@@ -4560,35 +4492,6 @@
         }
       ],
       "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.33732v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.33732",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.33732"
-        },
-        {
-          "date": "2026-12-20",
-          "event": "index_publication",
-          "record": "openalex:W7253951414"
-        }
-      ],
-      "title": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate"
     },
     {
       "evidence": [
@@ -6677,6 +6580,24 @@
         }
       ],
       "title": "A three-dimensional taxonomy and interface audit of self-modification controls in open-source AI agent frameworks"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25509768",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7253975701"
+        }
+      ],
+      "title": "A plan-first rule gate with order provenance for coding agents: 86 % fewer executed violations than per-call runtime rules on a synthetic corpus, with a false-block rate of 10.7 %, above its 5 % limit, caused by plan declaration errors"
     },
     {
       "evidence": [

@@ -501,35 +501,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.32668v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.32668",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-20",
-          "event": "first_submission",
-          "record": "arxiv:2612.32668"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253972980"
-        }
-      ],
-      "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.32893v1",
           "venue": ""
         }
@@ -999,6 +970,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2611.38064v2",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2611.38064",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -1287,35 +1264,6 @@
         }
       ],
       "title": "PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.33706v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.33706",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-20",
-          "event": "index_publication",
-          "record": "openalex:W7253970418"
-        },
-        {
-          "date": "2026-12-20",
-          "event": "first_submission",
-          "record": "arxiv:2612.33706"
-        }
-      ],
-      "title": "Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications"
     },
     {
       "evidence": [
@@ -2237,6 +2185,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.33216/1998-7927-2026-305-7-1-106-118",
           "venue": "Вісник Східноукраїнського національного університету імені Володимира Даля"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.33216/1998-7927-2026-305-7-1-106-118",
+          "venue": "ВІСНИК СХІДНОУКРАЇНСЬКОГО НАЦІОНАЛЬНОГО УНІВЕРСИТЕТУ імені Володимира Даля"
         }
       ],
       "signals": [
@@ -2249,6 +2203,11 @@
           "date": "2026-12-20",
           "event": "online_publication",
           "record": "crossref:10.33216/1998-7927-2026-305-7-1-106-118"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7253995278"
         }
       ],
       "title": "Features of building hybrid it teams using orchestrated agentic artificial intelligence"

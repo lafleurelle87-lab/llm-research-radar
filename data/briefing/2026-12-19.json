@@ -677,21 +677,6 @@
           "date": "2026-12-19",
           "event": "source_revision",
           "record": "arxiv:2612.29124"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "semantic_scholar:8a9a5aaab5e5de7c7f48e1e83853d3e4472602ad"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "index_publication",
-          "record": "openalex:W7252856806"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "first_submission",
-          "record": "arxiv:2612.29124"
         }
       ],
       "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents"
@@ -896,6 +881,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.31743v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.31743",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -903,6 +894,11 @@
           "date": "2026-12-19",
           "event": "first_submission",
           "record": "arxiv:2612.31743"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "index_publication",
+          "record": "openalex:W7202201932"
         }
       ],
       "title": "Reinforcement Learning for AI Agents with Frozen LLMs"
@@ -1276,30 +1272,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.06559v4",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/5f36e89ee712259fc8be259178092d108ee0e7ec",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "event": "source_revision",
-          "record": "arxiv:2612.06559"
-        }
-      ],
-      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.32326v1",
           "venue": ""
         },
@@ -1508,30 +1480,6 @@
         }
       ],
       "title": "Learning to Compile Video Corpora for Agentic Analysis"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.00339v2",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.00339",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "event": "source_revision",
-          "record": "arxiv:2612.00339"
-        }
-      ],
-      "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision"
     },
     {
       "evidence": [
@@ -2013,35 +1961,6 @@
         }
       ],
       "title": "Dynamic Multi-Agent Evidence Assessment and Claim Verification for Trustworthy Scientific Knowledge Generation"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.32416v1",
-          "venue": ""
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/815754b50a377b76ee10d9da9e44bcd7e643c478",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "semantic_scholar:815754b50a377b76ee10d9da9e44bcd7e643c478"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "first_submission",
-          "record": "arxiv:2612.32416"
-        }
-      ],
-      "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use"
     },
     {
       "evidence": [
@@ -2592,6 +2511,30 @@
         }
       ],
       "title": "A Fake System Notice Is Enough: Pre-specified Evidence of Indirect Prompt-Injection Hijacking in a Frontier LLM Agent"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.00339v2",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.00339",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "source_revision",
+          "record": "arxiv:2612.00339"
+        }
+      ],
+      "title": "A Capability-Context View of Joint LLM Selection and Retrieval"
     },
     {
       "evidence": [
