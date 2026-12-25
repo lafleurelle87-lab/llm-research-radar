@@ -467,9 +467,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.33002v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/21bafcfb3bc610909bcd94e7ce0b565f1d888867",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "semantic_scholar:21bafcfb3bc610909bcd94e7ce0b565f1d888867"
+        },
         {
           "date": "2026-12-20",
           "event": "first_submission",
@@ -1221,6 +1232,36 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.64898/2026.12.03.770563",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.64898/2026.12.03.770563",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1584d6ca280d6d1cb0bf5ce929e94d97cafd4e3d",
+          "venue": "bioRxiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "semantic_scholar:1584d6ca280d6d1cb0bf5ce929e94d97cafd4e3d"
+        }
+      ],
+      "title": "Pinocchio: A Stateful Agentic System for Long-Horizon Autonomous Scientific Discovery"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.33295v1",
@@ -1663,9 +1704,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.33328v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2173ff0fed81697351ae9ac10eb88e72247522bd",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "semantic_scholar:2173ff0fed81697351ae9ac10eb88e72247522bd"
+        },
         {
           "date": "2026-12-20",
           "event": "first_submission",
@@ -2347,9 +2399,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.33569v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/181da6038751863f1c857196dfa3bf91178d3e5a",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "semantic_scholar:181da6038751863f1c857196dfa3bf91178d3e5a"
+        },
         {
           "date": "2026-12-20",
           "event": "first_submission",
@@ -2371,9 +2434,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.33401",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/14b893371b7554cf3114d50f8361c4fb04f23c29",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "semantic_scholar:14b893371b7554cf3114d50f8361c4fb04f23c29"
+        },
         {
           "date": "2026-12-20",
           "event": "index_publication",
@@ -2894,16 +2968,6 @@
           "date": "2026-12-20",
           "event": "online_publication",
           "record": "crossref:10.67486/tsr.2026.12.v4"
-        },
-        {
-          "date": "2026-12-18",
-          "event": "publication",
-          "record": "crossref:10.67486/tsr.2026.12.v3"
-        },
-        {
-          "date": "2026-12-18",
-          "event": "online_publication",
-          "record": "crossref:10.67486/tsr.2026.12.v3"
         }
       ],
       "title": "Behavioral Ontology Part 6: Mathematical Guardrails for AI Agent Actions"
@@ -3239,7 +3303,7 @@
           "record": "openalex:W7253331242"
         }
       ],
-      "title": "Agent Memory Checkpoints: Verified, Risk-Gated Memory for File-Based AI Agents"
+      "title": "Agent Memory Checkpoints: Verified, Source-Ranked Memory for File-Based AI Agents"
     },
     {
       "evidence": [

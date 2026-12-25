@@ -253,10 +253,10 @@
           "venue": ""
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/9714e5b0f9f6fcce7ed43fa845e702ae70bf52b9",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -329,10 +329,10 @@
           "venue": ""
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/90060bcb7956d7ca1e1a6cbfabd1263dd602c8a1",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -460,6 +460,30 @@
         }
       ],
       "title": "TIVI: Internalizing Visual Inspection through Tool-Guided Exploration for AI-Generated Image Detection"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.compbiolchem.2026.109656",
+          "venue": "Computational Biology and Chemistry"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.compbiolchem.2026.109656",
+          "venue": "Computational Biology and Chemistry"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "openalex:W7140818068"
+        }
+      ],
+      "title": "TCM-IntelliGraph: An end-to-end LLM-agent framework for interpretable network pharmacology"
     },
     {
       "evidence": [
@@ -894,11 +918,6 @@
           "date": "2026-12-19",
           "event": "first_submission",
           "record": "arxiv:2612.31743"
-        },
-        {
-          "date": "2026-12-18",
-          "event": "index_publication",
-          "record": "openalex:W7202201932"
         }
       ],
       "title": "Reinforcement Learning for AI Agents with Frozen LLMs"
@@ -930,10 +949,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0c980d5083a5c7844a9cdb82ecf6145eee797484",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -975,6 +994,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.5121/csit.2026.162401",
           "venue": "Computer Science, Engineering and Applications"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1eb8daaebc8006b37fab4277a5dce0e6540e592b",
+          "venue": "Computer Science, Engineering and Applications"
         }
       ],
       "signals": [
@@ -987,6 +1012,11 @@
           "date": "2026-12-19",
           "event": "online_publication",
           "record": "crossref:10.5121/csit.2026.162401"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "semantic_scholar:1eb8daaebc8006b37fab4277a5dce0e6540e592b"
         }
       ],
       "title": "RISK-ADAPTIVE AUTONOMY FOR AGENTIC SUPPLY CHAIN EXCEPTION MANAGEMENT: A DECISION FRAMEWORK FOR GOVERNED RESOLUTION"
@@ -1011,11 +1041,6 @@
           "date": "2026-12-19",
           "event": "first_submission",
           "record": "arxiv:2612.31742"
-        },
-        {
-          "date": "2026-12-18",
-          "event": "index_publication",
-          "record": "openalex:W7253927628"
         }
       ],
       "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision"
@@ -1203,35 +1228,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.31967v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.31967",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253927733"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "first_submission",
-          "record": "arxiv:2612.31967"
-        }
-      ],
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.31797v1",
           "venue": ""
         },
@@ -1242,10 +1238,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/041db2018e8ddd72624032d2bf9f843dd653ea5b",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1282,10 +1278,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/f7c83772cf2d8f3e9bffed5c24a4100d906bba70",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1374,10 +1370,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/14b0528093ae97092bb4eda904c8b2fc90b5df61",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1432,10 +1428,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/22c44a8ca8f002d88b959aded202cf4d40511228",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1696,10 +1692,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/4aa47249fa91c2d0284b0e73473497ea4513cb8c",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1895,10 +1891,10 @@
           "venue": ""
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/10cfd7bbb1de3bbdfe68c9e9cd61de9d0432a856",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2022,9 +2018,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.32096",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1edcbc4d12e718605282199f945aa8fd6c26c50a",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "semantic_scholar:1edcbc4d12e718605282199f945aa8fd6c26c50a"
+        },
         {
           "date": "2026-12-19",
           "event": "index_publication",
@@ -2301,6 +2308,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0d23769ecba83ab835a16a746e7e628130c08b7b",
+          "venue": "F1000Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "semantic_scholar:0d23769ecba83ab835a16a746e7e628130c08b7b"
+        }
+      ],
+      "title": "Beyond Enjoyment: Cognitive Activation and Structured Practice in Islamic Religious Education"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25387155",
@@ -2478,6 +2503,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.67440/ahj.vi.4920",
           "venue": "Adolescência e Saúde"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0a20c8c4589ee73e168030426f2849eca2a9dac8",
+          "venue": "Adolescência e Saúde"
         }
       ],
       "signals": [
@@ -2490,6 +2521,11 @@
           "date": "2026-12-19",
           "event": "online_publication",
           "record": "crossref:10.67440/ahj.vi.4920"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "index_publication",
+          "record": "semantic_scholar:0a20c8c4589ee73e168030426f2849eca2a9dac8"
         }
       ],
       "title": "A MULTI-AGENT CLINICAL DECISION SUPPORT FRAMEWORK INTEGRATING PRIMEKG GRAPH RETRIEVAL, PUBMEDBERT DENSE RETRIEVAL AND CROSS ENCODER RERANKING WITH RULE-BASED CLAIM VERIFICATION"

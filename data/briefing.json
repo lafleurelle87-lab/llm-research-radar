@@ -1,47 +1,47 @@
 {
-  "briefing_end": "2026-12-24",
-  "briefing_start": "2026-12-18",
-  "completed_utc": "2026-12-24T17:39:38+00:00",
+  "briefing_end": "2026-12-25",
+  "briefing_start": "2026-12-19",
+  "completed_utc": "2026-12-25T17:31:49+00:00",
   "days": [
     {
-      "count": 214,
-      "date": "2026-12-18",
-      "path": "data/briefing/2026-12-18.json"
-    },
-    {
-      "count": 108,
+      "count": 109,
       "date": "2026-12-19",
       "path": "data/briefing/2026-12-19.json"
     },
     {
-      "count": 134,
+      "count": 135,
       "date": "2026-12-20",
       "path": "data/briefing/2026-12-20.json"
     },
     {
-      "count": 258,
+      "count": 261,
       "date": "2026-12-21",
       "path": "data/briefing/2026-12-21.json"
     },
     {
-      "count": 249,
+      "count": 253,
       "date": "2026-12-22",
       "path": "data/briefing/2026-12-22.json"
     },
     {
-      "count": 194,
+      "count": 227,
       "date": "2026-12-23",
       "path": "data/briefing/2026-12-23.json"
     },
     {
-      "count": 27,
+      "count": 166,
       "date": "2026-12-24",
       "path": "data/briefing/2026-12-24.json"
+    },
+    {
+      "count": 13,
+      "date": "2026-12-25",
+      "path": "data/briefing/2026-12-25.json"
     }
   ],
-  "detail_report": "data/windows/2026-11-25_2026-12-24.json",
-  "included_clusters": 1184,
-  "review_clusters": 3245,
+  "detail_report": "data/windows/2026-11-26_2026-12-25.json",
+  "included_clusters": 1164,
+  "review_clusters": 3195,
   "schema_version": 1,
   "sources": [
     {
@@ -102,10 +102,16 @@
       "status": "ok"
     },
     {
-      "counts": {},
+      "counts": {
+        "out_of_scope": 189,
+        "relevant": 1258,
+        "repeated_observation": 136,
+        "retrieved": 2880,
+        "review": 1433
+      },
       "name": "semantic_scholar",
-      "responses": 0,
-      "status": "failed"
+      "responses": 4,
+      "status": "partial"
     },
     {
       "counts": {
@@ -122,42 +128,41 @@
     },
     {
       "counts": {
-        "missing_metadata": 1,
-        "out_of_scope": 8711,
-        "relevant": 5014,
-        "repeated_observation": 1482,
-        "retrieved": 17940,
-        "review": 4214
+        "out_of_scope": 2548,
+        "relevant": 4476,
+        "repeated_observation": 1137,
+        "retrieved": 9535,
+        "review": 2511
       },
       "name": "openalex",
-      "responses": 185,
+      "responses": 100,
       "status": "partial"
     },
     {
       "counts": {
-        "out_of_scope": 93,
-        "relevant": 5842,
-        "repeated_observation": 4226,
-        "retrieved": 8924,
-        "review": 2989
+        "out_of_scope": 90,
+        "relevant": 5281,
+        "repeated_observation": 3383,
+        "retrieved": 8091,
+        "review": 2720
       },
       "name": "arxiv",
-      "responses": 81,
-      "status": "ok"
+      "responses": 70,
+      "status": "partial"
     },
     {
       "counts": {
-        "missing_day": 3304,
-        "out_of_scope": 109024,
-        "outside_window": 39,
-        "relevant": 4790,
-        "repeated_observation": 16146,
-        "retrieved": 132157,
-        "review": 18304
+        "missing_day": 3731,
+        "out_of_scope": 113281,
+        "outside_window": 27,
+        "relevant": 4747,
+        "repeated_observation": 15347,
+        "retrieved": 135108,
+        "review": 17053
       },
       "name": "crossref",
-      "responses": 143,
-      "status": "partial"
+      "responses": 148,
+      "status": "ok"
     }
   ],
   "status": "degraded"
