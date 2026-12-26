@@ -1,20 +1,15 @@
 {
-  "briefing_end": "2026-12-25",
-  "briefing_start": "2026-12-19",
-  "completed_utc": "2026-12-25T17:31:49+00:00",
+  "briefing_end": "2026-12-26",
+  "briefing_start": "2026-12-20",
+  "completed_utc": "2026-12-26T16:44:52+00:00",
   "days": [
     {
-      "count": 109,
-      "date": "2026-12-19",
-      "path": "data/briefing/2026-12-19.json"
-    },
-    {
-      "count": 135,
+      "count": 137,
       "date": "2026-12-20",
       "path": "data/briefing/2026-12-20.json"
     },
     {
-      "count": 261,
+      "count": 262,
       "date": "2026-12-21",
       "path": "data/briefing/2026-12-21.json"
     },
@@ -24,24 +19,29 @@
       "path": "data/briefing/2026-12-22.json"
     },
     {
-      "count": 227,
+      "count": 229,
       "date": "2026-12-23",
       "path": "data/briefing/2026-12-23.json"
     },
     {
-      "count": 166,
+      "count": 183,
       "date": "2026-12-24",
       "path": "data/briefing/2026-12-24.json"
     },
     {
-      "count": 13,
+      "count": 30,
       "date": "2026-12-25",
       "path": "data/briefing/2026-12-25.json"
+    },
+    {
+      "count": 3,
+      "date": "2026-12-26",
+      "path": "data/briefing/2026-12-26.json"
     }
   ],
-  "detail_report": "data/windows/2026-11-26_2026-12-25.json",
-  "included_clusters": 1164,
-  "review_clusters": 3195,
+  "detail_report": "data/windows/2026-11-27_2026-12-26.json",
+  "included_clusters": 1097,
+  "review_clusters": 3151,
   "schema_version": 1,
   "sources": [
     {
@@ -81,14 +81,10 @@
       "status": "ok"
     },
     {
-      "counts": {
-        "out_of_scope": 6,
-        "outside_window": 4,
-        "retrieved": 10
-      },
-      "name": "microsoft_research",
-      "responses": 1,
-      "status": "ok"
+      "counts": {},
+      "name": "semantic_scholar",
+      "responses": 0,
+      "status": "failed"
     },
     {
       "counts": {
@@ -103,15 +99,13 @@
     },
     {
       "counts": {
-        "out_of_scope": 189,
-        "relevant": 1258,
-        "repeated_observation": 136,
-        "retrieved": 2880,
-        "review": 1433
+        "out_of_scope": 6,
+        "outside_window": 4,
+        "retrieved": 10
       },
-      "name": "semantic_scholar",
-      "responses": 4,
-      "status": "partial"
+      "name": "microsoft_research",
+      "responses": 1,
+      "status": "ok"
     },
     {
       "counts": {
@@ -128,11 +122,11 @@
     },
     {
       "counts": {
-        "out_of_scope": 2548,
-        "relevant": 4476,
-        "repeated_observation": 1137,
-        "retrieved": 9535,
-        "review": 2511
+        "out_of_scope": 2515,
+        "relevant": 4397,
+        "repeated_observation": 1125,
+        "retrieved": 9463,
+        "review": 2551
       },
       "name": "openalex",
       "responses": 100,
@@ -140,28 +134,27 @@
     },
     {
       "counts": {
-        "out_of_scope": 90,
-        "relevant": 5281,
-        "repeated_observation": 3383,
-        "retrieved": 8091,
-        "review": 2720
+        "out_of_scope": 11,
+        "relevant": 374,
+        "retrieved": 600,
+        "review": 215
       },
       "name": "arxiv",
-      "responses": 70,
+      "responses": 3,
       "status": "partial"
     },
     {
       "counts": {
-        "missing_day": 3731,
-        "out_of_scope": 113281,
-        "outside_window": 27,
-        "relevant": 4747,
-        "repeated_observation": 15347,
-        "retrieved": 135108,
-        "review": 17053
+        "missing_day": 3487,
+        "out_of_scope": 67648,
+        "outside_window": 33,
+        "relevant": 3897,
+        "repeated_observation": 11176,
+        "retrieved": 85145,
+        "review": 13567
       },
       "name": "crossref",
-      "responses": 148,
+      "responses": 96,
       "status": "ok"
     }
   ],

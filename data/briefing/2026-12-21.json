@@ -1582,6 +1582,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/tmlcn.2026.3765897",
+          "venue": "IEEE Transactions on Machine Learning in Communications and Networking"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-21",
+          "event": "index_publication",
+          "record": "openalex:W7131849563"
+        }
+      ],
+      "title": "Security of Autonomous and Collaborative LLM Agents: A Survey of Threats and Defenses"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25509747",

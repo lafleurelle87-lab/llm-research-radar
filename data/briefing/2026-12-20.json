@@ -2029,6 +2029,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241409",
+          "venue": "PubMed"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7254434995"
+        }
+      ],
+      "title": "Generation of cardiovascular disease follow-up plans based on the ReAct Model and retrieval-enhanced large model agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.33016v1",
@@ -3444,6 +3462,24 @@
         }
       ],
       "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25456677",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-20",
+          "event": "index_publication",
+          "record": "openalex:W7254317740"
+        }
+      ],
+      "title": "5 Quiet Failure Points Stalling AI SRE Agents (Verified Architecture)"
     }
   ]
 }

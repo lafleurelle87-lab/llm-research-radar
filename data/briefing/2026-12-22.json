@@ -810,9 +810,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40776v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.40776",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-22",
+          "event": "index_publication",
+          "record": "openalex:W7254633829"
+        },
         {
           "date": "2026-12-22",
           "event": "first_submission",
@@ -2293,9 +2304,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40781v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.40781",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-22",
+          "event": "index_publication",
+          "record": "openalex:W7254560592"
+        },
         {
           "date": "2026-12-22",
           "event": "first_submission",
@@ -4312,16 +4334,6 @@
           "date": "2026-12-22",
           "event": "source_revision",
           "record": "arxiv:2612.31817"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253927596"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "first_submission",
-          "record": "arxiv:2612.31817"
         }
       ],
       "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"
@@ -6001,16 +6013,6 @@
           "date": "2026-12-22",
           "event": "source_revision",
           "record": "arxiv:2612.32598"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253960435"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "first_submission",
-          "record": "arxiv:2612.32598"
         }
       ],
       "title": "Benchmarking Frontier Models as Post-Training Researchers"
@@ -6120,16 +6122,6 @@
         {
           "date": "2026-12-22",
           "event": "source_revision",
-          "record": "arxiv:2612.31832"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253927944"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "first_submission",
           "record": "arxiv:2612.31832"
         }
       ],

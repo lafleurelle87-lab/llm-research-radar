@@ -1156,11 +1156,6 @@
           "date": "2026-12-20",
           "event": "first_submission",
           "record": "arxiv:2612.32668"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "openalex:W7253972980"
         }
       ],
       "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity"
@@ -2508,11 +2503,6 @@
           "date": "2026-12-23",
           "event": "source_revision",
           "record": "arxiv:2612.06559"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "source_revision",
-          "record": "arxiv:2612.06559"
         }
       ],
       "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments"
@@ -3807,7 +3797,7 @@
           "record": "arxiv:2612.09438"
         }
       ],
-      "title": "Forensic Localization in LLM Multi-Agent Systems"
+      "title": "Forensic Localization in Multi-Agent Systems"
     },
     {
       "evidence": [
@@ -3923,6 +3913,24 @@
         }
       ],
       "title": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.infsof.2026.108434",
+          "venue": "Information and Software Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-23",
+          "event": "index_publication",
+          "record": "openalex:W7168952121"
+        }
+      ],
+      "title": "Evaluating local language model agents for data engineering: An empirical software engineering study of mobility workflows"
     },
     {
       "evidence": [
@@ -4115,21 +4123,6 @@
         {
           "date": "2026-12-23",
           "event": "source_revision",
-          "record": "arxiv:2612.32416"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "semantic_scholar:af98d6fabc1283fc7cc7ee17807c87ad41cfc894"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "index_publication",
-          "record": "semantic_scholar:815754b50a377b76ee10d9da9e44bcd7e643c478"
-        },
-        {
-          "date": "2026-12-19",
-          "event": "first_submission",
           "record": "arxiv:2612.32416"
         }
       ],
@@ -4513,6 +4506,24 @@
         }
       ],
       "title": "Coding Agents Can Write Code. Can They Delete It?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.83249/y887-c608",
+          "venue": "alphaXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-23",
+          "event": "index_publication",
+          "record": "openalex:W7254179070"
+        }
+      ],
+      "title": "CodeWorld3D: Code as Generalizable Policy via Explicit 3D World Modeling and Imagination"
     },
     {
       "evidence": [
@@ -6148,6 +6159,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40969v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.40969",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -6155,6 +6172,11 @@
           "date": "2026-12-23",
           "event": "first_submission",
           "record": "arxiv:2612.40969"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "index_publication",
+          "record": "openalex:W7254448217"
         }
       ],
       "title": "A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System"
