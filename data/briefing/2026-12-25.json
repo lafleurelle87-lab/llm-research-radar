@@ -4,6 +4,78 @@
     {
       "evidence": [
         {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25641571",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254796719"
+        }
+      ],
+      "title": "software-factory: an autonomous software factory with Claude, with the controls that make it safe to leave running"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/14ea9b7740a7ec77627b07d86151f5f8ca935270",
+          "venue": "Zhonghua wai ke za zhi [Chinese journal of surgery]"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "semantic_scholar:14ea9b7740a7ec77627b07d86151f5f8ca935270"
+        }
+      ],
+      "title": "[Construction of an intelligent agent for postoperative complications of pancreatic surgery and comparative study of its diagnostic efficacy with universal large language models]."
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25623523",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254733855"
+        }
+      ],
+      "title": "Zero percent on the wordings you tuned on: a small evaluation of a prompt-injection guard for a 7B agent"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25629925",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254784450"
+        }
+      ],
+      "title": "What Makes a Narrator? A Closed-Loop Agent That Tells Its Own Life and Acts Inside the Story It Makes Up"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.55385/kastamonujes.2033024",
@@ -92,6 +164,24 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25637997",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254726519"
+        }
+      ],
+      "title": "The Self-Grading Gap in Recursive Self-Improvement Loops: Small Observed Bias, Large Run-Level Error"
+    },
+    {
+      "evidence": [
+        {
           "kind": "other",
           "source": "crossref",
           "url": "https://doi.org/10.1002/9781394462735.ch12",
@@ -132,6 +222,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1002/9781394462735.ch04",
           "venue": "Agentic AI Architectures"
+        },
+        {
+          "kind": "book-chapter",
+          "source": "openalex",
+          "url": "https://doi.org/10.1002/9781394462735.ch04",
+          "venue": "Wiley eBooks"
         }
       ],
       "signals": [
@@ -150,6 +246,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1002/9781394462735.ch05",
           "venue": "Agentic AI Architectures"
+        },
+        {
+          "kind": "book-chapter",
+          "source": "openalex",
+          "url": "https://doi.org/10.1002/9781394462735.ch05",
+          "venue": "Wiley eBooks"
         }
       ],
       "signals": [
@@ -160,6 +262,24 @@
         }
       ],
       "title": "The Agentic Data Stack"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25642555",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254781521"
+        }
+      ],
+      "title": "Task-Conditional Skill Attribution: Content Lift, Noise Calibration, On-Demand Collapse, and Live Causal Routing Across Single-Turn and Multi-Turn Agents"
     },
     {
       "evidence": [
@@ -182,10 +302,34 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25646804",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254806634"
+        }
+      ],
+      "title": "Selective Forgetting and Trust Hierarchies in Organizational AI Memory: From Disconnected Assistants to Continuous Business Operations"
+    },
+    {
+      "evidence": [
+        {
           "kind": "other",
           "source": "crossref",
           "url": "https://doi.org/10.1002/9781394462735.ch15",
           "venue": "Agentic AI Architectures"
+        },
+        {
+          "kind": "book-chapter",
+          "source": "openalex",
+          "url": "https://doi.org/10.1002/9781394462735.ch15",
+          "venue": "Wiley eBooks"
         }
       ],
       "signals": [
@@ -218,6 +362,42 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/tvcg.2026.3767835",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7147583774"
+        }
+      ],
+      "title": "SciVisAgentBench: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25616829",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254581338"
+        }
+      ],
+      "title": "SENSE: Recoverability-Aware Three-Mode Bounded Memory with 1.58-Bit Ternary Control on CPU"
+    },
+    {
+      "evidence": [
+        {
           "kind": "software",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25638951",
@@ -236,9 +416,33 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25623989",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254633778"
+        }
+      ],
+      "title": "Responsibility Pathways in Human–AI Collaborative Systems — A Technical Model for Responsibility Routing, Runtime Continuity, Recovery, and Bounded Formal Evidence"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.63313/fe.9036",
+          "venue": "Frontiers in Engineering"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2a358e76b01a9e4db10b0e2a89f99b6d73e0eb10",
           "venue": "Frontiers in Engineering"
         }
       ],
@@ -252,9 +456,62 @@
           "date": "2026-12-25",
           "event": "online_publication",
           "record": "crossref:10.63313/fe.9036"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "semantic_scholar:2a358e76b01a9e4db10b0e2a89f99b6d73e0eb10"
         }
       ],
       "title": "Research Progress on Polyether-Based Air-Entraining Agents for Concrete"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25630275",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254710129"
+        }
+      ],
+      "title": "Reproduction and Branching of Organizational Agency: Causal Lineage, Multiplicity, and the Attribution of Organizational Generation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.06614v1",
+          "venue": ""
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/tvcg.2026.3768020",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/421b3fe19d6ec87826088f4d56650eac7c468590",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7247340652"
+        }
+      ],
+      "title": "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality."
     },
     {
       "evidence": [
@@ -273,6 +530,76 @@
         }
       ],
       "title": "OS‐level Personal Agents and Complex Agentic Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.34218/ijcet_17_06_010",
+          "venue": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.34218/ijcet_17_06_010",
+          "venue": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.34218/ijcet_17_06_010"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "online_publication",
+          "record": "crossref:10.34218/ijcet_17_06_010"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254775617"
+        }
+      ],
+      "title": "MEMORY-AUGMENTED AI AGENTS WITH ORACLE AI DATABASE 26AI: A UNIFIED MULTI-MODEL STORAGE ARCHITECTURE FOR CONTEXT-AWARE INTELLIGENT SYSTEMS"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25641309",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254786691"
+        }
+      ],
+      "title": "Kronborg: a governed gateway from organizational APIs to Model Context Protocol servers"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25617049",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254635245"
+        }
+      ],
+      "title": "Jilid 24: Keamanan Siber dan Perang Informasi: Program 1.000 Disertasi Ilmiah AI RichKeyRick (Edisi Bahasa Indonesia)"
     },
     {
       "evidence": [
@@ -325,6 +652,42 @@
         }
       ],
       "title": "Integrating agentic workflows and multimodality in education: a PRISMA systematic review"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/tvcg.2026.3767832",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7166132602"
+        }
+      ],
+      "title": "HiLSVA: Design and Evaluation of a Human-in-the-Loop Agentic System for Scientific Visualization"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25633939",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254710316"
+        }
+      ],
+      "title": "Hardly a Word about Luck: Language Models Write Standing Rules after Chance Failures"
     },
     {
       "evidence": [
@@ -401,6 +764,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/tvcg.2026.3768009",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7214759839"
+        }
+      ],
+      "title": "DataMagic: Authoring Data Videos through Declarative Multi-Agent Orchestration"
+    },
+    {
+      "evidence": [
+        {
           "kind": "dataset",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25619049",
@@ -467,6 +848,42 @@
         }
       ],
       "title": "Cost-Induced Structured Compression in Large Language Model Communication"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.83249/xk50-xb02",
+          "venue": "alphaXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254472287"
+        }
+      ],
+      "title": "Can Management Theory Govern AI Agents? A Framework and Research Agenda for Agentic Resource Management"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25624900",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254519246"
+        }
+      ],
+      "title": "Born into human text: companion editions written for software added little when a large language model read medical articles"
     },
     {
       "evidence": [
@@ -563,6 +980,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.63158/journalisi.v8i6.2006",
           "venue": "Journal of Information Systems and Informatics"
+        },
+        {
+          "kind": "review",
+          "source": "openalex",
+          "url": "https://doi.org/10.63158/journalisi.v8i6.2006",
+          "venue": "Journal of Information Systems and Informatics"
         }
       ],
       "signals": [
@@ -575,6 +998,11 @@
           "date": "2026-12-25",
           "event": "online_publication",
           "record": "crossref:10.63158/journalisi.v8i6.2006"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254573557"
         }
       ],
       "title": "AI-Enabled Decision Support in Healthcare Information Systems: A Focused Systematic Review and Research Agenda"

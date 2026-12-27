@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-27",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.55640/ijaair-v03i12-06",
+          "venue": "International Journal of Advanced Artificial Intelligence Research"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.55640/ijaair-v03i12-06"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.55640/ijaair-v03i12-06"
+        }
+      ],
+      "title": "Session-To-Audit: Verifiable, Shareable Audit Records For AICoding-Agent Sessions (Diffs, Commands, Failures, Risk Flags)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25663258",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254789120"
+        }
+      ],
+      "title": "Passarch and Passarch-Bench: Cross-Lingual Robustness, Deterministic Runtime Boundaries, and Citation-Integrity Evaluation for Tool-Using AI Agents"
+    }
+  ]
+}

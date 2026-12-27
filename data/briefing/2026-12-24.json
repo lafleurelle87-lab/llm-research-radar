@@ -92,10 +92,10 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
+          "kind": "article",
           "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25611681",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+          "url": "https://hdl.handle.net/11511/122166",
+          "venue": "OpenMETU (Middle East Technical University)"
         }
       ],
       "signals": [
@@ -120,9 +120,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41014",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2d736867018dcba42e1f506440a378a6abf5915f",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:2d736867018dcba42e1f506440a378a6abf5915f"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -189,9 +200,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41317",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3ecfdcc6fceebd5e40c1e10e218448714d88eeb3",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3ecfdcc6fceebd5e40c1e10e218448714d88eeb3"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -265,9 +287,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41217",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6661019c7b8cb5f7f92b97d333a80afb797235cb",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:6661019c7b8cb5f7f92b97d333a80afb797235cb"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -398,10 +431,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1fc5fe6263ceb58d82e7c63eee967f6c7e3ae634",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -521,9 +554,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40534v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3692b90593c3db8cd5904defa446851d36decbea",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3692b90593c3db8cd5904defa446851d36decbea"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -867,9 +911,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.41280v1",
           "venue": ""
+        },
+        {
+          "kind": "Study",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/40643d266351d53922e00b9c027281d002c6adbf",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:40643d266351d53922e00b9c027281d002c6adbf"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -891,9 +946,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41273",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/05e00c7960d91005995855cc4c50ded9f1217637",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:05e00c7960d91005995855cc4c50ded9f1217637"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1084,9 +1150,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41457",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/07bc3b0b2f5590594cc666e84065772fd7a6da98",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:07bc3b0b2f5590594cc666e84065772fd7a6da98"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1244,9 +1321,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41435",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/37e5125ef5785cef381176f7e1c1492e85fe0372",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:37e5125ef5785cef381176f7e1c1492e85fe0372"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1349,9 +1437,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41368",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/20c6676f23a4cc8f939d17170082765ce447ebc1",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:20c6676f23a4cc8f939d17170082765ce447ebc1"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1557,9 +1656,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41320",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/cd1dd42ff0efac46d9aa2d68c962baed49fdc3b6",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:cd1dd42ff0efac46d9aa2d68c962baed49fdc3b6"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1689,6 +1799,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25614605",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254612325"
+        }
+      ],
+      "title": "Old Records Can Bring Back a Dropped Sign-off in a Team of AI Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40783v1",
           "venue": ""
@@ -1710,9 +1838,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.41334v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2ec8165ff57d5c5ea0e55c2628f4a814e4611723",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:2ec8165ff57d5c5ea0e55c2628f4a814e4611723"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -1828,9 +1967,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40964",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/02a894a2bb586684c545536b04b4cb05164b817f",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:02a894a2bb586684c545536b04b4cb05164b817f"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1875,9 +2025,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41406",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/812544fd2e303b35d3bfa6b09459119de83c3773",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:812544fd2e303b35d3bfa6b09459119de83c3773"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1933,9 +2094,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41040",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1bb086008bebf95d4bf942cef2efe4f8871ef6ad",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:1bb086008bebf95d4bf942cef2efe4f8871ef6ad"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -1956,9 +2128,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40208v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/44084a060c0fb6776d0ff3318cacfbd9218a5eeb",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:44084a060c0fb6776d0ff3318cacfbd9218a5eeb"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -2168,9 +2351,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40671",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3436fc293986a246bb9da7b1c8d75b049404fa9d",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3436fc293986a246bb9da7b1c8d75b049404fa9d"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -2322,6 +2516,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.1002/pra2.70193",
           "venue": "Proceedings of the Association for Information Science and Technology"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/37a717bd619d3aae0ea105039254e195b2bbbc30",
+          "venue": "Proceedings of the Association for Information Science and Technology"
         }
       ],
       "signals": [
@@ -2375,9 +2575,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40874",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/96f707e3984f027157eefb56aec73a05b51829d6",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:96f707e3984f027157eefb56aec73a05b51829d6"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -2461,9 +2672,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.41331v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/22c1684adb2afe09308f3a193e6e31825dfd2152",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:22c1684adb2afe09308f3a193e6e31825dfd2152"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -2471,6 +2693,24 @@
         }
       ],
       "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25613617",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254544019"
+        }
+      ],
+      "title": "Ghost in the Shell Is Shaped by Your Reality: From Predictive Processing to Fold Bifurcations in Human-LLM Dyads"
     },
     {
       "evidence": [
@@ -2544,9 +2784,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40391v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3ce21983c5de8320a006e8189572a90ac8ec4237",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3ce21983c5de8320a006e8189572a90ac8ec4237"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -2818,9 +3069,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41207",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/33edf684ba577bb00640d3fe1d7681bae6779f6d",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:33edf684ba577bb00640d3fe1d7681bae6779f6d"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -2898,9 +3160,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40869v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/9d70c9c882f946c748e6a85ae09e04f9d3e98389",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:9d70c9c882f946c748e6a85ae09e04f9d3e98389"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -3050,9 +3323,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40356v1",
           "venue": ""
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2adc192234988ab28a2c9acfb3479ed97ee927a5",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:2adc192234988ab28a2c9acfb3479ed97ee927a5"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -3092,9 +3376,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41075",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3cad690a755c0201cc7d774161f1d6ab79d6dc8b",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3cad690a755c0201cc7d774161f1d6ab79d6dc8b"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -3139,9 +3434,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40697",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/459e5dd39c258d09ea3d2166020089521aa211e9",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:459e5dd39c258d09ea3d2166020089521aa211e9"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -3600,9 +3906,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41080",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1539ad5c95d7329e03839f4ba472258bf3e22b52",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:1539ad5c95d7329e03839f4ba472258bf3e22b52"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -3653,9 +3970,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40764v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3f911d64dbaf3b3f1375eedd5e092aa0f5614376",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3f911d64dbaf3b3f1375eedd5e092aa0f5614376"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
@@ -3695,9 +4023,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.41332",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2064217484558584791ffb00dd494f2e4c799aa8",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:2064217484558584791ffb00dd494f2e4c799aa8"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -3710,6 +4049,42 @@
         }
       ],
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/42bff0f248636d16b6872b4e57d30ec764d7e579",
+          "venue": "Political research quarterly"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:42bff0f248636d16b6872b4e57d30ec764d7e579"
+        }
+      ],
+      "title": "Breaking the Mold or Fitting the Frame? The Impact of Politicians’ Gender-Conforming or Gender-Countering Visual Online Self-Presentation on Voter Evaluations in a List-PR System"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25618569",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254510816"
+        }
+      ],
+      "title": "Beyond Consciousness: Can AI Form Societies? Collective Behavior, Other Minds, and Human Oversight"
     },
     {
       "evidence": [
@@ -3957,6 +4332,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.11648/j.ijecs.20261106.13",
           "venue": "International Journal of Education, Culture and Society"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.11648/j.ijecs.20261106.13",
+          "venue": "International Journal of Education Culture and Society"
         }
       ],
       "signals": [
@@ -3969,6 +4350,11 @@
           "date": "2026-12-24",
           "event": "online_publication",
           "record": "crossref:10.11648/j.ijecs.20261106.13"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254789992"
         }
       ],
       "title": "Applications of AI Multi-Agent Systems in Teaching Reform of Project Management for Telecommunications Engineering Undergraduates"
@@ -4079,9 +4465,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40126",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/4551465c3cd476bd86275b024248a274bab43037",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:4551465c3cd476bd86275b024248a274bab43037"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -4148,9 +4545,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40131",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2dc2fd439a549116e1575e5dc215eac49b8aa15c",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:2dc2fd439a549116e1575e5dc215eac49b8aa15c"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -4313,6 +4721,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25614257",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254683074"
+        }
+      ],
+      "title": "Agent Graph Diagnostics: Detecting Coordination Pathologies in Multi-Agent LLM Systems (Extended Version)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40148v1",
           "venue": ""
@@ -4387,6 +4813,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3baf6557482d017fc55e31ea71b2c449ca177ff5",
+          "venue": "Journal of Risk and Financial Management"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:3baf6557482d017fc55e31ea71b2c449ca177ff5"
+        }
+      ],
+      "title": "AI Announcements and Indian IT Services Stocks: Event Evidence and Co-Movement with US IT Services"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40235v1",
@@ -4415,9 +4859,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.40763",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1a5cf3f9d5bea1c8e0471a752b4fdddad6008f7a",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:1a5cf3f9d5bea1c8e0471a752b4fdddad6008f7a"
+        },
         {
           "date": "2026-12-24",
           "event": "index_publication",
@@ -4550,9 +5005,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.41291v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/a16f22d66adcf38e6ab1b39c987227320ea70d66",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "semantic_scholar:a16f22d66adcf38e6ab1b39c987227320ea70d66"
+        },
         {
           "date": "2026-12-24",
           "event": "first_submission",
