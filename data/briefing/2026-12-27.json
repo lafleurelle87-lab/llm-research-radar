@@ -4,8 +4,122 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25677009",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254828483"
+        }
+      ],
+      "title": "The Orchestration Trap: How Lost Capacity Collapses Prefix-Cached LLM Fleets"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25674004",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254836759"
+        }
+      ],
+      "title": "Subtractive Cognitive OS — Architecture Overview (Vol. 0): Unifying Pure-CPU Ring 0 Memory Governance with Constant-Memory Transformer Physics"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25687822",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254832550"
+        }
+      ],
+      "title": "Study 3: Do goalless LLM agents with memory get stuck repeating themselves? Data, code and results (v1)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/xg386",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254848369"
+        }
+      ],
+      "title": "Sources of performance gains of large language model agents in medical imaging: protocol for a systematic review and meta-analysis"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25674631",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254831096"
+        }
+      ],
+      "title": "Software-JEPA: Decoupled Compact World Models for Pre-Execution Safety and Sleep-Consolidated Replay in Frozen LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.83249/fk8g-bt44",
+          "venue": "alphaXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254854154"
+        }
+      ],
+      "title": "SoK: Towards Principled Auditing of Policy Adherence in AI Agents"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.55640/ijaair-v03i12-06",
+          "venue": "International Journal of Advanced Artificial Intelligence Research"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
           "url": "https://doi.org/10.55640/ijaair-v03i12-06",
           "venue": "International Journal of Advanced Artificial Intelligence Research"
         }
@@ -20,9 +134,55 @@
           "date": "2026-12-27",
           "event": "online_publication",
           "record": "crossref:10.55640/ijaair-v03i12-06"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254835965"
         }
       ],
       "title": "Session-To-Audit: Verifiable, Shareable Audit Records For AICoding-Agent Sessions (Diffs, Commands, Failures, Risk Flags)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.24451701",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254852266"
+        }
+      ],
+      "title": "Replication package for: Does a Renegotiable Option Protect Investment Between LLM Agents? Evidence from a One-Shot Hold-Up Game"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.15680/wt4xzs25",
+          "venue": "International Journal of Computer Technology and Electronics Communication"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.15680/wt4xzs25"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.15680/wt4xzs25"
+        }
+      ],
+      "title": "Reliability and Observability of Non-Deterministic Multi-Agent LLM Systems over Enterprise Data: Custom-Built versus Framework-Based Orchestration"
     },
     {
       "evidence": [
@@ -41,6 +201,306 @@
         }
       ],
       "title": "Passarch and Passarch-Bench: Cross-Lingual Robustness, Deterministic Runtime Boundaries, and Citation-Integrity Evaluation for Tool-Using AI Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.26434/chemrxiv.15014900/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.26434/chemrxiv.15014900/v1"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "first_posted",
+          "record": "crossref:10.26434/chemrxiv.15014900/v1"
+        }
+      ],
+      "title": "Martini, Shaken by Agentic AI - Automated End-to-End Parametrization across Chemical Space"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25681228",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254829215"
+        }
+      ],
+      "title": "LineGuard: Label-Balanced Dual-View Detection and Line-Level Sanitization for Benign-Safe Indirect Prompt Injection Defense"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/3uhc8",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254841123"
+        }
+      ],
+      "title": "Layered Defenses Against Indirect Prompt Injection in LLM Agents: A Systematic Literature Review"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25678473",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254853049"
+        }
+      ],
+      "title": "KRouter v3.4: Zero-LLM-Ingest, File-Native Persistent Memory for Coding Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25685957",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254836664"
+        }
+      ],
+      "title": "JJS-PUL-HEE-K-2 J002428.35+781005.6: a 145.33-second oscillation of a hot-subdwarf candidate, seen in Gaia DR4 and ZTF but not in ATLAS (Gaia DR4 564215014565888512 = TIC 468269288, Cepheus)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25691506",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254838328"
+        }
+      ],
+      "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25696605",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254838536"
+        }
+      ],
+      "title": "Full Page ≠ Last Page: artifact for \"A Full Page Is Not the Last Page: Which Completeness Signals Do LLM Agents Act On?\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.2196/preprints.120573",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.2196/preprints.120573"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "first_posted",
+          "record": "crossref:10.2196/preprints.120573"
+        }
+      ],
+      "title": "From Active Appearance Models to Agentic AI: Eight Years of Clinician-Led Algorithm Development in Hip Preservation (Preprint)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25698005",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254829840"
+        }
+      ],
+      "title": "Data of QuantumAgentLab: Benchmarking Autonomous LLM Agents against Information-Optimal Planning for Experiments on Quantum Hardware"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1002/minf.70070",
+          "venue": "Molecular Informatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.1002/minf.70070"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.1002/minf.70070"
+        }
+      ],
+      "title": "ChemSpace Copilot: Agentic AI for Interactive Visualization and Exploration of Chemical Space"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1145/3803677.3856172",
+          "venue": "Proceedings of the 2026 9th International Conference on Information Science and Systems"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.1145/3803677.3856172"
+        }
+      ],
+      "title": "COMPASS: The explainable agentic framework for Sovereignty, Sustainability, Compliance, and Ethics"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.26434/chemrxiv.15014898/v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.26434/chemrxiv.15014898/v1"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "first_posted",
+          "record": "crossref:10.26434/chemrxiv.15014898/v1"
+        }
+      ],
+      "title": "Agentic Optimization of Gas Chromatography Methods"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25596473",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7254840256"
+        }
+      ],
+      "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.58830/ozgur.pub1798.c7935",
+          "venue": "Strategic Threshold in Organizations: Artificial Intelligence Integration"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.58830/ozgur.pub1798.c7935"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.58830/ozgur.pub1798.c7935"
+        }
+      ],
+      "title": "AI-Enabled Strategic Management: Integrating Predictive Governance, Strategic Foresight, and Agentic AI"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "proceedings-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.84143/dke2hq20",
+          "venue": "PROCEEDINGS OF THE AFRICAN SYMPOSIUM ON BIG DATA, ANALYTICS AND MACHINE INTELLIGENCE"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.84143/dke2hq20"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.84143/dke2hq20"
+        }
+      ],
+      "title": "A Hybrid Machine Learning and Agentic AI-Powered System for Real-Time Phishing Detection"
     }
   ]
 }

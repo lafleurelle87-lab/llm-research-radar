@@ -128,6 +128,41 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202611.2369.v1",
+          "venue": ""
+        },
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202611.2369.v2",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.20944/preprints202611.2369.v1",
+          "venue": "Preprints.org"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202611.2369.v2"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202611.2369.v2"
+        }
+      ],
+      "title": "Toward Decision-Native Language Models: A Review of Architectures, Reliability and Challenges"
+    },
+    {
+      "evidence": [
+        {
           "kind": "other",
           "source": "crossref",
           "url": "https://doi.org/10.1002/9781394462735.ch01",
@@ -416,6 +451,29 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2847.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2847.v1"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2847.v1"
+        }
+      ],
+      "title": "Runtime Assurance for Agentic AI: A Scoping Review of Risk Constructs, Quantification Methods, and Control Mechanisms"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25623989",
@@ -530,6 +588,65 @@
         }
       ],
       "title": "OS‐level Personal Agents and Complex Agentic Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2747.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2747.v1"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2747.v1"
+        }
+      ],
+      "title": "Never Used Again: Reuse Distance, Utilization and Eviction Policies for the Context of 147,000 Coding-Agent Runs"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.54637/vizetek.9786253827281.21",
+          "venue": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.54637/vizetek.9786253827281.21"
+        }
+      ],
+      "title": "Model Context Protocol’e Giriş: Kavramlar, Mimari ve Güven Sınırları"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "book-chapter",
+          "source": "crossref",
+          "url": "https://doi.org/10.54637/vizetek.9786253827281.22",
+          "venue": "İnovatif Yazılım Teknolojileri ve Yapay Zekâ Uygulamaları"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.54637/vizetek.9786253827281.22"
+        }
+      ],
+      "title": "Model Context Protocol ile Uygulamalı Sunucu Tasarımı: Duygu Analizi İş Akışı Örneği"
     },
     {
       "evidence": [
@@ -656,6 +773,29 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2832.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2832.v1"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2832.v1"
+        }
+      ],
+      "title": "Identifying and Reversing Code Obfuscation with Machine Learning and Large Language Models: A Survey, an Assessment, and an Outlook on Protection Against LLM-Based Reconstruction"
+    },
+    {
+      "evidence": [
+        {
           "kind": "article",
           "source": "openalex",
           "url": "https://doi.org/10.1109/tvcg.2026.3767832",
@@ -692,6 +832,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.3390/electronics0004763103",
+          "venue": "Electronics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.3390/electronics0004763103"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "online_publication",
+          "record": "crossref:10.3390/electronics0004763103"
+        }
+      ],
+      "title": "GraphSE-Learn: Design and Evaluation of an Evidence-Grounded Agentic GraphRAG System for Software Engineering Education"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25628794",
@@ -706,6 +869,29 @@
         }
       ],
       "title": "GTAS-SOE: Evidence-Governed Heterogeneous Agent Systems for Cost-Aware Scientific Workflows"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.54939/1859-1043.j.mst.csce10.2026.135-145",
+          "venue": "Journal of Military Science and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "publication",
+          "record": "crossref:10.54939/1859-1043.j.mst.csce10.2026.135-145"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "online_publication",
+          "record": "crossref:10.54939/1859-1043.j.mst.csce10.2026.135-145"
+        }
+      ],
+      "title": "Federated multi-agent cyber defense against adaptive and constrained rule-based agentic attackers"
     },
     {
       "evidence": [
@@ -848,6 +1034,24 @@
         }
       ],
       "title": "Cost-Induced Structured Compression in Large Language Model Communication"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25624382",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "openalex:W7254845671"
+        }
+      ],
+      "title": "CellWiki Reproducibility Archive"
     },
     {
       "evidence": [

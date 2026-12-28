@@ -326,10 +326,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1bf5fa27e48dc351db0f1526b57a047738574269",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -678,10 +678,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/22574c95673a48c3e5554ff26dfbc4a8892af826",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1442,10 +1442,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/2074031c1781edda73acdc9cd795509b3b961530",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1540,10 +1540,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1886444e01de51f4707a570f944fb47fb480b82a",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1764,11 +1764,6 @@
           "date": "2026-12-23",
           "event": "source_revision",
           "record": "arxiv:2612.35592"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.35592"
         }
       ],
       "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents"
@@ -1887,10 +1882,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0923422c6dec5b0481373afd33c7b3426d3b57f1",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2292,10 +2287,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0ce9c8401c1202cca1c9152233d54d7c22ceaad7",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2829,10 +2824,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/01b9e99410d36c316f7e3c1a6dd4dd9a6f6f2c29",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -3031,16 +3026,6 @@
           "date": "2026-12-23",
           "event": "source_revision",
           "record": "arxiv:2612.34691"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "openalex:W7253973346"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.34691"
         }
       ],
       "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation"
@@ -3228,10 +3213,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/13c38e3ea80e5537521d47dbcdea09890d63304b",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -3478,10 +3463,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0b044b98611e4616997ea4ca51720ea20c42f480",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -3576,16 +3561,6 @@
         {
           "date": "2026-12-23",
           "event": "source_revision",
-          "record": "arxiv:2612.34622"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "semantic_scholar:2df3923b8ae9dab7ff5a48fcfca07b3dad3dcf03"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
           "record": "arxiv:2612.34622"
         }
       ],
@@ -3963,14 +3938,27 @@
           "date": "2026-12-23",
           "event": "source_revision",
           "record": "arxiv:2612.09438"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "source_revision",
-          "record": "arxiv:2612.09438"
         }
       ],
       "title": "Forensic Localization in Multi-Agent Systems"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0c11b68212cfafdbd07e22baf2ac64d2d7b753ed",
+          "venue": "Proceedings of Papers"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-23",
+          "event": "index_publication",
+          "record": "semantic_scholar:0c11b68212cfafdbd07e22baf2ac64d2d7b753ed"
+        }
+      ],
+      "title": "Fiducial: Keeping AI-Built Products Consistent"
     },
     {
       "evidence": [
@@ -4073,11 +4061,6 @@
           "date": "2026-12-23",
           "event": "source_revision",
           "record": "arxiv:2612.33732"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.33732"
         }
       ],
       "title": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate"
@@ -4158,16 +4141,6 @@
         {
           "date": "2026-12-22",
           "event": "source_revision",
-          "record": "arxiv:2612.35256"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "index_publication",
-          "record": "openalex:W7253964409"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
           "record": "arxiv:2612.35256"
         }
       ],
@@ -4567,10 +4540,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/17345ef898d00aa9294ed542e8f389e488eb0583",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5064,10 +5037,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/1969760ab2c7cc7cf882619ce83ee625ce63f8ec",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5617,10 +5590,10 @@
           "venue": ""
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0ad3afbb016d6d126b9a9b61e64b5d4862adba6e",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -6135,10 +6108,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0eb86170c9890d4d1be82e40db967f14747197de",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [

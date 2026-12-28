@@ -4,6 +4,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://www.csecurity.kubg.edu.ua/index.php/journal/article/view/1484",
+          "venue": "Cybersecurity: Education, Science, Technique"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254857627"
+        }
+      ],
+      "title": "ПОРІВНЯННЯ ОДНОАГЕНТНОГО ТА БАГАТОАГЕНТНОГО ВИКОНАННЯ БЕЗПЕЧНОГО ЖИТТЄВОГО ЦИКЛУ РОЗРОБЛЕННЯ ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ В МАЛОМУ ПРОЄКТІ"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25609141",
@@ -35,7 +53,7 @@
           "record": "openalex:W7254314467"
         }
       ],
-      "title": "why250/cktir-flow: v0.28.0"
+      "title": "why250/cktir-flow: v0.30.0 — Pure 10Z^2 Single-Kernel Baseline (M13–M17)"
     },
     {
       "evidence": [
@@ -661,6 +679,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25615359",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254550110"
+        }
+      ],
+      "title": "The State of Unfinished Work: What One Period Must Hand to the Next"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.41096v1",
           "venue": ""
@@ -719,6 +755,29 @@
         }
       ],
       "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202610.1664.v2",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202610.1664.v2"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202610.1664.v2"
+        }
+      ],
+      "title": "Terra Incognita: A Declared World Model That Assumes What It Cannot See and Repairs Its Rules"
     },
     {
       "evidence": [
@@ -1037,6 +1096,29 @@
         }
       ],
       "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2633.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2633.v1"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2633.v1"
+        }
+      ],
+      "title": "Safety-Critical Guidance, Navigation, and Control: Adaptive, Physics-Informed, Neuromorphic, Blockchain-Anchored, and LLM-Gated Neural Optimization"
     },
     {
       "evidence": [
@@ -1508,10 +1590,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/02124187ef90b1f4cff9cb3f41a80b014667dd36",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2314,6 +2396,24 @@
         }
       ],
       "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dissertation",
+          "source": "openalex",
+          "url": "https://doi.org/10.3217/rfznk-aea58",
+          "venue": "TUGraz OPEN Library (Graz University of Technology)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254287410"
+        }
+      ],
+      "title": "Large language models in games: reasoning, design, and evaluation"
     },
     {
       "evidence": [
@@ -3319,6 +3419,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.5617/dhnbpub.14165",
+          "venue": "Digital Humanities in the Nordic and Baltic Countries Publications"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.5617/dhnbpub.14165"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "online_publication",
+          "record": "crossref:10.5617/dhnbpub.14165"
+        }
+      ],
+      "title": "Developing an Automatic Scansion Model for Early Modern Danish Verse"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40356v1",
@@ -3884,11 +4007,6 @@
           "date": "2026-12-24",
           "event": "source_revision",
           "record": "arxiv:2612.35695"
-        },
-        {
-          "date": "2026-12-21",
-          "event": "first_submission",
-          "record": "arxiv:2612.35695"
         }
       ],
       "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents"
@@ -3932,6 +4050,29 @@
         }
       ],
       "title": "Clarification Timing under a Fixed Search Budget"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.5617/dhnbpub.14154",
+          "venue": "Digital Humanities in the Nordic and Baltic Countries Publications"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.5617/dhnbpub.14154"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "online_publication",
+          "record": "crossref:10.5617/dhnbpub.14154"
+        }
+      ],
+      "title": "ChatHA – From an Information Retrieval Agent to a System of Expert Agents"
     },
     {
       "evidence": [
@@ -4299,6 +4440,24 @@
     {
       "evidence": [
         {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.53941/aes.2026.100010",
+          "venue": "Applied Energy Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "index_publication",
+          "record": "openalex:W7254325968"
+        }
+      ],
+      "title": "Artificial Intelligence for Advanced Energy Materials: From Property Prediction to Autonomous Discovery"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40552v1",
@@ -4358,6 +4517,29 @@
         }
       ],
       "title": "Applications of AI Multi-Agent Systems in Teaching Reform of Project Management for Telecommunications Engineering Undergraduates"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2727.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2727.v1"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2727.v1"
+        }
+      ],
+      "title": "An Instance-Grounded Language Agent for Spatial Analysis of Indoor Point Clouds"
     },
     {
       "evidence": [
@@ -4738,6 +4920,29 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.20944/preprints202612.2604.v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.20944/preprints202612.2604.v1"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "first_posted",
+          "record": "crossref:10.20944/preprints202612.2604.v1"
+        }
+      ],
+      "title": "Adaptive-Depth World-Action Rollouts for Latency-Bounded Agentic Switching in Power Grid Operations"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40148v1",
@@ -4921,6 +5126,24 @@
         }
       ],
       "title": "A Tri-Temporal Multi-Agent LLM Framework for Cultural Sustainability: A Human-Centric Participatory Approach to Street-House Heritage"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.2174/0115748936508775261215101214",
+          "venue": "Current Bioinformatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-24",
+          "event": "publication",
+          "record": "crossref:10.2174/0115748936508775261215101214"
+        }
+      ],
+      "title": "A RAG-enhanced Multi-agent Retrieval System for DNA Storage Literature"
     },
     {
       "evidence": [
