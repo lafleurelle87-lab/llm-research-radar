@@ -1831,9 +1831,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.42216",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5b9648feda9715c137f3521933d072cf49697bab",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "semantic_scholar:5b9648feda9715c137f3521933d072cf49697bab"
+        },
         {
           "date": "2026-12-25",
           "event": "index_publication",
@@ -1955,6 +1966,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.3390/electronics0004763103",
           "venue": "Electronics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/26283153b27d3bda1e1f9e5154dc9d96bc4966b6",
+          "venue": "Electronics"
         }
       ],
       "signals": [
@@ -1967,6 +1984,11 @@
           "date": "2026-12-25",
           "event": "online_publication",
           "record": "crossref:10.3390/electronics0004763103"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "semantic_scholar:26283153b27d3bda1e1f9e5154dc9d96bc4966b6"
         },
         {
           "date": "2026-12-25",
@@ -2174,9 +2196,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.42192",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6c937dd03e90d3edcf58dacabc94caf574859973",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-25",
+          "event": "index_publication",
+          "record": "semantic_scholar:6c937dd03e90d3edcf58dacabc94caf574859973"
+        },
         {
           "date": "2026-12-25",
           "event": "index_publication",
@@ -2600,11 +2633,6 @@
           "date": "2026-12-25",
           "event": "first_submission",
           "record": "arxiv:2612.41579"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "index_publication",
-          "record": "openalex:W7254922501"
         }
       ],
       "title": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference"

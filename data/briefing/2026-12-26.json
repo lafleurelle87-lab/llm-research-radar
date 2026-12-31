@@ -331,46 +331,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.42483v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.42483",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "Review",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/0f17018608d63737581282502f79b84f039a0558",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-26",
-          "event": "index_publication",
-          "record": "semantic_scholar:0f17018608d63737581282502f79b84f039a0558"
-        },
-        {
-          "date": "2026-12-26",
-          "event": "index_publication",
-          "record": "openalex:W7255053399"
-        },
-        {
-          "date": "2026-12-26",
-          "event": "first_submission",
-          "record": "arxiv:2612.42483"
-        }
-      ],
-      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.42529v1",
           "venue": ""
         }
@@ -613,9 +573,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.42731v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/638e154eaed9ccb68daeb9e12eb757450b309111",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "semantic_scholar:638e154eaed9ccb68daeb9e12eb757450b309111"
+        },
         {
           "date": "2026-12-26",
           "event": "first_submission",
@@ -1024,6 +995,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/4026bef993683d8a93a3e7f33e1ad7002c9fb098",
+          "venue": "Management Learning"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "semantic_scholar:4026bef993683d8a93a3e7f33e1ad7002c9fb098"
+        }
+      ],
+      "title": "Managers’ learning later-career: Hanging on, moving on or letting go?"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.21466v2",
@@ -1209,6 +1198,24 @@
       "evidence": [
         {
           "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25669854",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "openalex:W7254791481"
+        }
+      ],
+      "title": "Hypothesis: a gap's measured width helps restore its lost text. A method that states its confidence and can say \"I don't know\", tested on hidden passages of the Dead Sea Scrolls"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.42486v1",
           "venue": ""
@@ -1218,9 +1225,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.42486",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/613df185833c9052a904d7620bc300e89cb0fc18",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "semantic_scholar:613df185833c9052a904d7620bc300e89cb0fc18"
+        },
         {
           "date": "2026-12-26",
           "event": "index_publication",
@@ -1369,11 +1387,6 @@
       "signals": [
         {
           "date": "2026-12-26",
-          "event": "source_revision",
-          "record": "arxiv:2612.35255"
-        },
-        {
-          "date": "2026-12-24",
           "event": "source_revision",
           "record": "arxiv:2612.35255"
         }
@@ -1666,16 +1679,6 @@
           "date": "2026-12-26",
           "event": "source_revision",
           "record": "arxiv:2612.40869"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "index_publication",
-          "record": "semantic_scholar:9d70c9c882f946c748e6a85ae09e04f9d3e98389"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "first_submission",
-          "record": "arxiv:2612.40869"
         }
       ],
       "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy"
@@ -1864,24 +1867,50 @@
           "date": "2026-12-26",
           "event": "source_revision",
           "record": "arxiv:2612.40577"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "index_publication",
-          "record": "semantic_scholar:f94bc96a30d73285e8e3ba932e763e96c9bd9326"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "index_publication",
-          "record": "openalex:W7254367095"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "first_submission",
-          "record": "arxiv:2612.40577"
         }
       ],
       "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.65521/intjournalrecadvengtech.v15i1s.4908",
+          "venue": "International Journal of Recent Advances in Engineering and Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "publication",
+          "record": "crossref:10.65521/intjournalrecadvengtech.v15i1s.4908"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "online_publication",
+          "record": "crossref:10.65521/intjournalrecadvengtech.v15i1s.4908"
+        }
+      ],
+      "title": "CipherVeil: An Agentic AI-Based Intelligent Steganography System for Secure Data Communication"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25663392",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "openalex:W7255203951"
+        }
+      ],
+      "title": "Checked, Not Read: Auditing the Self-Reported Decision Records of an Autonomous LLM Agent Society"
     },
     {
       "evidence": [
@@ -1995,9 +2024,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.42579v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/657f3727cc9479cd89143525afc7c70b3faac404",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "semantic_scholar:657f3727cc9479cd89143525afc7c70b3faac404"
+        },
         {
           "date": "2026-12-26",
           "event": "first_submission",
@@ -2129,9 +2169,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.42925",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/64a62c0f7dd34d74f868cafeb353498b9d2d25c1",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "semantic_scholar:64a62c0f7dd34d74f868cafeb353498b9d2d25c1"
+        },
         {
           "date": "2026-12-26",
           "event": "index_publication",
@@ -2454,6 +2505,12 @@
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.20742v3",
+          "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/75372fceae0c27a0d2871c9a8033ce617ff01afb",
           "venue": ""
         }
       ],

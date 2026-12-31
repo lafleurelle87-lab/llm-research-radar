@@ -93,6 +93,64 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47318v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.47318",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7255281032"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "first_submission",
+          "record": "arxiv:2612.47318"
+        }
+      ],
+      "title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47323v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.47323",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "openalex:W7255280592"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "first_submission",
+          "record": "arxiv:2612.47323"
+        }
+      ],
+      "title": "Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.43316v1",
           "venue": ""
         },
@@ -536,6 +594,30 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.47484v1",
+          "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.47484",
+          "venue": "arXiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "first_submission",
+          "record": "arxiv:2612.47484"
+        }
+      ],
+      "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.43622v1",
           "venue": ""
         }
@@ -603,6 +685,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.15680/wt4xzs25",
           "venue": "International Journal of Computer Technology and Electronics Communication"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2325228f9e051d2ad0f0be9a07ec2c3a59c6429f",
+          "venue": "International journal of computer technology and electronics communication"
         }
       ],
       "signals": [
@@ -615,6 +703,11 @@
           "date": "2026-12-27",
           "event": "online_publication",
           "record": "crossref:10.15680/wt4xzs25"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:2325228f9e051d2ad0f0be9a07ec2c3a59c6429f"
         }
       ],
       "title": "Reliability and Observability of Non-Deterministic Multi-Agent LLM Systems over Enterprise Data: Custom-Built versus Framework-Based Orchestration"
@@ -668,9 +761,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.43849v1",
           "venue": ""
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/70b91c14fe998d770b9ac5a47696d535743873d5",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:70b91c14fe998d770b9ac5a47696d535743873d5"
+        },
         {
           "date": "2026-12-27",
           "event": "first_submission",
@@ -775,6 +879,12 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.10892",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6d4b01d9aac7ba8769c5f1571449ad8deea78da7",
+          "venue": ""
         }
       ],
       "signals": [
@@ -1068,30 +1178,6 @@
         }
       ],
       "title": "How Late Is Too Late to Say Stop? Certifying the Stop Margin of Real-Time Software Agents by Replay"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.38990v2",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.38990",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-27",
-          "event": "source_revision",
-          "record": "arxiv:2612.38990"
-        }
-      ],
-      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs"
     },
     {
       "evidence": [
@@ -1392,9 +1478,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.43635",
           "venue": "arXiv"
+        },
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5dc9f1e671d411ec1b36017d0a98bca21957ad08",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:5dc9f1e671d411ec1b36017d0a98bca21957ad08"
+        },
         {
           "date": "2026-12-27",
           "event": "index_publication",
@@ -1862,9 +1959,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.45398v1",
           "venue": ""
+        },
+        {
+          "kind": "Review",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6d4c9857e464b70333a6368ed1abe02416e07a86",
+          "venue": ""
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:6d4c9857e464b70333a6368ed1abe02416e07a86"
+        },
         {
           "date": "2026-12-27",
           "event": "first_submission",
@@ -2219,16 +2327,6 @@
         {
           "date": "2026-12-27",
           "event": "source_revision",
-          "record": "arxiv:2612.41291"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "index_publication",
-          "record": "semantic_scholar:a16f22d66adcf38e6ab1b39c987227320ea70d66"
-        },
-        {
-          "date": "2026-12-24",
-          "event": "first_submission",
           "record": "arxiv:2612.41291"
         }
       ],
