@@ -6,6 +6,24 @@
         {
           "kind": "software",
           "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25706579",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7254858384"
+        }
+      ],
+      "title": "twinpipe: A Digital-Twin-in-the-Loop, GPU-Accelerated Agentic Framework for Time-Domain Astronomical Data Processing"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25720051",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -1677,6 +1695,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.64898/2026.12.21.775664",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.64898/2026.12.21.775664",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
         }
       ],
       "signals": [
@@ -1684,6 +1708,11 @@
           "date": "2026-12-28",
           "event": "publication",
           "record": "crossref:10.64898/2026.12.21.775664"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7255193088"
         },
         {
           "date": "2026-12-28",
@@ -2041,6 +2070,24 @@
     {
       "evidence": [
         {
+          "kind": "other",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25791506",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7255276035"
+        }
+      ],
+      "title": "Open-Weight Model Scaling in an On-Premises Graduate Education Chatbot Using the Model Context Protocol"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.40984v2",
@@ -2087,6 +2134,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.64898/2026.12.27.777024",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.64898/2026.12.27.777024",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
         }
       ],
       "signals": [
@@ -2094,6 +2147,11 @@
           "date": "2026-12-28",
           "event": "publication",
           "record": "crossref:10.64898/2026.12.27.777024"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7255197061"
         },
         {
           "date": "2026-12-28",
@@ -2244,6 +2302,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.20944/preprints202612.3008.v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.20944/preprints202612.3008.v1",
+          "venue": "Preprints.org"
         }
       ],
       "signals": [
@@ -2251,6 +2315,11 @@
           "date": "2026-12-28",
           "event": "publication",
           "record": "crossref:10.20944/preprints202612.3008.v1"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7255077180"
         },
         {
           "date": "2026-12-28",
@@ -3913,6 +3982,24 @@
         {
           "kind": "dataset",
           "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25711126",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7255416587"
+        }
+      ],
+      "title": "Data for: Credit Assignment as an Attack Surface in Value-Ranked Memory for Self-Improving LLM Agents: A Mechanism-Level Security Analysis"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
           "url": "https://doi.org/10.5281/zenodo.25704072",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
@@ -4614,34 +4701,11 @@
     {
       "evidence": [
         {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.44281v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
+          "kind": "review",
           "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.44281",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-28",
-          "event": "index_publication",
-          "record": "openalex:W7255035090"
+          "url": "https://doi.org/10.1177/15598276261520259",
+          "venue": "American Journal of Lifestyle Medicine"
         },
-        {
-          "date": "2026-12-28",
-          "event": "first_submission",
-          "record": "arxiv:2612.44281"
-        }
-      ],
-      "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios"
-    },
-    {
-      "evidence": [
         {
           "kind": "Review",
           "source": "semantic_scholar",
@@ -4654,6 +4718,11 @@
           "date": "2026-12-28",
           "event": "index_publication",
           "record": "semantic_scholar:1852bfdf660d813539a931ef8723f40426f5120d"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7254897821"
         }
       ],
       "title": "Artificial Intelligence and Digital Tools for Health Behavior Change in Lifestyle Medicine: What Randomized Trials Show."

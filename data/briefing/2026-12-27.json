@@ -618,6 +618,24 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.50620v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "first_submission",
+          "record": "arxiv:2612.50620"
+        }
+      ],
+      "title": "SPECTRA: Symbolic Program Execution and Corner-Targeted Robust Analog Optimization"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.43622v1",
           "venue": ""
         }
@@ -2201,24 +2219,6 @@
         }
       ],
       "title": "Agentic Glossing with Intuition and Lookup at the Field Matters 2027 Shared Task"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "dataset",
-          "source": "openalex",
-          "url": "https://doi.org/10.5281/zenodo.25596473",
-          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-27",
-          "event": "index_publication",
-          "record": "openalex:W7254840256"
-        }
-      ],
-      "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series"
     },
     {
       "evidence": [

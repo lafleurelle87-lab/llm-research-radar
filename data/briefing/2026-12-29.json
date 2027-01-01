@@ -707,11 +707,6 @@
           "date": "2026-12-29",
           "event": "source_revision",
           "record": "arxiv:2612.41835"
-        },
-        {
-          "date": "2026-12-25",
-          "event": "first_submission",
-          "record": "arxiv:2612.41835"
         }
       ],
       "title": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model"
@@ -1700,46 +1695,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.45911v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.45911",
-          "venue": "arXiv"
-        },
-        {
-          "kind": "unknown",
-          "source": "semantic_scholar",
-          "url": "https://www.semanticscholar.org/paper/511749306431b2a1c13bb2ea2d03d385bc3ed874",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-29",
-          "event": "index_publication",
-          "record": "semantic_scholar:511749306431b2a1c13bb2ea2d03d385bc3ed874"
-        },
-        {
-          "date": "2026-12-29",
-          "event": "index_publication",
-          "record": "openalex:W7255102136"
-        },
-        {
-          "date": "2026-12-29",
-          "event": "first_submission",
-          "record": "arxiv:2612.45911"
-        }
-      ],
-      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.45908v1",
           "venue": ""
         }
@@ -1846,6 +1801,24 @@
         }
       ],
       "title": "Protocol, screening decisions and extracted data for \"Programming Language Design for Large Language Model Agents: A Systematic Review\""
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.64898/2026.12.25.776583",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-29",
+          "event": "index_publication",
+          "record": "openalex:W7255223296"
+        }
+      ],
+      "title": "Protein function prediction across T2T genomes via self improving multimodal reasoning"
     },
     {
       "evidence": [
@@ -2675,35 +2648,6 @@
         }
       ],
       "title": "LLM'den Agent'a: Yapay Zekâ Uygulamalarının Teknik Temelleri ve Kullanımı"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.46160v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.46160",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-29",
-          "event": "index_publication",
-          "record": "openalex:W7255101910"
-        },
-        {
-          "date": "2026-12-29",
-          "event": "first_submission",
-          "record": "arxiv:2612.46160"
-        }
-      ],
-      "title": "Keepace.ai 1.5: Better Workout Design by Internalizing Domain Expertise"
     },
     {
       "evidence": [
@@ -3578,24 +3522,6 @@
         {
           "kind": "preprint",
           "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.46803v1",
-          "venue": ""
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-29",
-          "event": "first_submission",
-          "record": "arxiv:2612.46803"
-        }
-      ],
-      "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.46665v1",
           "venue": ""
         }
@@ -4100,6 +4026,24 @@
         {
           "kind": "preprint",
           "source": "arxiv",
+          "url": "https://arxiv.org/abs/2612.49326v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-29",
+          "event": "first_submission",
+          "record": "arxiv:2612.49326"
+        }
+      ],
+      "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.46279v1",
           "venue": ""
         },
@@ -4270,16 +4214,6 @@
         {
           "date": "2026-12-29",
           "event": "source_revision",
-          "record": "arxiv:2612.41890"
-        },
-        {
-          "date": "2026-12-25",
-          "event": "index_publication",
-          "record": "openalex:W7254922192"
-        },
-        {
-          "date": "2026-12-25",
-          "event": "first_submission",
           "record": "arxiv:2612.41890"
         }
       ],
@@ -5136,9 +5070,20 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.48831v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.48831",
+          "venue": "arXiv"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-29",
+          "event": "index_publication",
+          "record": "openalex:W7255416619"
+        },
         {
           "date": "2026-12-29",
           "event": "first_submission",
@@ -5196,6 +5141,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.64898/2026.12.28.777204",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.64898/2026.12.28.777204",
+          "venue": "bioRxiv (Cold Spring Harbor Laboratory)"
         }
       ],
       "signals": [
@@ -5203,6 +5154,11 @@
           "date": "2026-12-29",
           "event": "publication",
           "record": "crossref:10.64898/2026.12.28.777204"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "index_publication",
+          "record": "openalex:W7255206126"
         },
         {
           "date": "2026-12-29",

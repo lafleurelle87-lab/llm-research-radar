@@ -1878,6 +1878,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.65521/intjournalrecadvengtech.v15i1s.4908",
           "venue": "International Journal of Recent Advances in Engineering and Technology"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.65521/intjournalrecadvengtech.v15i1s.4908",
+          "venue": "International Journal Of Recent Advances in Engineering & Technology"
         }
       ],
       "signals": [
@@ -1890,6 +1896,11 @@
           "date": "2026-12-26",
           "event": "online_publication",
           "record": "crossref:10.65521/intjournalrecadvengtech.v15i1s.4908"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "index_publication",
+          "record": "openalex:W7255430083"
         }
       ],
       "title": "CipherVeil: An Agentic AI-Based Intelligent Steganography System for Secure Data Communication"
@@ -2336,35 +2347,6 @@
         }
       ],
       "title": "AdMuse Playable: An Agent for Automated Interactive Ad Production"
-    },
-    {
-      "evidence": [
-        {
-          "kind": "preprint",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2612.42560v1",
-          "venue": ""
-        },
-        {
-          "kind": "preprint",
-          "source": "openalex",
-          "url": "https://arxiv.org/abs/2612.42560",
-          "venue": "arXiv"
-        }
-      ],
-      "signals": [
-        {
-          "date": "2026-12-26",
-          "event": "index_publication",
-          "record": "openalex:W7255058494"
-        },
-        {
-          "date": "2026-12-26",
-          "event": "first_submission",
-          "record": "arxiv:2612.42560"
-        }
-      ],
-      "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs"
     },
     {
       "evidence": [

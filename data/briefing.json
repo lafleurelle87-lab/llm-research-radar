@@ -1,15 +1,10 @@
 {
-  "briefing_end": "2026-12-31",
-  "briefing_start": "2026-12-25",
-  "completed_utc": "2026-12-31T18:09:40+00:00",
+  "briefing_end": "2027-01-01",
+  "briefing_start": "2026-12-26",
+  "completed_utc": "2027-01-01T18:29:17+00:00",
   "days": [
     {
-      "count": 121,
-      "date": "2026-12-25",
-      "path": "data/briefing/2026-12-25.json"
-    },
-    {
-      "count": 98,
+      "count": 97,
       "date": "2026-12-26",
       "path": "data/briefing/2026-12-26.json"
     },
@@ -19,29 +14,34 @@
       "path": "data/briefing/2026-12-27.json"
     },
     {
-      "count": 197,
+      "count": 199,
       "date": "2026-12-28",
       "path": "data/briefing/2026-12-28.json"
     },
     {
-      "count": 200,
+      "count": 199,
       "date": "2026-12-29",
       "path": "data/briefing/2026-12-29.json"
     },
     {
-      "count": 215,
+      "count": 253,
       "date": "2026-12-30",
       "path": "data/briefing/2026-12-30.json"
     },
     {
-      "count": 58,
+      "count": 206,
       "date": "2026-12-31",
       "path": "data/briefing/2026-12-31.json"
+    },
+    {
+      "count": 25,
+      "date": "2027-01-01",
+      "path": "data/briefing/2027-01-01.json"
     }
   ],
-  "detail_report": "data/windows/2026-12-02_2026-12-31.json",
-  "included_clusters": 979,
-  "review_clusters": 3492,
+  "detail_report": "data/windows/2026-12-03_2027-01-01.json",
+  "included_clusters": 1069,
+  "review_clusters": 4489,
   "schema_version": 1,
   "sources": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "counts": {},
-      "name": "acl_anthology",
+      "name": "dblp",
       "responses": 0,
       "status": "failed"
     },
@@ -60,20 +60,14 @@
       "counts": {
         "missing_metadata": 1,
         "out_of_scope": 1074,
-        "outside_window": 397,
-        "relevant": 2,
+        "outside_window": 398,
+        "relevant": 1,
         "retrieved": 1492,
         "review": 18
       },
       "name": "openai",
       "responses": 1,
       "status": "ok"
-    },
-    {
-      "counts": {},
-      "name": "dblp",
-      "responses": 0,
-      "status": "failed"
     },
     {
       "counts": {
@@ -83,17 +77,6 @@
         "review": 7
       },
       "name": "deepmind",
-      "responses": 1,
-      "status": "ok"
-    },
-    {
-      "counts": {
-        "out_of_scope": 2,
-        "relevant": 3,
-        "retrieved": 9,
-        "review": 4
-      },
-      "name": "bair",
       "responses": 1,
       "status": "ok"
     },
@@ -109,37 +92,54 @@
     },
     {
       "counts": {
-        "out_of_scope": 487,
-        "outside_window": 10,
-        "relevant": 2044,
-        "repeated_observation": 252,
-        "retrieved": 5580,
-        "review": 3039
+        "out_of_scope": 2,
+        "relevant": 3,
+        "retrieved": 9,
+        "review": 4
       },
+      "name": "bair",
+      "responses": 1,
+      "status": "ok"
+    },
+    {
+      "counts": {},
       "name": "semantic_scholar",
-      "responses": 6,
-      "status": "partial"
+      "responses": 0,
+      "status": "failed"
+    },
+    {
+      "counts": {
+        "missing_day": 101,
+        "out_of_scope": 1891,
+        "outside_window": 10183,
+        "relevant": 9,
+        "retrieved": 12175,
+        "review": 92
+      },
+      "name": "acl_anthology",
+      "responses": 9,
+      "status": "ok"
     },
     {
       "counts": {
         "missing_metadata": 1,
-        "out_of_scope": 1891,
-        "relevant": 4244,
-        "repeated_observation": 1058,
-        "retrieved": 8539,
-        "review": 2403
+        "out_of_scope": 2481,
+        "relevant": 4425,
+        "repeated_observation": 1099,
+        "retrieved": 9463,
+        "review": 2556
       },
       "name": "openalex",
-      "responses": 90,
+      "responses": 100,
       "status": "partial"
     },
     {
       "counts": {
-        "out_of_scope": 82,
-        "relevant": 5564,
-        "repeated_observation": 3974,
-        "retrieved": 8451,
-        "review": 2805
+        "out_of_scope": 81,
+        "relevant": 5569,
+        "repeated_observation": 3979,
+        "retrieved": 8440,
+        "review": 2790
       },
       "name": "arxiv",
       "responses": 77,
@@ -147,14 +147,16 @@
     },
     {
       "counts": {
-        "out_of_scope": 112854,
-        "relevant": 4734,
-        "repeated_observation": 16046,
-        "retrieved": 134335,
-        "review": 16747
+        "missing_day": 3048,
+        "out_of_scope": 126107,
+        "outside_window": 180,
+        "relevant": 5122,
+        "repeated_observation": 17697,
+        "retrieved": 150332,
+        "review": 18923
       },
       "name": "crossref",
-      "responses": 146,
+      "responses": 164,
       "status": "ok"
     }
   ],
