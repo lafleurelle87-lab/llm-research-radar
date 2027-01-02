@@ -1,0 +1,115 @@
+{
+  "date": "2027-01-02",
+  "records": [
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1111/exsy.70552",
+          "venue": "Expert Systems"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-02",
+          "event": "publication",
+          "record": "crossref:10.1111/exsy.70552"
+        },
+        {
+          "date": "2027-01-02",
+          "event": "online_publication",
+          "record": "crossref:10.1111/exsy.70552"
+        }
+      ],
+      "title": "SamAgent ‐Lite: A Lightweight Operation and Maintenance Agent for Station‐City Integration Based on Chain‐of‐Thought‐Guided Bidirectional Semantic Filtering and Multi‐Task Architecture"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25883458",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-02",
+          "event": "index_publication",
+          "record": "openalex:W7255790382"
+        }
+      ],
+      "title": "Persistent and Shared Memory in AI Agents. State of the Art, Architectures and Bottlenecks (2027)"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1080/07294360.2026.2780943",
+          "venue": "Higher Education Research & Development"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-02",
+          "event": "publication",
+          "record": "crossref:10.1080/07294360.2026.2780943"
+        },
+        {
+          "date": "2027-01-02",
+          "event": "online_publication",
+          "record": "crossref:10.1080/07294360.2026.2780943"
+        }
+      ],
+      "title": "From generation to delegation: rethinking learner agency as AI becomes agentic"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.47392/irjaeh.2026.0821",
+          "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-02",
+          "event": "publication",
+          "record": "crossref:10.47392/irjaeh.2026.0821"
+        },
+        {
+          "date": "2027-01-02",
+          "event": "online_publication",
+          "record": "crossref:10.47392/irjaeh.2026.0821"
+        }
+      ],
+      "title": "FAM: A Trust-Aware Federated Multi-Agent Framework for Intelligent Enterprise Collaboration and Decision Support"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1080/23311975.2026.2776986",
+          "venue": "Cogent Business & Management"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-02",
+          "event": "publication",
+          "record": "crossref:10.1080/23311975.2026.2776986"
+        },
+        {
+          "date": "2027-01-02",
+          "event": "online_publication",
+          "record": "crossref:10.1080/23311975.2026.2776986"
+        }
+      ],
+      "title": "Agentic AI decision systems for cloud financial governance: a bounded-autonomy design method and illustrative evaluation"
+    }
+  ]
+}

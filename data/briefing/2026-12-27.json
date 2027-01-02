@@ -68,10 +68,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/47e9ee9348705180546c5db64af5f8c75e972b1a",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -161,10 +161,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/396d88bc86db4ce579c51bb4d9ef140a6d87f980",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -201,10 +201,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/167beedaed5be85cd92ace998c9f6522ad936392",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -281,10 +281,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/9836f6035a5d16fce61fa06dc695411222510355",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -528,6 +528,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.55640/ijaair-v03i12-06",
           "venue": "International Journal of Advanced Artificial Intelligence Research"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/158893cb0643e09bfd18111e9c2fece51eacd43a",
+          "venue": "International Journal of Advanced Artificial Intelligence Research"
         }
       ],
       "signals": [
@@ -540,6 +546,11 @@
           "date": "2026-12-27",
           "event": "online_publication",
           "record": "crossref:10.55640/ijaair-v03i12-06"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:158893cb0643e09bfd18111e9c2fece51eacd43a"
         },
         {
           "date": "2026-12-27",
@@ -564,10 +575,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/f7670666bd10999a3fe853456acec0639a46fdc4",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -602,9 +613,20 @@
           "source": "openalex",
           "url": "https://arxiv.org/abs/2612.47484",
           "venue": "arXiv"
+        },
+        {
+          "kind": "Study",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/ec16216d33a04c7c3a776f027f53aaa95f8df9ed",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
         }
       ],
       "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:ec16216d33a04c7c3a776f027f53aaa95f8df9ed"
+        },
         {
           "date": "2026-12-27",
           "event": "first_submission",
@@ -620,6 +642,12 @@
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.50620v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://arxiv.org/abs/2612.50620",
+          "venue": "arXiv"
         }
       ],
       "signals": [
@@ -800,6 +828,24 @@
         }
       ],
       "title": "REGAIN: Understanding Failure Handling in Robot Foundation Models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/53249714473eae4c6a38fb0be4b4bf3b5362cf18",
+          "venue": "Computer Science & IT Research Journal"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:53249714473eae4c6a38fb0be4b4bf3b5362cf18"
+        }
+      ],
+      "title": "Proof-of-action: A transaction-aware framework for verifiable and recoverable autonomous AI Workflows"
     },
     {
       "evidence": [
@@ -1457,6 +1503,29 @@
     {
       "evidence": [
         {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.68339/jaims.16",
+          "venue": "Journal of Agentic Intelligence in Medical Sciences"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "publication",
+          "record": "crossref:10.68339/jaims.16"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "online_publication",
+          "record": "crossref:10.68339/jaims.16"
+        }
+      ],
+      "title": "Evidence-Aware Consensus Learning for Mitigating Collective Hallucinations in Multi-Agent LLM Systems"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.43281v1",
@@ -1532,10 +1601,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0d4097c4c6af75c2b83f42b36101a7529af423b2",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1561,10 +1630,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3261f22cf73caea89aa41ff446a58e556591ecd7",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1596,10 +1665,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/46add963b00010f494c1a0888c26b6a90c0f93c2",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1749,10 +1818,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/9ea68ce1894023ba16757371b22f3b49fd804281",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1813,10 +1882,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/beba36d00763984d2afd6f4b389fd965e7a4abc7",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1824,16 +1893,6 @@
           "date": "2026-12-27",
           "event": "first_submission",
           "record": "arxiv:2612.43082"
-        },
-        {
-          "date": "2026-12-26",
-          "event": "index_publication",
-          "record": "semantic_scholar:beba36d00763984d2afd6f4b389fd965e7a4abc7"
-        },
-        {
-          "date": "2026-12-26",
-          "event": "index_publication",
-          "record": "openalex:W7255048669"
         }
       ],
       "title": "Cost or Coverage: Agent Orchestration under Access Scopes"
@@ -1916,10 +1975,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/490a01eeffb1f7c7510f1b3d7af2c94b17f55508",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1950,10 +2009,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/4e196c828ea17f4d2a1b2bef171752911cd4a6c9",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2074,6 +2133,42 @@
         }
       ],
       "title": "Autonomous lens design for real-world tasks through structured optical reasoning"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/26f6a5a381b623b80fc32ee759e9b3db435ec31c",
+          "venue": "Asian Journal of Research in Nursing and Health"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:26f6a5a381b623b80fc32ee759e9b3db435ec31c"
+        }
+      ],
+      "title": "Artificial Intelligence in Nursing Education: A Critical Review"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "Conference",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/463245f9a93fa649c60a0501e14ac65af0aef75e",
+          "venue": "PROCEEDINGS OF THE AFRICAN SYMPOSIUM ON BIG DATA, ANALYTICS AND MACHINE INTELLIGENCE"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-27",
+          "event": "index_publication",
+          "record": "semantic_scholar:463245f9a93fa649c60a0501e14ac65af0aef75e"
+        }
+      ],
+      "title": "Artificial Intelligence Chatbots for Evaluating Mental Wellbeing of First Year Undergraduate Students"
     },
     {
       "evidence": [

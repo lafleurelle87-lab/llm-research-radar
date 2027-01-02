@@ -354,10 +354,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/56c9bc970736fccd22da2f2e112d253da2009a11",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -539,10 +539,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/8df38ede3c3517da95945390aa9c1323ca5644d8",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -597,10 +597,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/b1a4dbe2c118c9fc5640431518d05bb2acfb0501",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -672,10 +672,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/35df8b8ab061da5e61666e48b66bdcde59556d08",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -808,10 +808,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/4442fa13fdef9eb32fd2a5898c8b1b6e6098f560",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -832,6 +832,24 @@
         }
       ],
       "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/26a0a92853a1278bf2967e636542ad29a29b3640",
+          "venue": "Family Relations"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:26a0a92853a1278bf2967e636542ad29a29b3640"
+        }
+      ],
+      "title": "The Impact of Forced Displacement on Family Well‐Being: The Case of Ukrainians in Romania"
     },
     {
       "evidence": [
@@ -872,16 +890,34 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/47d7b351a93731ac3164897969cdefc2aaafab52",
+          "venue": "Language Awareness"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:47d7b351a93731ac3164897969cdefc2aaafab52"
+        }
+      ],
+      "title": "Student engagement and willingness to communicate across disciplines in EMI: a person-centred, two-round Q methodology study"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.45214v1",
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/075e317b96ae6f3593cced338c9ab65638022376",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1156,10 +1192,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/5925df0d8dda479bb0871a2c91312b7316da1288",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1272,10 +1308,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/cf6a1de337672728a31539dd0c41e7c740baa0d4",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1352,10 +1388,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/529d933a575767b9eebeb1adf9f37c7bd633e9ca",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1415,10 +1451,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/f76a5356b29ab52a176ed1b49a60b19d0e3053d2",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1444,10 +1480,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/409b7298403adb3d484f83b67d08d123bd0fb236",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1663,10 +1699,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/2c78e129e3fe6483312a9a0a08e4819b02e50d67",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1853,10 +1889,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/ded68928aeca927ca5602984d377f748d5062ee1",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -1887,10 +1923,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/594da6bfc9ca27bb9d9a117f48c14236584c6f3b",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2005,10 +2041,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/278952bc3453af1da55d6f7485e1a5d1b3b32a90",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2066,6 +2102,24 @@
         }
       ],
       "title": "PCLI: A Progressively Compensated Linear Indexer for Sparse Attention"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25842195",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "openalex:W7255722680"
+        }
+      ],
+      "title": "Outfall: Worker-Authored Delegation with a Deterministic Privacy Gate and a Fail-Closed Pre-Send Ledger for Local-Frontier LLM Agents"
     },
     {
       "evidence": [
@@ -2194,10 +2248,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/55351ede1a24803d282281d6e2f7f2424e6bafba",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2882,10 +2936,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/0c0eb2f2c5a543755e4902511d17bfe499687002",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -2965,6 +3019,24 @@
         }
       ],
       "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/469a1622e5c33bc833ac0fef7101703b56332122",
+          "venue": "PeerJ Computer Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:469a1622e5c33bc833ac0fef7101703b56332122"
+        }
+      ],
+      "title": "HARPO: a hierarchical adaptive reasoning network with progressive optimization capability"
     },
     {
       "evidence": [
@@ -3432,6 +3504,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/02f34233c27a26508b11cc5f42573983ec2e289a",
+          "venue": "Japanese Journal of Applied Physics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:02f34233c27a26508b11cc5f42573983ec2e289a"
+        }
+      ],
+      "title": "Evolution of artificial intelligence in medical image analysis: from discriminative to generative AI"
+    },
+    {
+      "evidence": [
+        {
           "kind": "preprint",
           "source": "arxiv",
           "url": "https://arxiv.org/abs/2612.45392v1",
@@ -3444,10 +3534,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/12321abde673db1659543a360dd4a8d39f46c336",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -3692,10 +3782,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/ba81a0f6bf1ce20f342ae2c637881736c9fc68c6",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -3952,10 +4042,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/5962642568572e7ae62a66b81c38a9c02526cab1",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4112,6 +4202,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.33423/kp693528",
           "venue": "Journal of Higher Education Theory and Practice"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/436649c43ae6aebd8c458687a80a02999c83827c",
+          "venue": "Journal of Higher Education Theory and Practice"
         }
       ],
       "signals": [
@@ -4124,6 +4220,11 @@
           "date": "2026-12-28",
           "event": "online_publication",
           "record": "crossref:10.33423/kp693528"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:436649c43ae6aebd8c458687a80a02999c83827c"
         }
       ],
       "title": "Critical Dialectical Pluralism in the Age of Generative AI and Agentic AI: Extending CDP 2.0 Through Sociotechnical Reflexivity"
@@ -4156,6 +4257,24 @@
         }
       ],
       "title": "CreativitySuite: A Comprehensive Framework for Benchmarking Creativity in Large Language Models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "unknown",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/e4b81ba9ca0c83ff2aa6f2db330e7586786a6d2d",
+          "venue": "bioRxiv"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:e4b81ba9ca0c83ff2aa6f2db330e7586786a6d2d"
+        }
+      ],
+      "title": "Contribution of incorrect statistical methods to the excess of false-positive results in Mendelian randomization analyses"
     },
     {
       "evidence": [
@@ -4195,10 +4314,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/e7f21f02a5d91dde49247654337cacb0af93354a",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4310,6 +4429,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/05668fb1d1d68889cd1a174c998f206e57fb52e4",
+          "venue": "ACS Energy Letters"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:05668fb1d1d68889cd1a174c998f206e57fb52e4"
+        }
+      ],
+      "title": "Chemistry-Aware AI Identifies Promising Passivators for High-Performance Perovskite Solar Cells"
+    },
+    {
+      "evidence": [
+        {
           "kind": "posted-content",
           "source": "crossref",
           "url": "https://doi.org/10.26434/chemrxiv.15014949/v1",
@@ -4345,10 +4482,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/3b98458f38c14e61318a07a0348eb908200b7cb1",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4649,6 +4786,24 @@
     {
       "evidence": [
         {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1d773dff04b4f7b53b3aa8a635eabaac7998fe3e",
+          "venue": "Communications of International Proceedings"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:1d773dff04b4f7b53b3aa8a635eabaac7998fe3e"
+        }
+      ],
+      "title": "Beyond Automation: Principles for Managing the Autonomy of AI Agents in Business Process Management"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.26417/w1q34oc2",
@@ -4678,10 +4833,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/291de7e04ef8aa06e421597db49fc3f591143102",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -4725,7 +4880,7 @@
           "record": "openalex:W7254897821"
         }
       ],
-      "title": "Artificial Intelligence and Digital Tools for Health Behavior Change in Lifestyle Medicine: What Randomized Trials Show."
+      "title": "Artificial Intelligence and Digital Tools for Health Behavior Change in Lifestyle Medicine: What Randomized Trials Show"
     },
     {
       "evidence": [
@@ -4938,6 +5093,12 @@
           "source": "openalex",
           "url": "https://doi.org/10.1177/09610006261518197",
           "venue": "Journal of Librarianship and Information Science"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5082d1889d7c599610ef881f984ed996db1978fb",
+          "venue": "Journal of Librarianship and Information Science"
         }
       ],
       "signals": [
@@ -4950,6 +5111,11 @@
           "date": "2026-12-28",
           "event": "online_publication",
           "record": "crossref:10.1177/09610006261518197"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:5082d1889d7c599610ef881f984ed996db1978fb"
         },
         {
           "date": "2026-12-28",
@@ -4974,10 +5140,10 @@
           "venue": "arXiv"
         },
         {
-          "kind": "Review",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/38c1a23443fc9f66ad8975a214079d8550810f91",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5280,6 +5446,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.3389/frcmn.2026.1992661",
           "venue": "Frontiers in Communications and Networks"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6881f8ee60b4dfd69351d6a201f189515c776c8d",
+          "venue": "Frontiers in Communications and Networks"
         }
       ],
       "signals": [
@@ -5292,6 +5464,11 @@
           "date": "2026-12-28",
           "event": "online_publication",
           "record": "crossref:10.3389/frcmn.2026.1992661"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:6881f8ee60b4dfd69351d6a201f189515c776c8d"
         }
       ],
       "title": "A jurisdiction-aware multi-agent system for legally compliant digital incident investigation"
@@ -5302,6 +5479,12 @@
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.3390/su0004688192",
+          "venue": "Sustainability"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/367eb1c02b90b97cf813825b1d146e322b58db1b",
           "venue": "Sustainability"
         }
       ],
@@ -5315,6 +5498,11 @@
           "date": "2026-12-28",
           "event": "online_publication",
           "record": "crossref:10.3390/su0004688192"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "index_publication",
+          "record": "semantic_scholar:367eb1c02b90b97cf813825b1d146e322b58db1b"
         }
       ],
       "title": "A Multi-Agent Service System Architecture Development Approach for Sustainable Multimodal Freight Transportation"
@@ -5358,10 +5546,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/d9985391201ee5c7c10612beb9b6e40b4846a708",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5423,10 +5611,10 @@
           "venue": ""
         },
         {
-          "kind": "unknown",
+          "kind": "Study",
           "source": "semantic_scholar",
           "url": "https://www.semanticscholar.org/paper/027295598c057f87ce11b7ffc667059010b31580",
-          "venue": ""
+          "venue": "arXiv.org"
         }
       ],
       "signals": [
@@ -5441,7 +5629,7 @@
           "record": "arxiv:2612.45317"
         }
       ],
-      "title": "$\\eta_0$-RL Towards General Embodied Intelligence"
+      "title": "$η_0$-RL Towards General Embodied Intelligence"
     }
   ]
 }

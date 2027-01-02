@@ -4,6 +4,42 @@
     {
       "evidence": [
         {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25864974",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255645985"
+        }
+      ],
+      "title": "谁来背上下文?——以主调度会话上下文预算为中心的多智能体任务派发"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "dataset",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25869403",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255771421"
+        }
+      ],
+      "title": "XRPL-Protocol-Bench: Reproducible XRP Ledger XLS-30 AMM vs Native CLOB Hybrid Execution Benchmark"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.1039/d6dd00833j",
@@ -30,7 +66,61 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1016/j.aei.2026.105348",
+          "venue": "Advanced Engineering Informatics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/340c60872576597476e0c05242a8595b02c5b6ae",
+          "venue": "Advanced Engineering Informatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:340c60872576597476e0c05242a8595b02c5b6ae"
+        }
+      ],
+      "title": "X-MAG: LLM-driven multi-agent framework for XML-based SysML model generation"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.infsof.2026.108363",
+          "venue": "Information and Software Technology"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3e993aadbca732c1912b40a3ffa384b6e5b9f5ea",
+          "venue": "Information and Software Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:3e993aadbca732c1912b40a3ffa384b6e5b9f5ea"
+        }
+      ],
+      "title": "Which quality gates actually improve agentic software maintenance? A model-in-the-loop gate-feedback study"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
           "url": "https://doi.org/10.1119/5.0356475",
+          "venue": "American Journal of Physics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/1dccb99c37f5f72c550fbae97d19acd178c45325",
           "venue": "American Journal of Physics"
         }
       ],
@@ -39,9 +129,56 @@
           "date": "2027-01-01",
           "event": "publication",
           "record": "crossref:10.1119/5.0356475"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:1dccb99c37f5f72c550fbae97d19acd178c45325"
         }
       ],
       "title": "What a prompt can and cannot enforce: A 17-version case study of a Socratic physics tutor on Microsoft 365 Copilot Agent Builder"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "software",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25879414",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255749354"
+        }
+      ],
+      "title": "Vibe checks don't scale: QCon AI New York 2026 Agent Evaluation Handout and Benchmarks"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/tvcg.2026.3767810",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/tvcg.2026.3767810",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7171646465"
+        }
+      ],
+      "title": "UrbanTrace: LLM-Assisted Discovery and Semantics-Aware Integration of Spatial Data"
     },
     {
       "evidence": [
@@ -65,6 +202,24 @@
         }
       ],
       "title": "The third wave of agentic artificial intelligence ethics and responsibilities: from existential threat to collaborative opportunities for the hospitality industry"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/23c25025a70c4e7fed8d54089243a16975b82527",
+          "venue": "IEEE Consumer Electronics Magazine"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:23c25025a70c4e7fed8d54089243a16975b82527"
+        }
+      ],
+      "title": "The Evolution of Consumer-Grade AR Smart Glasses"
     },
     {
       "evidence": [
@@ -93,6 +248,63 @@
     {
       "evidence": [
         {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.31235/osf.io/vfa2b",
+          "venue": ""
+        },
+        {
+          "kind": "posted-content",
+          "source": "crossref",
+          "url": "https://doi.org/10.31235/osf.io/vfa2b_v1",
+          "venue": ""
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "publication",
+          "record": "crossref:10.31235/osf.io/vfa2b_v1"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "publication",
+          "record": "crossref:10.31235/osf.io/vfa2b"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "first_posted",
+          "record": "crossref:10.31235/osf.io/vfa2b_v1"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "first_posted",
+          "record": "crossref:10.31235/osf.io/vfa2b"
+        }
+      ],
+      "title": "Systematic Biases in Collecting Cross-National Data with Large Language Models"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25869209",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255706471"
+        }
+      ],
+      "title": "Spec-Driven Guardrails: Embedding Compliance-as-Code in AI Applications"
+    },
+    {
+      "evidence": [
+        {
           "kind": "journal-article",
           "source": "crossref",
           "url": "https://doi.org/10.32604/cmes.2027.094224",
@@ -113,6 +325,24 @@
         }
       ],
       "title": "Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/yb598",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255683810"
+        }
+      ],
+      "title": "Second live test of a sequential release gate for tool-using LLM agents on AgentDojo: GPT-6 Luna"
     },
     {
       "evidence": [
@@ -209,6 +439,30 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1016/j.xcrp.2026.103712",
+          "venue": "Cell Reports Physical Science"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/53a68cc8b37ed1f0c9a13aae5952b6f597fb6a50",
+          "venue": "Cell Reports Physical Science"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:53a68cc8b37ed1f0c9a13aae5952b6f597fb6a50"
+        }
+      ],
+      "title": "Physics-verified agentic planning for renewable retrofits of existing district heating networks"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
           "url": "https://doi.org/10.1039/d6dd00769d",
           "venue": "Digital Discovery"
         },
@@ -279,8 +533,38 @@
         {
           "kind": "journal-article",
           "source": "crossref",
+          "url": "https://doi.org/10.1016/j.cose.2026.105283",
+          "venue": "Computers & Security"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/97f339a4c303fa75638cdaf29ea29ae0b42e627a",
+          "venue": "Computers & Security"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:97f339a4c303fa75638cdaf29ea29ae0b42e627a"
+        }
+      ],
+      "title": "MCPRadar: A systematic measurement and attack surface analysis of exposed Model Context Protocol servers"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
           "url": "https://doi.org/10.1061/jccee5.cpeng-7915",
           "venue": "Journal of Computing in Civil Engineering"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/fccd4766121e08acf7534fc2b90cb15e60e42e28",
+          "venue": "Journal of computing in civil engineering"
         }
       ],
       "signals": [
@@ -288,9 +572,218 @@
           "date": "2027-01-01",
           "event": "publication",
           "record": "crossref:10.1061/jccee5.cpeng-7915"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:fccd4766121e08acf7534fc2b90cb15e60e42e28"
         }
       ],
       "title": "MAESTRO: Fine-Tuned Multiagent Large Action Model-Based GenAI Assistant Integrating IoT Sensing, Smart Control, and Extended Reality for Human-Building Interaction"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/ysfv7",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255777371"
+        }
+      ],
+      "title": "Live test of a sequential release gate for tool-using LLM agents on AgentDojo"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.est.2026.125536",
+          "venue": "Journal of Energy Storage"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.est.2026.125536",
+          "venue": "Journal of Energy Storage"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3834a19332083bc3e31c001e0f4650014724ad3e",
+          "venue": "Journal of Energy Storage"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:3834a19332083bc3e31c001e0f4650014724ad3e"
+        }
+      ],
+      "title": "Large language model-enhanced multi-agent deep reinforcement learning for hybrid electric vehicle energy management"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.tbs.2026.101415",
+          "venue": "Travel Behaviour and Society"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/52de84b34a98aa5d88b40e6c1327938d702ba401",
+          "venue": "Travel Behaviour & Society"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:52de84b34a98aa5d88b40e6c1327938d702ba401"
+        }
+      ],
+      "title": "LLM-agent-based urban trajectory prediction for behavior-aware and sustainable mobility modeling under geographical constraints"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.tust.2026.108401",
+          "venue": "Tunnelling and Underground Space Technology"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255754900"
+        }
+      ],
+      "title": "Intelligent sustainability assessment of underground hydropower through tunnelling information modelling and LLM agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/tpami.2026.3743025",
+          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/350044ee06dbf915eff04267c1e214ed288f579a",
+          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:350044ee06dbf915eff04267c1e214ed288f579a"
+        }
+      ],
+      "title": "InCLET: In-Context Learning Embeddings From LLM-Imagined Trajectories for Embodied Robot Instruction Following"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6d373d6aedbe69c6474ce7162fef24bfb937e8d7",
+          "venue": "Automation in Construction"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:6d373d6aedbe69c6474ce7162fef24bfb937e8d7"
+        }
+      ],
+      "title": "Generating Building Information Models via computer-use agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.autcon.2026.107392",
+          "venue": "Automation in Construction"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.autcon.2026.107392",
+          "venue": "Automation in Construction"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3b9807af360bb66d07fa65766b31a6f09e6bf5e0",
+          "venue": "Automation in Construction"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:3b9807af360bb66d07fa65766b31a6f09e6bf5e0"
+        }
+      ],
+      "title": "Fully automated safety monitoring via sensor-based agentic LLM with Model Context Protocol"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/nvzyk",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255738066"
+        }
+      ],
+      "title": "From Untrusted Content to Privileged Action: An Evidence-Centered Systematic Review of Security Defenses for LLM Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/mnet.2026.3758075",
+          "venue": "IEEE Network"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/mnet.2026.3758075",
+          "venue": "IEEE Network"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7165690502"
+        }
+      ],
+      "title": "From RAN Control to Agentic Intelligence: Architecture and Vision for Energy Efficient AI-RAN"
     },
     {
       "evidence": [
@@ -322,6 +815,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.21203/rs.3.rs-12246708/v1",
           "venue": ""
+        },
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.21203/rs.3.rs-12246708/v1",
+          "venue": "Research Square"
         }
       ],
       "signals": [
@@ -332,11 +831,58 @@
         },
         {
           "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255694112"
+        },
+        {
+          "date": "2027-01-01",
           "event": "first_posted",
           "record": "crossref:10.21203/rs.3.rs-12246708/v1"
         }
       ],
       "title": "Errors of a language model agent in an autonomous analysis of spatial transcriptomics data"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.autcon.2026.107327",
+          "venue": "Automation in Construction"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2e9602552a71748ad3b12dabb699a8cc220ff43c",
+          "venue": "Automation in Construction"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:2e9602552a71748ad3b12dabb699a8cc220ff43c"
+        }
+      ],
+      "title": "Enabling infrastructure subsystems integration via agentic ontology engineering"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/etmsk",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255617745"
+        }
+      ],
+      "title": "Electricity-to-intelligence efficiency of AI computing infrastructure: a systematic scoping review of output-normalised energy metrics, measurement and attribution methods, optimisation levers, and energy-system integration"
     },
     {
       "evidence": [
@@ -355,6 +901,54 @@
         }
       ],
       "title": "El Agente Gráfico: a semantic execution runtime for scientific agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/access.2026.3769784",
+          "venue": "IEEE Access"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1109/access.2026.3769784",
+          "venue": "IEEE Access"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7225122553"
+        }
+      ],
+      "title": "Does a Renegotiable Option Protect Investment Between LLM Agents? Evidence from a One-Shot Hold-Up Game"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.apenergy.2026.129012",
+          "venue": "Applied Energy"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/16fc85ab967bb88d72bde3a94bc75828da3ba39d",
+          "venue": "Applied Energy"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:16fc85ab967bb88d72bde3a94bc75828da3ba39d"
+        }
+      ],
+      "title": "Causality-constrained hierarchical LLM agents for online rule adaptation in building HVAC control"
     },
     {
       "evidence": [
@@ -415,6 +1009,12 @@
           "source": "crossref",
           "url": "https://doi.org/10.47772/ijriss.2026.101200903",
           "venue": "International Journal of Research and Innovation in Social Science"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.47772/ijriss.2026.101200903",
+          "venue": "International Journal of Research and Innovation in Social Science"
         }
       ],
       "signals": [
@@ -422,9 +1022,158 @@
           "date": "2027-01-01",
           "event": "online_publication",
           "record": "crossref:10.47772/ijriss.2026.101200903"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255612848"
         }
       ],
       "title": "Agentic GraphRAG with Drift Governance for Retail Marketing Decision Support"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1097/ncm.0000000000000906",
+          "venue": "Professional Case Management"
+        },
+        {
+          "kind": "editorial",
+          "source": "openalex",
+          "url": "https://doi.org/10.1097/ncm.0000000000000906",
+          "venue": "Professional Case Management"
+        },
+        {
+          "kind": "Editorial",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/4bde01eb3ac7f5cc5a896076835f359f5011f8c4",
+          "venue": "Professional Case Management"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:4bde01eb3ac7f5cc5a896076835f359f5011f8c4"
+        }
+      ],
+      "title": "Agentic Artificial Intelligence."
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/mce.2026.3714084",
+          "venue": "IEEE Consumer Electronics Magazine"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/da47f832eac03f3359dc3b96ac170b3d5c3f176e",
+          "venue": "IEEE Consumer Electronics Magazine"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:da47f832eac03f3359dc3b96ac170b3d5c3f176e"
+        }
+      ],
+      "title": "Agentic Artificial Intelligence for Consumer Health: Conceptual Framework, Applications, and Challenges"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.aei.2026.105192",
+          "venue": "Advanced Engineering Informatics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/0c8d55486e25651a631042888b15bf128835bb7f",
+          "venue": "Advanced Engineering Informatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:0c8d55486e25651a631042888b15bf128835bb7f"
+        }
+      ],
+      "title": "Agentic AI for dynamic Aging & Test sampling optimization and High-Performance defect detection in TFT-LCD Industry"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.engappai.2026.116738",
+          "venue": "Engineering Applications of Artificial Intelligence"
+        },
+        {
+          "kind": "article",
+          "source": "openalex",
+          "url": "https://doi.org/10.1016/j.engappai.2026.116738",
+          "venue": "Engineering Applications of Artificial Intelligence"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/33126363726e5bf91f1354965c29bdf1fe24011e",
+          "venue": "Engineering applications of artificial intelligence"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:33126363726e5bf91f1354965c29bdf1fe24011e"
+        }
+      ],
+      "title": "Adaptive agentic security knowledge graphs with temporal augmentation for cybersecurity reasoning"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "study-registration",
+          "source": "openalex",
+          "url": "https://doi.org/10.17605/osf.io/ujn5d",
+          "venue": "Open Science Framework"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255786996"
+        }
+      ],
+      "title": "Adaptive Firms, Paper 1: Validation addendum to the preregistration of 29 Nov 2026"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "preprint",
+          "source": "openalex",
+          "url": "https://doi.org/10.5281/zenodo.25877378",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "openalex:W7255633889"
+        }
+      ],
+      "title": "APTO-memory: Saving and Replaying Repeated LLM Tool Workflows"
     },
     {
       "evidence": [
@@ -448,6 +1197,30 @@
         }
       ],
       "title": "AGENTIC AI FOR COMPLEX GOALS: A REVIEW OF METHODS, EVALUATION AND GOVERNANCE"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1016/j.aei.2026.105205",
+          "venue": "Advanced Engineering Informatics"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2ffe549def74c12afcbab4761b4ade2862cc9856",
+          "venue": "Advanced Engineering Informatics"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:2ffe549def74c12afcbab4761b4ade2862cc9856"
+        }
+      ],
+      "title": "A trustworthy agentic AI framework for auditable label-free machinery fault diagnosis in safety-critical engineering systems"
     },
     {
       "evidence": [
@@ -554,6 +1327,30 @@
         }
       ],
       "title": "A Mathematical Review of Statistical Evaluation, Reliability, and Risk in LLM-Based Software Engineering Agents"
+    },
+    {
+      "evidence": [
+        {
+          "kind": "journal-article",
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/tsg.2026.3731592",
+          "venue": "IEEE Transactions on Smart Grid"
+        },
+        {
+          "kind": "JournalArticle",
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/2e0545c640e653767ae603654600a469766b3300",
+          "venue": "IEEE Transactions on Smart Grid"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2027-01-01",
+          "event": "index_publication",
+          "record": "semantic_scholar:2e0545c640e653767ae603654600a469766b3300"
+        }
+      ],
+      "title": "A Large Language Model-Based Framework for Automated Dynamic Simulation of Power Systems"
     },
     {
       "evidence": [
